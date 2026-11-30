@@ -87,7 +87,7 @@
   {
    "id": "video15",
    "titel": "Video 15 · Warum deine Personenwaage mit Strom wiegt, mit Shorts 15A/15B und Slider",
-   "frist": "bis So 29.11. (Video erscheint Di 1.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
+   "frist": "bis Mi 2.12. (Video erscheint Fr 4.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
    "text": "Alles zu Video 15: das ganze Video (7:30) mit Abspann, Thumbnail, Titel und Beschreibung mit Kapiteln, Instagram-Story, TikTok-Ankündigung, TikTok-Fassung mit Hochformat-Cover, die Shorts 15A und 15B je Plattform und der Slider mit 10 Folien. Ein „Video 15 ok“ im Chat reicht.",
    "lang": [
     "video15/teile/video15_teil00.mp4",
@@ -105,13 +105,13 @@
    "shorts": [
     {
      "name": "Short 15A · Waage ohne Feder",
-     "wann": "Di 1.12. 19:00",
+     "wann": "Fr 4.12. 19:00",
      "video": "video15/shorts_neu2/short15-a_waage.mp4",
      "cover": "video15/shorts_neu2/short15-a_waage_cover.jpg"
     },
     {
      "name": "Short 15B · Prüfungsfrage Brücke",
-     "wann": "Di 1.12. 20:00",
+     "wann": "Fr 4.12. 20:00",
      "video": "video15/shorts_neu2/short15-b_pruefungsfrage-bruecke.mp4",
      "cover": "video15/shorts_neu2/short15-b_pruefungsfrage-bruecke_cover.jpg"
     }
@@ -130,7 +130,7 @@
   {
    "id": "video16",
    "titel": "Video 16 · Stecker gezogen, Lämpchen leuchtet weiter, mit Shorts 16A/16B und Slider",
-   "frist": "bis Mi 2.12. (Video erscheint Fr 4.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
+   "frist": "bis So 6.12. (Video erscheint Di 8.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
    "text": "Alles zu Video 16: das ganze Video (7:18) mit Abspann, Thumbnail, Titel und Beschreibung mit Kapiteln, Instagram-Story, TikTok-Ankündigung, TikTok-Fassung mit Hochformat-Cover, die Shorts 16A und 16B je Plattform und der Slider mit 10 Folien. Ein „Video 16 ok“ im Chat reicht.",
    "lang": [
     "video16/teile/video16_teil00.mp4",
@@ -147,13 +147,13 @@
    "shorts": [
     {
      "name": "Short 16A · Netzteil leuchtet nach",
-     "wann": "Fr 4.12. 19:00",
+     "wann": "Di 8.12. 19:00",
      "video": "video16/shorts_neu2/short16-a_netzteil.mp4",
      "cover": "video16/shorts_neu2/short16-a_netzteil_cover.jpg"
     },
     {
      "name": "Short 16B · Prüfungsfrage Zeitkonstante",
-     "wann": "Fr 4.12. 20:00",
+     "wann": "Di 8.12. 20:00",
      "video": "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante.mp4",
      "cover": "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_cover.jpg"
     }
@@ -172,7 +172,7 @@
   {
    "id": "video17",
    "titel": "Video 17 · Lampe flackert in Zeitlupe, mit Shorts 17A/17B und Slider",
-   "frist": "bis So 6.12. (Video erscheint Di 8.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
+   "frist": "bis Mi 9.12. (Video erscheint Fr 11.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
    "text": "Alles zu Video 17: das ganze Video (6:57) mit Abspann, Thumbnail, Titel und Beschreibung mit Kapiteln, Instagram-Story, TikTok-Ankündigung, TikTok-Fassung mit Hochformat-Cover, die Shorts 17A und 17B je Plattform und der Slider mit 10 Folien. Ein „Video 17 ok“ im Chat reicht.",
    "lang": [
     "video17/teile/video17_teil00.mp4",
@@ -189,13 +189,13 @@
    "shorts": [
     {
      "name": "Short 17A · Lampe in Zeitlupe",
-     "wann": "Di 8.12. 19:00",
+     "wann": "Fr 11.12. 19:00",
      "video": "video17/shorts_neu2/short17-a_zeitlupe.mp4",
      "cover": "video17/shorts_neu2/short17-a_zeitlupe_cover.jpg"
     },
     {
      "name": "Short 17B · Prüfungsfrage Scheitelwert",
-     "wann": "Di 8.12. 20:00",
+     "wann": "Fr 11.12. 20:00",
      "video": "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert.mp4",
      "cover": "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert_cover.jpg"
     }
@@ -2527,7 +2527,7 @@
       "video15/teile/video15_teil10.mp4"
      ],
      "notiz": "Titel: Warum deine Personenwaage mit Strom wiegt: Brückenschaltung und Dehnmessstreifen erklärt | Watt?!",
-     "text": "Du stellst dich auf die Waage im Bad. Keine Feder, kein Zeiger, nur ein Stück Metall und ein Folienplättchen.\n\nDas Metall biegt sich unter dir nicht einmal einen halben Millimeter. Trotzdem steht da dein Gewicht auf 100 g genau. Wie wiegt die Waage mit Strom?\n\nIn diesem Video lernst du die Brückenschaltung: vier Widerstände, die winzige Änderungen sichtbar machen.\n\nDu siehst, wie ein Dehnmessstreifen funktioniert, warum ein Ohmmeter die Änderung nicht sieht und die Brücke doch, wie du eine Messbrücke abgleichst und mit der Regel \"über Kreuz gleich\" einen unbekannten Widerstand bestimmst.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 4 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Messtechnik (Studium)\n\nKapitel\n0:00 Die Waage im Bad hat keine Feder\n0:21 Worum es geht\n0:38 Dehnmessstreifen: 120 Ω werden 120,2 Ω\n1:22 Vom Spannungsteiler zur Brücke, zwei Wassertürme\n2:34 Abgleich: über Kreuz gleich, Messbrücke Schritt für Schritt\n3:49 Vier Streifen in der Waage, Aufzug, Pt100\n4:58 Prüfungsaufgabe: R₄ und Brückenspannung\n6:05 Typischer Fehler, Auflösung Teppich, Zusammenfassung\n\nMerke: Die Brücke misst den Unterschied zweier Spannungsteiler, nicht die Spannung selbst.\n\nAbgeglichen ist die Brücke bei R₁ · R₄ = R₂ · R₃ (über Kreuz gleich). Dann gilt Rₓ = R₂ · R₃ / R₁.\n\nRechenbeispiel: R₁ = 100 Ω, R₂ = 200 Ω, R₃ = 150 Ω → R₄ = 300 Ω. Wird R₄ um 1 % größer (303 Ω), liegt die Brückenspannung bei 10 V Versorgung bei rund 22 mV.\n\nVier Dehnmessstreifen in der Vollbrücke: zwei gedehnt, zwei gestaucht, Signal mal vier, Temperatur hebt sich auf. Typisch 2 mV/V, bei 5 V also 10 mV bei voller Last.\n\nVorheriges Video: Richtig messen\nNächstes Video: Der Kondensator (ab 4.12.)\n\nHinweis: Werte im Video sind typische Beispielwerte.\n\n#elektrotechnik #brückenschaltung #azubi"
+     "text": "Du stellst dich auf die Waage im Bad. Keine Feder, kein Zeiger, nur ein Stück Metall und ein Folienplättchen.\n\nDas Metall biegt sich unter dir nicht einmal einen halben Millimeter. Trotzdem steht da dein Gewicht auf 100 g genau. Wie wiegt die Waage mit Strom?\n\nIn diesem Video lernst du die Brückenschaltung: vier Widerstände, die winzige Änderungen sichtbar machen.\n\nDu siehst, wie ein Dehnmessstreifen funktioniert, warum ein Ohmmeter die Änderung nicht sieht und die Brücke doch, wie du eine Messbrücke abgleichst und mit der Regel \"über Kreuz gleich\" einen unbekannten Widerstand bestimmst.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 4 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Messtechnik (Studium)\n\nKapitel\n0:00 Die Waage im Bad hat keine Feder\n0:21 Worum es geht\n0:38 Dehnmessstreifen: 120 Ω werden 120,2 Ω\n1:22 Vom Spannungsteiler zur Brücke, zwei Wassertürme\n2:34 Abgleich: über Kreuz gleich, Messbrücke Schritt für Schritt\n3:49 Vier Streifen in der Waage, Aufzug, Pt100\n4:58 Prüfungsaufgabe: R₄ und Brückenspannung\n6:05 Typischer Fehler, Auflösung Teppich, Zusammenfassung\n\nMerke: Die Brücke misst den Unterschied zweier Spannungsteiler, nicht die Spannung selbst.\n\nAbgeglichen ist die Brücke bei R₁ · R₄ = R₂ · R₃ (über Kreuz gleich). Dann gilt Rₓ = R₂ · R₃ / R₁.\n\nRechenbeispiel: R₁ = 100 Ω, R₂ = 200 Ω, R₃ = 150 Ω → R₄ = 300 Ω. Wird R₄ um 1 % größer (303 Ω), liegt die Brückenspannung bei 10 V Versorgung bei rund 22 mV.\n\nVier Dehnmessstreifen in der Vollbrücke: zwei gedehnt, zwei gestaucht, Signal mal vier, Temperatur hebt sich auf. Typisch 2 mV/V, bei 5 V also 10 mV bei voller Last.\n\nVorheriges Video: Richtig messen\nNächstes Video: Der Kondensator (ab 8.12.)\n\nHinweis: Werte im Video sind typische Beispielwerte.\n\n#elektrotechnik #brückenschaltung #azubi"
     }
    ],
    "instagram": [
@@ -2559,7 +2559,7 @@
      "text": "Deine Waage im Bad hat keine Feder. Sie wiegt mit Strom.\n\nDas Metall darin biegt sich nicht einmal einen halben Millimeter, trotzdem stimmt dein Gewicht auf 100 g genau.\n\nDer Trick heißt Brückenschaltung: vier Widerstände, die winzige Änderungen sichtbar machen.\n\nMit Dehnmessstreifen, Abgleich und Prüfungsaufgabe zum Mitrechnen.\n\nJeden Dienstag und Freitag ein neues Video auf YouTube: Watt?! (Link im Profil)\n\n#elektrotechnik #brückenschaltung #elektroniker #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-01",
+   "datum": "2026-12-04",
    "titel": "Video 15 · Brückenschaltung",
    "pruefen": "video15"
   },
@@ -2598,7 +2598,7 @@
      "text": "Deine Waage im Bad hat keine Feder und keinen Zeiger.\n\nDas Metall darin biegt sich nicht einmal einen halben Millimeter, trotzdem stimmt dein Gewicht auf 100 g genau.\n\nSie wiegt mit Strom, mit vier Widerständen. Wie, meinst du?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #brückenschaltung #elektroniker #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-01",
+   "datum": "2026-12-04",
    "titel": "Short 15A · Waage ohne Feder",
    "pruefen": "video15"
   },
@@ -2637,7 +2637,7 @@
      "text": "Prüfungsfrage: Eine Brückenschaltung mit R₁ = 100 Ω, R₂ = 200 Ω und R₃ = 150 Ω.\n\nWie groß muss R₄ sein, damit die Brücke abgeglichen ist: 150, 300 oder 600 Ω?\n\nSchreib deine Lösung in die Kommentare.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #prüfungsfrage #elektroinstallateur #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-01",
+   "datum": "2026-12-04",
    "titel": "Short 15B · Prüfungsfrage Brücke",
    "pruefen": "video15"
   },
@@ -2667,7 +2667,7 @@
    ],
    "tiktok": [],
    "notiz": "Nur auf Instagram.",
-   "datum": "2026-12-01",
+   "datum": "2026-12-04",
    "titel": "Slider zu Video 15 · Brückenschaltung",
    "pruefen": "video15"
   },
@@ -2693,7 +2693,7 @@
       "video17/teile/video17_teil09.mp4"
      ],
      "notiz": "Titel: Lampe flackert in Zeitlupe: Wechselstrom und 50 Hz einfach erklärt | Watt?!",
-     "text": "Du filmst deine Deckenlampe mit dem Handy in Zeitlupe, und auf dem Bildschirm flackert sie: hell, dunkel, hell, dunkel. Du schaust hoch: ruhiges Licht.\n\nKein Dimmer, kein Wackelkontakt. Warum flackert die Lampe?\n\nIn diesem Video lernst du den Wechselstrom: das, was aus jeder Steckdose kommt.\n\nDu siehst, was eine Periode und die Frequenz sind, warum die 230 V in Wahrheit einen Scheitelwert von 325 V haben, woher die 50 Hz kommen, und warum deine Lampe 100-mal pro Sekunde flackert, ohne dass du es siehst.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 5 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen der Elektrotechnik (Studium)\n\nKapitel\n0:00 Lampe flackert in Zeitlupe\n0:20 Worum es geht\n0:40 Gleichstrom, Wechselstrom, Periode und Frequenz, die Handsäge\n1:41 Scheitelwert 325 V und Effektivwert 230 V\n2:50 Woher die 50 Hz kommen, Verbundnetz, Trafo-Brummen\n3:30 Die Lampe flackert mit 100 Hz, Stroboskop-Effekt auf der Baustelle\n4:45 Prüfungsaufgabe: Scheitelwert, Periode, Nulldurchgänge\n5:28 Typischer Fehler, Auflösung, Zusammenfassung\n\nMerke: Wechselspannung läuft als Sinus. Bei uns 50 Hz, also 20 ms pro Periode. Frequenz f = 1 / T.\n\n230 V ist der Effektivwert: er macht in einer Heizung so viel Wärme wie 230 V Gleichspannung. Der Scheitelwert ist û = U · √2 = 325 V. Das Messgerät zeigt U, die Isolation muss û aushalten.\n\nDie 50 Hz kommen aus dem Generator: 50 Umdrehungen pro Sekunde, 3000 pro Minute, in ganz Europa im selben Takt. Ein Trafo brummt mit 100 Hz.\n\nDie Lampe bekommt 100-mal pro Sekunde kurz keine Leistung. Glühlampen sind träge, billige LED-Lampen flackern sichtbar in der Zeitlupe. An drehenden Maschinen braucht es flackerfreies Licht (Stroboskop-Effekt).\n\nTypischer Fehler: Multimeter auf Gleichspannung zeigt am Netz 0 V. Der Schalter gehört auf V~, und vor dem Anfassen gilt der zweipolige Spannungsprüfer.\n\nVorheriges Video: Kondensator\nNächstes Video: Induktion (ab 11.12.)\n\nHinweis: Werte im Video sind die Standardwerte des europäischen Netzes. Arbeiten an Netzspannung nur durch Elektrofachkräfte.\n\n#elektrotechnik #wechselstrom #azubi"
+     "text": "Du filmst deine Deckenlampe mit dem Handy in Zeitlupe, und auf dem Bildschirm flackert sie: hell, dunkel, hell, dunkel. Du schaust hoch: ruhiges Licht.\n\nKein Dimmer, kein Wackelkontakt. Warum flackert die Lampe?\n\nIn diesem Video lernst du den Wechselstrom: das, was aus jeder Steckdose kommt.\n\nDu siehst, was eine Periode und die Frequenz sind, warum die 230 V in Wahrheit einen Scheitelwert von 325 V haben, woher die 50 Hz kommen, und warum deine Lampe 100-mal pro Sekunde flackert, ohne dass du es siehst.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 5 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen der Elektrotechnik (Studium)\n\nKapitel\n0:00 Lampe flackert in Zeitlupe\n0:20 Worum es geht\n0:40 Gleichstrom, Wechselstrom, Periode und Frequenz, die Handsäge\n1:41 Scheitelwert 325 V und Effektivwert 230 V\n2:50 Woher die 50 Hz kommen, Verbundnetz, Trafo-Brummen\n3:30 Die Lampe flackert mit 100 Hz, Stroboskop-Effekt auf der Baustelle\n4:45 Prüfungsaufgabe: Scheitelwert, Periode, Nulldurchgänge\n5:28 Typischer Fehler, Auflösung, Zusammenfassung\n\nMerke: Wechselspannung läuft als Sinus. Bei uns 50 Hz, also 20 ms pro Periode. Frequenz f = 1 / T.\n\n230 V ist der Effektivwert: er macht in einer Heizung so viel Wärme wie 230 V Gleichspannung. Der Scheitelwert ist û = U · √2 = 325 V. Das Messgerät zeigt U, die Isolation muss û aushalten.\n\nDie 50 Hz kommen aus dem Generator: 50 Umdrehungen pro Sekunde, 3000 pro Minute, in ganz Europa im selben Takt. Ein Trafo brummt mit 100 Hz.\n\nDie Lampe bekommt 100-mal pro Sekunde kurz keine Leistung. Glühlampen sind träge, billige LED-Lampen flackern sichtbar in der Zeitlupe. An drehenden Maschinen braucht es flackerfreies Licht (Stroboskop-Effekt).\n\nTypischer Fehler: Multimeter auf Gleichspannung zeigt am Netz 0 V. Der Schalter gehört auf V~, und vor dem Anfassen gilt der zweipolige Spannungsprüfer.\n\nVorheriges Video: Kondensator\nNächstes Video: Induktion (ab 15.12.)\n\nHinweis: Werte im Video sind die Standardwerte des europäischen Netzes. Arbeiten an Netzspannung nur durch Elektrofachkräfte.\n\n#elektrotechnik #wechselstrom #azubi"
     }
    ],
    "instagram": [
@@ -2725,7 +2725,7 @@
      "text": "Du filmst deine Deckenlampe mit dem Handy in Zeitlupe, und auf dem Bildschirm flackert sie. Du schaust hoch: ruhiges Licht. Warum?\n\nAus der Steckdose kommt Wechselstrom. Die Spannung wechselt 50-mal pro Sekunde die Richtung, und die Lampe geht 100-mal pro Sekunde durch Null.\n\nWas Periode und Frequenz sind, warum die 230 V in Wahrheit einen Scheitelwert von 325 V haben, und woher die 50 Hz kommen.\n\nMit Prüfungsaufgabe zum Mitrechnen.\n\nJeden Dienstag und Freitag ein neues Video auf YouTube: Watt?! (Link im Profil)\n\n#elektrotechnik #wechselstrom #elektroniker #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-08",
+   "datum": "2026-12-11",
    "titel": "Video 17 · Wechselstrom",
    "pruefen": "video17"
   },
@@ -2764,7 +2764,7 @@
      "text": "Du filmst deine Deckenlampe in Zeitlupe, und auf dem Handy flackert sie: hell, dunkel, hell, dunkel. Du schaust hoch: ruhiges Licht.\n\nDie Lampe flackert wirklich, 100-mal pro Sekunde, und dein Auge merkt nichts.\n\nWeißt du, warum?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #wechselstrom #elektroniker #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-08",
+   "datum": "2026-12-11",
    "titel": "Short 17A · Lampe in Zeitlupe",
    "pruefen": "video17"
   },
@@ -2803,7 +2803,7 @@
      "text": "Prüfungsfrage: Die Netzspannung hat 230 V Effektivwert.\n\nWie groß ist der Scheitelwert: 230 V, 325 V oder 460 V?\n\nSchreib deine Lösung in die Kommentare.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #prüfungsfrage #elektroinstallateur #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-08",
+   "datum": "2026-12-11",
    "titel": "Short 17B · Prüfungsfrage Scheitelwert",
    "pruefen": "video17"
   },
@@ -2833,7 +2833,7 @@
    ],
    "tiktok": [],
    "notiz": "Nur auf Instagram.",
-   "datum": "2026-12-08",
+   "datum": "2026-12-11",
    "titel": "Slider zu Video 17 · Wechselstrom",
    "pruefen": "video17"
   },
@@ -2859,7 +2859,7 @@
       "video16/teile/video16_teil09.mp4"
      ],
      "notiz": "Titel: Stecker gezogen, Lämpchen leuchtet weiter: Der Kondensator einfach erklärt | Watt?!",
-     "text": "Du ziehst das Netzteil aus der Steckdose, und das kleine Lämpchen dran leuchtet weiter. Zwei, drei Sekunden, dann wird es dunkel.\n\nKein Akku, kein Kabel. Woher kommt der Strom?\n\nIn diesem Video lernst du den Kondensator: ein Bauteil, das Ladung speichert, in jedem Netzteil, Handy und Waschmaschinenmotor.\n\nDu siehst, was Kapazität bedeutet, wie Laden und Entladen mit der Zeitkonstante τ = R · C ablaufen, wie viel Energie in einem Kondensator steckt, und warum du ein Netzteil nie gleich nach dem Ausstecken aufschraubst.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 3 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen der Elektrotechnik (Studium)\n\nKapitel\n0:00 Stecker gezogen, Lämpchen leuchtet weiter\n0:15 Worum es geht\n0:35 Was ein Kondensator ist, Kapazität, der Luftkessel\n1:40 Laden: Zeitkonstante τ = R · C, nach 5 τ voll\n2:39 Entladen, Energie, Entladen vor Arbeiten\n3:54 Netzteil, Fotoblitz, Anlaufkondensator, Reihe und parallel\n5:00 Prüfungsaufgabe: τ, Entladezeit, Energie\n5:56 Typischer Fehler, Auflösung, Zusammenfassung\n\nMerke: Ein Kondensator speichert Ladung. Die Kapazität C (Farad) sagt, wie viel Ladung bei welcher Spannung hineinpasst.\n\nLaden und Entladen: τ = R · C. Nach 1 τ sind 63 % erreicht, nach 5 τ ist der Kondensator praktisch voll bzw. leer (über 99 %).\n\nEnergie: W = ½ · C · U². Beispiel: 470 µF an 325 V sind fast 25 J, und die bleiben nach dem Ausstecken im Netzteil.\n\nVor jeder Arbeit: ausschalten und sichern, warten (5 τ), mit dem Voltmeter am Kondensator nachmessen, erst dann anfassen. Entladen immer über einen Widerstand, nie mit dem Schraubenzieher.\n\nRechenbeispiel: 2200 µF über 1,2 kΩ entladen: τ = 2,64 s, praktisch leer nach rund 13 s; Energie bei 12 V: 0,16 J.\n\nVorheriges Video: Brückenschaltung\nNächstes Video: Wechselstrom 50 Hz (ab 8.12.)\n\nHinweis: Werte im Video sind typische Beispielwerte. Arbeiten an Netzspannung nur durch Elektrofachkräfte.\n\n#elektrotechnik #kondensator #azubi"
+     "text": "Du ziehst das Netzteil aus der Steckdose, und das kleine Lämpchen dran leuchtet weiter. Zwei, drei Sekunden, dann wird es dunkel.\n\nKein Akku, kein Kabel. Woher kommt der Strom?\n\nIn diesem Video lernst du den Kondensator: ein Bauteil, das Ladung speichert, in jedem Netzteil, Handy und Waschmaschinenmotor.\n\nDu siehst, was Kapazität bedeutet, wie Laden und Entladen mit der Zeitkonstante τ = R · C ablaufen, wie viel Energie in einem Kondensator steckt, und warum du ein Netzteil nie gleich nach dem Ausstecken aufschraubst.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 3 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen der Elektrotechnik (Studium)\n\nKapitel\n0:00 Stecker gezogen, Lämpchen leuchtet weiter\n0:15 Worum es geht\n0:35 Was ein Kondensator ist, Kapazität, der Luftkessel\n1:40 Laden: Zeitkonstante τ = R · C, nach 5 τ voll\n2:39 Entladen, Energie, Entladen vor Arbeiten\n3:54 Netzteil, Fotoblitz, Anlaufkondensator, Reihe und parallel\n5:00 Prüfungsaufgabe: τ, Entladezeit, Energie\n5:56 Typischer Fehler, Auflösung, Zusammenfassung\n\nMerke: Ein Kondensator speichert Ladung. Die Kapazität C (Farad) sagt, wie viel Ladung bei welcher Spannung hineinpasst.\n\nLaden und Entladen: τ = R · C. Nach 1 τ sind 63 % erreicht, nach 5 τ ist der Kondensator praktisch voll bzw. leer (über 99 %).\n\nEnergie: W = ½ · C · U². Beispiel: 470 µF an 325 V sind fast 25 J, und die bleiben nach dem Ausstecken im Netzteil.\n\nVor jeder Arbeit: ausschalten und sichern, warten (5 τ), mit dem Voltmeter am Kondensator nachmessen, erst dann anfassen. Entladen immer über einen Widerstand, nie mit dem Schraubenzieher.\n\nRechenbeispiel: 2200 µF über 1,2 kΩ entladen: τ = 2,64 s, praktisch leer nach rund 13 s; Energie bei 12 V: 0,16 J.\n\nVorheriges Video: Brückenschaltung\nNächstes Video: Wechselstrom 50 Hz (ab 11.12.)\n\nHinweis: Werte im Video sind typische Beispielwerte. Arbeiten an Netzspannung nur durch Elektrofachkräfte.\n\n#elektrotechnik #kondensator #azubi"
     }
    ],
    "instagram": [
@@ -2891,7 +2891,7 @@
      "text": "Stecker gezogen, und das Lämpchen am Netzteil leuchtet weiter. Woher kommt der Strom?\n\nIm Netzteil steckt ein Kondensator, der Ladung speichert, und der ist nach dem Ausstecken noch gefährlich.\n\nWas Kapazität bedeutet, wie Laden und Entladen mit τ = R · C ablaufen, und warum du ein Netzteil nie gleich aufschraubst.\n\nMit Prüfungsaufgabe zum Mitrechnen.\n\nJeden Dienstag und Freitag ein neues Video auf YouTube: Watt?! (Link im Profil)\n\n#elektrotechnik #kondensator #elektroniker #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-04",
+   "datum": "2026-12-08",
    "titel": "Video 16 · Kondensator",
    "pruefen": "video16"
   },
@@ -2930,7 +2930,7 @@
      "text": "Stecker gezogen, und das Lämpchen am Netzteil leuchtet weiter. Zwei, drei Sekunden, dann wird es dunkel.\n\nKein Akku, kein Kabel. Irgendwo im Netzteil steckt ein Speicher, und der ist nach dem Ausstecken noch gefährlich.\n\nWeißt du, welcher?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #kondensator #elektroniker #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-04",
+   "datum": "2026-12-08",
    "titel": "Short 16A · Netzteil leuchtet nach",
    "pruefen": "video16"
   },
@@ -2969,7 +2969,7 @@
      "text": "Prüfungsfrage: Ein Elko mit 2200 µF wird über 1,2 kΩ entladen.\n\nWie groß ist die Zeitkonstante τ: 0,26 s, 2,6 s oder 26 s?\n\nSchreib deine Lösung in die Kommentare.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #prüfungsfrage #elektroinstallateur #azubi #wattkanal"
     }
    ],
-   "datum": "2026-12-04",
+   "datum": "2026-12-08",
    "titel": "Short 16B · Prüfungsfrage Zeitkonstante",
    "pruefen": "video16"
   },
@@ -2999,7 +2999,7 @@
    ],
    "tiktok": [],
    "notiz": "Nur auf Instagram.",
-   "datum": "2026-12-04",
+   "datum": "2026-12-08",
    "titel": "Slider zu Video 16 · Kondensator",
    "pruefen": "video16"
   },
