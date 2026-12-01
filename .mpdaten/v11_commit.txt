@@ -39,3 +39,4 @@ Offen für Prüfseite (Asset-Store ~3 MB frei, erst Löschfreigabe von Ivan):
 27.11. 15:50 V14 ccfba02 (Final ebdcf048, TikTok 3e4b443e: Deshalb stumm, Kategorie drei) in YT 444474354 / TT lang 444474463 (Entwurf), md5 Metricool ok, Teile 7+9 neu
 27.11. 16:32 V14 FREIGEGEBEN (Ivan «top ist freigegeben alles vom video mit dem richtig messen»), eingeplant: YT 444527785 18:00, TT lang 444527799 18:30, Story 444527820 18:30, Push 444527836 18:30, 14A 19:00, 14B 20:00, Slider 21:00; 11 Posts nicht-Entwurf
 1.12. 00:15 V15 auf Fr 4.12. verschoben (Ivan «wir schieben das morgige video»), V16 Di 8.12., V17 Fr 11.12.; Seite v177 (Kalender/Fristen/Termine verschoben); V18 noch Fr 11.12. → Konflikt, beim Hauptthread angefragt
+1.12. 22:25 V15 5b436c7 (Final fe54199c, TikTok 4442bbf6, «Wie wiegt die Waage mit Strom?» fallend) Teil 1 neu 300cd3a2; Freigabe nach 22:00 → Fr 4.12. (Frist Do 3.12. 22:00)
