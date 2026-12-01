@@ -14,6 +14,7 @@ Ausgabe: OK / HINWEIS / FEHLER je Punkt, Exit 1 bei FEHLER."""
 import json, os, re, subprocess, sys, tempfile, wave
 import numpy as np
 
+W_FRAGE = {"wie", "was", "wo", "warum", "wann", "wer", "wen", "wem", "welche", "welcher", "welches", "wieviel", "wieso", "weshalb", "woher", "wohin", "wozu", "womit", "wodurch"}
 ABK = {"cat", "kat", "fi", "ls", "rcd", "nin", "din", "vde", "sev", "efz", "qv", "dc", "ac", "pe", "kv", "ma", "ka"}
 ERLAUBT_KURZ = {"jetzt du", "willkommen bei watt", "bis dann bei watt", "genau", "richtig", "merke", "und jetzt du", "zusammengefasst",
                 "die lösung", "die auflösung", "stopp", "was ist da passiert", "worum es geht"}
@@ -96,7 +97,11 @@ def main():
                 h = len(v) // 2
                 e1, e2 = float(np.median(v[:h])), float(np.median(v[-4:]))
                 txt = " ".join(q["text"] for q in s)
-                if e2 > 1.25 * e1 or e2 > 150:
+                erstes = re.sub(r"[^\wäöüß]", "", s[0]["text"].lower())
+                janein = erstes not in W_FRAGE and not any(q["text"].lower().rstrip("?:,.") in W_FRAGE for q in s[:3])
+                if (e2 > 1.25 * e1 or e2 > 150) and janein:
+                    bef.append(("HINWEIS", lw["start"], f"Ja/Nein-Frage endet steigend ({e1:.0f}→{e2:.0f} Hz), bei Entscheidungsfragen erlaubt (Ivan 1.12.: nur W-Fragen fallend): «{txt}»"))
+                elif e2 > 1.25 * e1 or e2 > 150:
                     bef.append(("FEHLER", lw["start"], f"Frage endet steigend ({e1:.0f}→{e2:.0f} Hz): «{txt}»"))
                 else:
                     bef.append(("OK", lw["start"], f"Frage fällt ({e1:.0f}→{e2:.0f} Hz): «{txt[:60]}»"))
