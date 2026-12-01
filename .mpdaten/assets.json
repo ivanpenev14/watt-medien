@@ -273,36 +273,6 @@
   "url": "/_blob/4a5319d8fa1f3c2fdd216588ed671682",
   "fest": true
  },
- "video12/teile/video12_teil0.mp4": {
-  "stand": "fest",
-  "url": "/_blob/7c1fd42611e9e1f7e3a013b2a0574143",
-  "fest": true
- },
- "video12/teile/video12_teil1.mp4": {
-  "stand": "fest",
-  "url": "/_blob/fdecaf83ed6536fd2c332d3855a62874",
-  "fest": true
- },
- "video12/teile/video12_teil2.mp4": {
-  "stand": "fest",
-  "url": "/_blob/dcb0e72a36e99006306239993ab5e7e3",
-  "fest": true
- },
- "video12/teile/video12_teil3.mp4": {
-  "stand": "fest",
-  "url": "/_blob/1b296ba46e6837e08282348f199f34a2",
-  "fest": true
- },
- "video12/teile/video12_teil4.mp4": {
-  "stand": "fest",
-  "url": "/_blob/ea11e9f3849dc20aa04c6db4c4a693b3",
-  "fest": true
- },
- "video12/teile/video12_teil5.mp4": {
-  "stand": "fest",
-  "url": "/_blob/db9a700f21be5bc851a3a07a18610e55",
-  "fest": true
- },
  "video12/shorts_neu2/short12-a_sicherung.mp4": {
   "stand": "remote",
   "url": "/_blob/1562f130ac5322bbd262a12d3649c12e",
@@ -492,46 +462,6 @@
   "stand": "1793551438-4850271",
   "url": "/_blob/593c156253b435b5483d0fe6bb164cee"
  },
- "video13/teile/video13_teil0.mp4": {
-  "stand": "fest",
-  "url": "/_blob/0559b84fdbb43abae1edfac53c84c0eb",
-  "fest": true
- },
- "video13/teile/video13_teil1.mp4": {
-  "stand": "fest",
-  "url": "/_blob/62e6214958936664e678b45375002571",
-  "fest": true
- },
- "video13/teile/video13_teil2.mp4": {
-  "stand": "fest",
-  "url": "/_blob/1bfd4ece6f6d096a280a4fcc37c0468c",
-  "fest": true
- },
- "video13/teile/video13_teil3.mp4": {
-  "stand": "fest",
-  "url": "/_blob/e6f134f6cac93e07348db8a718eb2768",
-  "fest": true
- },
- "video13/teile/video13_teil4.mp4": {
-  "stand": "fest",
-  "url": "/_blob/5b298fe5bb6a6b7324d1086f4b6cdd11",
-  "fest": true
- },
- "video13/teile/video13_teil5.mp4": {
-  "stand": "fest",
-  "url": "/_blob/ee5437f19587add566bda00ab55f468e",
-  "fest": true
- },
- "video13/teile/video13_teil6.mp4": {
-  "stand": "fest",
-  "url": "/_blob/39cc00e846943f5fb5a1c579fd4d33f6",
-  "fest": true
- },
- "video13/teile/video13_teil7.mp4": {
-  "stand": "fest",
-  "url": "/_blob/0a28d3bfe5ac57a4fc33b3fa6fb83dd7",
-  "fest": true
- },
  "video13/story/video13_tiktok_ankuendigung.mp4": {
   "stand": "1793775306-1733432",
   "url": "/_blob/c210b6ef7e75fbc1d5c2190e61034b5c"
@@ -549,11 +479,6 @@
  "video10/teile/video10_teil5.mp4": {
   "stand": "fest-9.11.-pause",
   "url": "/_blob/c22d6904b24c7da3019f88fc55cd8bc1",
-  "fest": true
- },
- "video12/teile/video12_teil6.mp4": {
-  "stand": "fest",
-  "url": "/_blob/922c2e21ea6f57cf9cd1483c6d9c6dcb",
   "fest": true
  },
  "video14/teile/video14_teil00.mp4": {
@@ -882,53 +807,63 @@
  },
  "video17/teile/video17_teil00.mp4": {
   "stand": "fest",
-  "url": "/_blob/d1f4acb0eb8444a6cd97f3e026bc0428",
-  "fest": true
+  "url": "/_blob/e580bab0857bedd69160a5364ee92b64",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/d1f4acb0eb8444a6cd97f3e026bc0428"
  },
  "video17/teile/video17_teil01.mp4": {
   "stand": "fest",
-  "url": "/_blob/c9b7fe9852c24b65d2a9f972b58f2c80",
-  "fest": true
+  "url": "/_blob/31ab693821236957fa5a783f356c6a38",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/c9b7fe9852c24b65d2a9f972b58f2c80"
  },
  "video17/teile/video17_teil02.mp4": {
   "stand": "fest",
-  "url": "/_blob/c6c296ba3038e6dcdc6d5dd375faab57",
-  "fest": true
+  "url": "/_blob/38672b6228248f7946024ce3adc2d9b0",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/c6c296ba3038e6dcdc6d5dd375faab57"
  },
  "video17/teile/video17_teil03.mp4": {
   "stand": "fest",
-  "url": "/_blob/b3dbb8d6300ba62cea4f886a28c5d45c",
-  "fest": true
+  "url": "/_blob/169cefbeaa7b268e864ddde8a5e96148",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/b3dbb8d6300ba62cea4f886a28c5d45c"
  },
  "video17/teile/video17_teil04.mp4": {
   "stand": "fest",
-  "url": "/_blob/dbbdb1a9533c60b4db76d22d5d4a9540",
-  "fest": true
+  "url": "/_blob/fd2c801f007713bb2471f685a13100e9",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/dbbdb1a9533c60b4db76d22d5d4a9540"
  },
  "video17/teile/video17_teil05.mp4": {
   "stand": "fest",
-  "url": "/_blob/dd81f01f2690856396d5117b398833f5",
-  "fest": true
+  "url": "/_blob/6ac26e944d72a74782b8197cce561e08",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/dd81f01f2690856396d5117b398833f5"
  },
  "video17/teile/video17_teil06.mp4": {
   "stand": "fest",
-  "url": "/_blob/2fd2e5b67d5eee13d54450cadb41f5e7",
-  "fest": true
+  "url": "/_blob/718ea6ef2700116e73e2251d1d1a7b19",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/2fd2e5b67d5eee13d54450cadb41f5e7"
  },
  "video17/teile/video17_teil07.mp4": {
   "stand": "fest",
-  "url": "/_blob/ea429a4d3d0903b1e8e4e72df26e81a0",
-  "fest": true
+  "url": "/_blob/96180d62d4a34f9f88f070f4f3daceb0",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/ea429a4d3d0903b1e8e4e72df26e81a0"
  },
  "video17/teile/video17_teil08.mp4": {
   "stand": "fest",
-  "url": "/_blob/c06e87ca74abc897a8a6ad14c5658ac2",
-  "fest": true
+  "url": "/_blob/b73402348122232a92807d9fa7ad7e5d",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/c06e87ca74abc897a8a6ad14c5658ac2"
  },
  "video17/teile/video17_teil09.mp4": {
   "stand": "fest",
-  "url": "/_blob/66988b7556de884d16081d881f07a91b",
-  "fest": true
+  "url": "/_blob/7dc73a882f4d539a04a90189db793454",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/66988b7556de884d16081d881f07a91b"
  },
  "video17/shorts_neu2/short17-a_zeitlupe.mp4": {
   "stand": "fest",
@@ -952,17 +887,17 @@
  },
  "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert.mp4": {
   "stand": "fest",
-  "url": "/_blob/4273e7ff7c37051d05b8d19ff2add369",
+  "url": "/_blob/a0496e1a5be0092d306ad15b2f028f29",
   "fest": true
  },
  "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert_instagram.mp4": {
   "stand": "fest",
-  "url": "/_blob/7123509c9bd712d8d3a329cbfab3fcdf",
+  "url": "/_blob/b2ae3c2e5a44c145bc612eeaaa161efc",
   "fest": true
  },
  "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert_tiktok.mp4": {
   "stand": "fest",
-  "url": "/_blob/d6dc24bb2c52e316049fc44d1d597dd5",
+  "url": "/_blob/199e69ea7bfa79eec69a1f7ec4e52f73",
   "fest": true
  },
  "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert_cover.jpg": {
@@ -1142,17 +1077,17 @@
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante.mp4": {
   "stand": "fest",
-  "url": "/_blob/96636913b007f337c26c16b3292fe84e",
+  "url": "/_blob/abf8fb03aec58e1ed2a76a959f105d95",
   "fest": true
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_instagram.mp4": {
   "stand": "fest",
-  "url": "/_blob/0047d7133076fd7becc97ee0fde913b2",
+  "url": "/_blob/ddc1b8d219faf4bcfb68730cd79039d2",
   "fest": true
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_tiktok.mp4": {
   "stand": "fest",
-  "url": "/_blob/5bb8f160a57621197cec559a5242915c",
+  "url": "/_blob/4e0397b5aa251c17223b23635bb3896b",
   "fest": true
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_cover.jpg": {
