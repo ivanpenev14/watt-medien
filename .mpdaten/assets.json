@@ -1062,53 +1062,63 @@
  },
  "video16/teile/video16_teil00.mp4": {
   "stand": "fest",
-  "url": "/_blob/2156efd9cffb15dff7f7cbf252c5d766",
-  "fest": true
+  "url": "/_blob/31e06a092cf54ab3184e3ae6dc8f0418",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/2156efd9cffb15dff7f7cbf252c5d766"
  },
  "video16/teile/video16_teil01.mp4": {
   "stand": "fest",
-  "url": "/_blob/39b70dcb945fb17426660e4da9172af5",
-  "fest": true
+  "url": "/_blob/3919cc08e8768dd0d714f55f51e76ee8",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/39b70dcb945fb17426660e4da9172af5"
  },
  "video16/teile/video16_teil02.mp4": {
   "stand": "fest",
-  "url": "/_blob/ba7f7f661868aa3dbf82933e97d193c4",
-  "fest": true
+  "url": "/_blob/39e4d27db4097bfc6967ec1aa3c4e36d",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/ba7f7f661868aa3dbf82933e97d193c4"
  },
  "video16/teile/video16_teil03.mp4": {
   "stand": "fest",
-  "url": "/_blob/87fe2393652843e44d8e2a40f84f8d54",
-  "fest": true
+  "url": "/_blob/304c3e0668ec9aa84c19fe3a2d25fe8b",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/87fe2393652843e44d8e2a40f84f8d54"
  },
  "video16/teile/video16_teil04.mp4": {
   "stand": "fest",
-  "url": "/_blob/9a326e2f25ce7027e914ef9ea10050b0",
-  "fest": true
+  "url": "/_blob/e95cef690ee4778e8e1feb683bdb66a8",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/9a326e2f25ce7027e914ef9ea10050b0"
  },
  "video16/teile/video16_teil05.mp4": {
   "stand": "fest",
-  "url": "/_blob/513a6402ea3c383174c72d8bbab66725",
-  "fest": true
+  "url": "/_blob/e22ff0cf13df40991be96b08ea3e15d5",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/513a6402ea3c383174c72d8bbab66725"
  },
  "video16/teile/video16_teil06.mp4": {
   "stand": "fest",
-  "url": "/_blob/6bdfd4b86c5ac98025f0732e57515385",
-  "fest": true
+  "url": "/_blob/76fb3fad2aa486c22fd62965617141c7",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/6bdfd4b86c5ac98025f0732e57515385"
  },
  "video16/teile/video16_teil07.mp4": {
   "stand": "fest",
-  "url": "/_blob/668865e52d766c129aba0673a7e718da",
-  "fest": true
+  "url": "/_blob/450b4f713c14be81000fa27746f8f54a",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/668865e52d766c129aba0673a7e718da"
  },
  "video16/teile/video16_teil08.mp4": {
   "stand": "fest",
-  "url": "/_blob/8eb04b1aebb3dcf5c46d234d9696c67e",
-  "fest": true
+  "url": "/_blob/47fb55f9ca378005fc7ae795db15b157",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/8eb04b1aebb3dcf5c46d234d9696c67e"
  },
  "video16/teile/video16_teil09.mp4": {
   "stand": "fest",
-  "url": "/_blob/81fc26fb0a187b5462c34a038add10f2",
-  "fest": true
+  "url": "/_blob/8c7200597a99a339f67dfe7200782b1d",
+  "fest": true,
+  "alt_1440p_wiederherstellung": "/_blob/81fc26fb0a187b5462c34a038add10f2"
  },
  "video16/shorts_neu2/short16-a_netzteil.mp4": {
   "stand": "fest",
@@ -1132,17 +1142,17 @@
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante.mp4": {
   "stand": "fest",
-  "url": "/_blob/12c2a7a7c08e0c11fa72eb9fda1b53f6",
+  "url": "/_blob/96636913b007f337c26c16b3292fe84e",
   "fest": true
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_instagram.mp4": {
   "stand": "fest",
-  "url": "/_blob/9cbe5b0660ef2850a11eefeb0a00523c",
+  "url": "/_blob/0047d7133076fd7becc97ee0fde913b2",
   "fest": true
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_tiktok.mp4": {
   "stand": "fest",
-  "url": "/_blob/6689f8639bdf315c9ea44113e4a2fc49",
+  "url": "/_blob/5bb8f160a57621197cec559a5242915c",
   "fest": true
  },
  "video16/shorts_neu2/short16-b_pruefungsfrage-zeitkonstante_cover.jpg": {
@@ -1424,5 +1434,10 @@
   "stand": "fest",
   "url": "/_blob/264f2326d35a0593e5e8195e30c9a69b",
   "fest": true
+ },
+ "video16/teile/video16_teil10.mp4": {
+  "stand": "fest",
+  "fest": true,
+  "url": "/_blob/a38fd50ffc339b66ab5c17494b20d8e6"
  }
 }
