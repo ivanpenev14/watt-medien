@@ -1,0 +1,112 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_shorts/1440p60/ShortRohr.mp4",
+   0,
+   42.88,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · ALLTAGSRÄTSEL",
+ "titel": "Magnet im Kupferrohr:\\Nwas bremst ihn?",
+ "hook": {
+  "text": "Zeitlupe?!",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_shorts/1440p60/ShortRohr.mp4",
+   12.0
+  ],
+  "gross": "Zeitlupe",
+  "band": "nichts berührt ihn?!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/short18-c_kupferrohr_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   2.45,
+   "Ein Magnet fällt\\Ndurch ein Kupferrohr."
+  ],
+  [
+   2.79,
+   4.51,
+   "Und er fällt wie in Zeitlupe.",
+   "Gelb"
+  ],
+  [
+   4.65,
+   7.76,
+   "Nichts berührt ihn,\\Nkeine Reibung, kein Luftkissen."
+  ],
+  [
+   8.33,
+   9.4,
+   "Was bremst ihn?",
+   "Gelb"
+  ],
+  [
+   9.76,
+   14.95,
+   "Sein Magnetfeld bewegt sich durch das Kupfer\\Nund erzeugt im Rohr Ströme."
+  ],
+  [
+   15.24,
+   20.12,
+   "Diese Ströme bauen ein eigenes Feld auf,\\Ndas gegen die Bewegung wirkt."
+  ],
+  [
+   20.46,
+   25.92,
+   "Regel von Lenz: Der induzierte Strom\\Nwehrt sich gegen seine Ursache."
+  ],
+  [
+   26.1,
+   30.02,
+   "Genau so bremsen schnelle Züge,\\Nohne dass sich etwas berührt."
+  ],
+  [
+   30.31,
+   34.38,
+   "Fällt der Magnet im Plastikrohr\\Ngenauso langsam?",
+   "Gelb"
+  ],
+  [
+   34.62,
+   36.03,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   36.4,
+   41.18,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Induktion"
+  ],
+  [
+   41.28,
+   44.88,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 41.28,
+  "video": "Induktion",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/stimme/short18-c_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/short18-c_kupferrohr.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/ass/short18-c_kupferrohr_tiktok.ass",
+ "varianten": [
+  "tiktok"
+ ]
+}

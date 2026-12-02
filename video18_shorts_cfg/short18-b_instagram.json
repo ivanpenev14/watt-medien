@@ -1,0 +1,114 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_shorts/1440p60/ShortInduktion.mp4",
+   0,
+   43.9,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · PRÜFUNGSRELEVANT",
+ "titel": "Induktion:\\N1, 100 oder 1000 V?",
+ "hook": {
+  "text": "500 Wdg · 2 mWb · 10 ms",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_shorts/1440p60/ShortInduktion.mp4",
+   15.0
+  ],
+  "gross": "? V",
+  "band": "Prüfungsfrage!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/short18-b_pruefungsfrage-induktion_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   1.07,
+   "Prüfungsfrage!",
+   "Gelb"
+  ],
+  [
+   1.17,
+   3.57,
+   "Eine Spule hat 500 Windungen."
+  ],
+  [
+   3.69,
+   8.75,
+   "Der Fluss steigt in 10 ms\\Nvon 0 auf 2 mWb."
+  ],
+  [
+   9.02,
+   14.74,
+   "Induzierte Spannung:\\N1 V, 100 V oder 1000 V?"
+  ],
+  [
+   15.09,
+   17.0,
+   "Halte kurz an und rechne.",
+   "Gelb"
+  ],
+  [
+   20.02,
+   20.95,
+   "100 V",
+   "Gelb"
+  ],
+  [
+   21.24,
+   29.25,
+   "ΔΦ = 0,002 Wb in 0,01 s,\\Ndas sind 0,2 V je Windung."
+  ],
+  [
+   29.54,
+   32.33,
+   "500 Windungen · 0,2 V = 100 V"
+  ],
+  [
+   32.9,
+   34.11,
+   "Hattest du es richtig?",
+   "Gelb"
+  ],
+  [
+   34.25,
+   35.76,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   36.12,
+   40.89,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Induktion"
+  ],
+  [
+   40.99,
+   45.9,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 40.99,
+  "video": "Induktion",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/stimme/short18-b_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/short18-b_pruefungsfrage-induktion.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/ass/short18-b_pruefungsfrage-induktion_instagram.ass",
+ "varianten": [
+  "instagram"
+ ],
+ "countdown": 17.0
+}

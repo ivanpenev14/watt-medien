@@ -1,0 +1,161 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene01.mp4",
+   0.2,
+   10.9,
+   0
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene06.mp4",
+   16.0,
+   20.3,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene06.mp4",
+   26.0,
+   33.1,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene06.mp4",
+   48.0,
+   54.1,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene06.mp4",
+   61.6,
+   66.0,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene08.mp4",
+   36.9,
+   48.6,
+   0,
+   0.4
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · ALLTAGSRÄTSEL",
+ "titel": "Katze auf dem Herd,\\Nund das Wasser kocht?",
+ "hook": {
+  "text": "Kalt?!",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/media/videos/video18_induktion/1440p60/Szene01.mp4",
+   9.0
+  ],
+  "gross": "Kalt?!",
+  "band": "Katze auf dem Herd",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/short18-a_katze_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   2.27,
+   "Auf dem Herd kocht\\Nein Topf Wasser."
+  ],
+  [
+   2.69,
+   6.59,
+   "Direkt daneben schläft die Katze\\Nauf der eingeschalteten Platte."
+  ],
+  [
+   6.96,
+   10.9,
+   "Dem Wasser die ganze Hitze,\\Nder Katze gar keine.",
+   "Gelb"
+  ],
+  [
+   11.22,
+   16.2,
+   "Der Induktionsherd heizt\\Nnicht die Platte, sondern den Topf."
+  ],
+  [
+   16.68,
+   22.09,
+   "Eine Spule unter dem Glas:\\Nihr Wechselfeld erzeugt Ströme im Topfboden."
+  ],
+  [
+   22.7,
+   26.49,
+   "Nur dort wird es heiß.\\NIn Glas und Fell fließt nichts."
+  ],
+  [
+   26.92,
+   30.0,
+   "Weißt du, warum der Herd\\Nohne Topf gar nicht einschaltet?",
+   "Gelb"
+  ],
+  [
+   30.61,
+   32.12,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   32.73,
+   37.91,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Induktion"
+  ],
+  [
+   38.01,
+   45.62,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 38.01,
+  "video": "Induktion",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/stimme/short18-a_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/short18-a_katze.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video18/shorts/ass/short18-a_katze_tiktok.ass",
+ "varianten": [
+  "tiktok"
+ ]
+}

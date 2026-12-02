@@ -1,0 +1,212 @@
+{
+ "ShortKatze": {
+  "dauer": 43.625,
+  "saetze": [
+   [
+    0.25,
+    2.584,
+    "Auf dem Herd kocht ein Topf Wasser."
+   ],
+   [
+    2.99,
+    6.903,
+    "Direkt daneben liegt die Katze auf der eingeschalteten Kochplatte und schläft."
+   ],
+   [
+    7.262,
+    11.163,
+    "Dem Wasser gibt der Herd die ganze Hitze, der Katze gar keine."
+   ],
+   [
+    11.523,
+    12.313,
+    "Der Grund:"
+   ],
+   [
+    12.615,
+    16.573,
+    "Ein Induktionsherd heizt nicht die Platte, sondern den Topf."
+   ],
+   [
+    16.98,
+    22.355,
+    "Unter dem Glas liegt eine Spule, und ihr Wechselfeld erzeugt im Topfboden Ströme."
+   ],
+   [
+    23.005,
+    24.398,
+    "Nur dort wird es heiß."
+   ],
+   [
+    24.7,
+    26.86,
+    "In Glas und Fell fließt nichts."
+   ],
+   [
+    27.22,
+    30.262,
+    "Weißt du, warum der Herd ohne Topf gar nicht einschaltet?"
+   ],
+   [
+    30.912,
+    32.375,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    32.735,
+    37.599,
+    "Die ganze Erklärung siehst du im Video über Induktion, auf unserem Kanal."
+   ],
+   [
+    38.006,
+    43.625,
+    "Und abonnier Watt?!, zweimal pro Woche ein Thema aus der Elektrotechnik, animiert."
+   ]
+  ]
+ },
+ "ShortInduktion": {
+  "dauer": 43.904,
+  "saetze": [
+   [
+    0.25,
+    1.307,
+    "Prüfungsfrage!"
+   ],
+   [
+    1.469,
+    3.791,
+    "Eine Spule hat fünfhundert Windungen."
+   ],
+   [
+    3.988,
+    9.016,
+    "Der magnetische Fluss steigt in zehn Millisekunden von null auf zwei Milliweber."
+   ],
+   [
+    9.317,
+    11.686,
+    "Wie groß ist die induzierte Spannung:"
+   ],
+   [
+    11.906,
+    15.029,
+    "ein Volt, hundert Volt oder tausend Volt."
+   ],
+   [
+    15.389,
+    17.236,
+    "Halte kurz an und rechne."
+   ],
+   [
+    20.324,
+    21.241,
+    "Hundert Volt."
+   ],
+   [
+    21.543,
+    29.542,
+    "Die Flussänderung sind null Komma null null zwei Weber in null Komma null eins Sekunden, das sind null Komma zwei Volt pro Windung."
+   ],
+   [
+    29.844,
+    32.642,
+    "Und mal fünfhundert Windungen ergibt das hundert Volt."
+   ],
+   [
+    33.199,
+    34.326,
+    "Hattest du es richtig?"
+   ],
+   [
+    34.546,
+    36.009,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    36.125,
+    40.688,
+    "Die ganze Erklärung siehst du im Video über Induktion, auf unserem Kanal."
+   ],
+   [
+    40.99,
+    43.904,
+    "Und abonnier Watt?!, damit dir kein Thema fehlt."
+   ]
+  ]
+ },
+ "ShortRohr": {
+  "dauer": 42.882,
+  "saetze": [
+   [
+    0.25,
+    2.735,
+    "Ein Magnet fällt durch ein Kupferrohr."
+   ],
+   [
+    3.094,
+    4.731,
+    "Und er fällt wie in Zeitlupe."
+   ],
+   [
+    4.952,
+    7.982,
+    "Nichts berührt ihn, keine Reibung, kein Luftkissen."
+   ],
+   [
+    8.632,
+    9.654,
+    "Was bremst ihn."
+   ],
+   [
+    10.06,
+    15.18,
+    "Sein Magnetfeld bewegt sich durch das Kupfer, und das erzeugt im Rohr Ströme."
+   ],
+   [
+    15.54,
+    20.405,
+    "Diese Ströme bauen ein eigenes Magnetfeld auf, und das wirkt gegen die Bewegung."
+   ],
+   [
+    20.765,
+    22.321,
+    "Das ist die Regel von Lenz:"
+   ],
+   [
+    22.518,
+    26.175,
+    "Der induzierte Strom wehrt sich immer gegen seine Ursache."
+   ],
+   [
+    26.396,
+    30.308,
+    "Genau so bremsen schnelle Züge, ohne dass sich etwas berührt."
+   ],
+   [
+    30.61,
+    31.319,
+    "Rate mal:"
+   ],
+   [
+    31.516,
+    34.616,
+    "Fällt der Magnet in einem Plastikrohr genauso langsam?"
+   ],
+   [
+    34.918,
+    36.242,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    36.404,
+    41.083,
+    "Die ganze Erklärung siehst du im Video über Induktion, auf unserem Kanal."
+   ],
+   [
+    41.28,
+    42.883,
+    "Und abonnier Watt?!"
+   ]
+  ]
+ }
+}

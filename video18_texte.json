@@ -1,0 +1,94 @@
+{
+ "lang": {
+  "datei": "video18_final_1440p.mp4",
+  "thumbnail": "video18_thumbnail.png",
+  "thumbnail_b": "video18_thumbnail_b.png",
+  "datum": "2026-12-11 08:00",
+  "titel": "Katze schläft auf dem Induktionsherd und das Wasser kocht? Induktion erklärt | Watt?!",
+  "beschreibung": "Auf dem Herd kocht ein Topf Wasser.\n\nDirekt daneben schläft die Katze auf der eingeschalteten Kochplatte, und ihr passiert nichts.\n\nWo bleibt die Hitze?\n\nIn diesem Video lernst du, was Induktion ist: Ein Magnetfeld, das sich ändert, erzeugt in einer Spule eine Spannung.\n\nDu siehst den Versuch mit Magnet, Spule und Voltmeter, das Induktionsgesetz U = N · ΔΦ/Δt, die Regel von Lenz mit dem Magneten im Kupferrohr und der Wirbelstrombremse, und warum der Induktionsherd nur den Topf heizt.\n\nDazu eine Prüfungsaufgabe zum Mitrechnen: 500 Windungen, Fluss von 0 auf 2 mWb in 10 ms.\n\nPasst zu: Elektroniker/in Lernfeld 1–2 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen Elektrotechnik, Magnetismus und Induktion.\n\nKapitel:\n0:00 Katze auf dem Herd\n0:15 Worum es geht\n0:31 Magnet und Spule\n1:24 Induktionsgesetz\n2:24 Regel von Lenz\n3:13 Der Induktionsherd\n4:28 Prüfungsaufgabe\n5:13 Typischer Fehler und Zusammenfassung\n\nNächstes Video: Schutzleiter, wozu der dritte Stift am Stecker da ist (ab 15.12.).\n\nWatt?! erklärt Elektrotechnik animiert, zweimal pro Woche, für Lehre, Berufsschule und alle, die es wissen wollen.",
+  "tags": [
+   "Induktion",
+   "elektromagnetische Induktion",
+   "Induktionsgesetz",
+   "Lenzsche Regel",
+   "Wirbelstrom",
+   "Induktionsherd",
+   "Magnetfeld Spule",
+   "Faraday",
+   "Wirbelstrombremse",
+   "Elektrotechnik",
+   "Elektroniker Ausbildung",
+   "Elektroinstallateur EFZ",
+   "Gesellenprüfung",
+   "QV Elektro",
+   "Berufsschule Elektro",
+   "Watt?!"
+  ],
+  "tiktok_text": "Die Katze schläft auf der eingeschalteten Herdplatte, und daneben kocht das Wasser.\n\nIhr passiert nichts.\n\nWo bleibt die Hitze?\n\nEin Induktionsherd heizt nicht die Platte, sondern den Topf.\n\nWie das geht, siehst du hier.\n\nMit Magnet, Spule, Kupferrohr und einer Prüfungsaufgabe zum Mitrechnen.\n\nJeden Dienstag und Freitag ein neues Video auf YouTube: Watt?! (Link im Profil)\n\n#elektrotechnik #induktion #elektroniker #azubi #wattkanal",
+  "tiktok_titel": "Katze auf dem Herd, und das Wasser kocht?!",
+  "story": {
+   "text_tiktok_push": "Neues Video: Induktion.\n\nDie Katze schläft auf dem eingeschalteten Induktionsherd, und daneben kocht das Wasser.\n\nWo bleibt die Hitze?\n\nGanzes Video auf YouTube: Watt?! (Link im Profil)",
+   "instagram": "video18_story_instagram.mp4",
+   "tiktok_ankuendigung": "video18_tiktok_ankuendigung.mp4"
+  }
+ },
+ "shorts": [
+  {
+   "datei": "video18_short18-a_katze.mp4",
+   "datei_instagram": "video18_short18-a_katze_instagram.mp4",
+   "datei_tiktok": "video18_short18-a_katze_tiktok.mp4",
+   "cover": "video18_short18-a_katze_cover.jpg",
+   "datum": "2026-12-11 19:00",
+   "titel": "Katze schläft auf dem Induktionsherd: Warum bleibt sie kalt? #shorts",
+   "beschreibung": "Das Wasser kocht, die Katze daneben auf der eingeschalteten Platte schläft.\n\nEin Induktionsherd heizt nicht die Platte, sondern den Topf.\n\nGanze Erklärung: Video \"Induktion\" auf dem Kanal Watt?!\n\n#elektrotechnik #induktion #shorts",
+   "tags": [
+    "Induktion",
+    "Induktionsherd",
+    "Katze",
+    "Elektrotechnik",
+    "shorts"
+   ],
+   "reel_text": "Die Katze schläft auf der eingeschalteten Herdplatte, und daneben kocht das Wasser.\n\nIhr passiert nichts.\n\nEin Induktionsherd heizt nicht die Platte, sondern den Topf.\n\nWeißt du, warum er ohne Topf gar nicht einschaltet?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #induktion #elektroniker #azubi #wattkanal"
+  },
+  {
+   "datei": "video18_short18-b_pruefungsfrage-induktion.mp4",
+   "datei_instagram": "video18_short18-b_pruefungsfrage-induktion_instagram.mp4",
+   "datei_tiktok": "video18_short18-b_pruefungsfrage-induktion_tiktok.mp4",
+   "cover": "video18_short18-b_pruefungsfrage-induktion_cover.jpg",
+   "datum": "2026-12-11 20:00",
+   "titel": "Prüfungsfrage: 500 Windungen, 2 mWb in 10 ms, welche Spannung? #shorts",
+   "beschreibung": "Eine Spule hat 500 Windungen.\n\nDer Fluss steigt in 10 ms von 0 auf 2 mWb.\n\nInduzierte Spannung: 1 V, 100 V oder 1000 V?\n\nDie ganze Erklärung: Video \"Induktion\" auf dem Kanal Watt?!\n\n#elektrotechnik #prüfungsfrage #shorts",
+   "tags": [
+    "Prüfungsfrage",
+    "Induktion",
+    "Induktionsgesetz",
+    "Elektroinstallateur",
+    "shorts"
+   ],
+   "reel_text": "Prüfungsfrage: Eine Spule hat 500 Windungen.\n\nDer magnetische Fluss steigt in 10 ms von 0 auf 2 mWb.\n\nWie groß ist die induzierte Spannung: 1 V, 100 V oder 1000 V?\n\nSchreib deine Lösung in die Kommentare.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #prüfungsfrage #elektroinstallateur #azubi #wattkanal"
+  },
+  {
+   "datei": "video18_short18-c_kupferrohr.mp4",
+   "datei_instagram": "video18_short18-c_kupferrohr_instagram.mp4",
+   "datei_tiktok": "video18_short18-c_kupferrohr_tiktok.mp4",
+   "cover": "video18_short18-c_kupferrohr_cover.jpg",
+   "datum": "2026-12-12 19:00",
+   "titel": "Magnet fällt in Zeitlupe durch ein Kupferrohr: Was bremst ihn? #shorts",
+   "beschreibung": "Ein Magnet fällt durch ein Kupferrohr, wie in Zeitlupe.\n\nNichts berührt ihn.\n\nDas ist die Regel von Lenz.\n\nGanze Erklärung: Video \"Induktion\" auf dem Kanal Watt?!\n\n#elektrotechnik #induktion #shorts",
+   "tags": [
+    "Lenzsche Regel",
+    "Kupferrohr",
+    "Wirbelstrom",
+    "Induktion",
+    "shorts"
+   ],
+   "reel_text": "Ein Magnet fällt durch ein Kupferrohr, und er fällt wie in Zeitlupe.\n\nNichts berührt ihn.\n\nWas bremst ihn?\n\nDas ist die Regel von Lenz.\n\nRate mal: Fällt er in einem Plastikrohr genauso langsam?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #induktion #elektroniker #azubi #wattkanal"
+  }
+ ],
+ "karussell": {
+  "ordner": "video18_karussell",
+  "datum": "2026-12-11 21:00",
+  "text": "Die Katze schläft auf dem eingeschalteten Induktionsherd, und daneben kocht das Wasser.\n\nWo bleibt die Hitze?\n\nIn 10 Folien: Magnet und Spule, das Induktionsgesetz U = N · ΔΦ/Δt, die Regel von Lenz, Wirbelströme und warum der Induktionsherd nur den Topf heizt.\n\nDazu eine Aufgabe zum Selberrechnen, die Lösung steht auf Folie 8.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #induktion #elektroniker #azubi #wattkanal"
+ },
+ "tiktok": true
+}

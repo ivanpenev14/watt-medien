@@ -1,0 +1,106 @@
+{
+ "folien": [
+  {
+   "art": "titel",
+   "oben": "Alltagsrätsel",
+   "zahl": "Kalt?!",
+   "titel": "Die Katze schläft auf der eingeschalteten Herdplatte. Daneben kocht das Wasser. Wo bleibt die Hitze?"
+  },
+  {
+   "art": "text",
+   "kopf": "Magnet und Spule",
+   "zeilen": [
+    "Magnet ruht in der Spule: 0 V",
+    "Magnet rein: Zeiger nach rechts",
+    "Magnet raus: Zeiger nach links",
+    "Schneller bewegt: größerer Ausschlag"
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Das ist Induktion",
+   "zeilen": [
+    "Ein Magnetfeld, das sich ändert,",
+    "erzeugt in einer Spule eine Spannung.",
+    "Nicht das Feld selbst, seine Änderung.",
+    "1 Wb/s = 1 V. Entdeckt von Faraday, 1831"
+   ]
+  },
+  {
+   "art": "formel",
+   "kopf": "Induktionsgesetz",
+   "formel": "U = N · ΔΦ / Δt",
+   "legende": [
+    [
+     "U",
+     "induzierte Spannung in V"
+    ],
+    [
+     "N",
+     "Windungszahl"
+    ],
+    [
+     "ΔΦ",
+     "Flussänderung in Wb (Weber)"
+    ],
+    [
+     "Δt",
+     "Zeit der Änderung in s"
+    ]
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Regel von Lenz",
+   "zeilen": [
+    "Der induzierte Strom wirkt seiner Ursache entgegen.",
+    "Magnet im Kupferrohr fällt wie in Zeitlupe.",
+    "Wirbelstrombremse im Zug: bremst ohne Berührung.",
+    "Deshalb das Minus in der Formel."
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Der Induktionsherd",
+   "zeilen": [
+    "Flache Spule unter dem Glas, 20–50 kHz",
+    "Wechselfeld geht durch den Topfboden",
+    "Wirbelströme im Stahl: Wärme von innen",
+    "Glas und Fell leiten nicht: bleiben kalt"
+   ]
+  },
+  {
+   "art": "frage",
+   "kopf": "Prüfungsfrage",
+   "frage": "Wie groß ist die induzierte Spannung?",
+   "werte": [
+    "N = 500 Windungen",
+    "Φ steigt von 0 auf 2 mWb",
+    "Δt = 10 ms"
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Lösung",
+   "schritte": [
+    "ΔΦ = 2 mWb = 0,002 Wb",
+    "Δt = 10 ms = 0,01 s",
+    "0,002 Wb / 0,01 s = 0,2 Wb/s = 0,2 V je Windung",
+    "U = 500 · 0,2 V"
+   ],
+   "ergebnis": "U = 100 V"
+  },
+  {
+   "art": "fehler",
+   "kopf": "Typischer Fehler",
+   "falsch": "Mit dem Fluss Φ rechnen statt mit der Änderung ΔΦ, oder 10 ms als 10 s stehen lassen (1000× zu klein).",
+   "richtig": "Nur die Änderung zählt: U = N · ΔΦ/Δt, und Δt in Sekunden (10 ms = 0,01 s)."
+  },
+  {
+   "art": "cta",
+   "titel": "Ganzes Video auf YouTube",
+   "unter": "Link im Profil",
+   "bild": "video18/video18_thumbnail.png"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "alt": "stimme/s01.wav",
+ "align": "stimme/s01.align.json",
+ "ziel": "stimme/s01_neu",
+ "modus": "neutral",
+ "gruppen": [
+  {"von": 4, "bis": 4, "text": "Wo bleibt die Hitze.", "take": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/frag/h_t3",
+   "vorher": "Das Wasser bekommt die ganze Hitze, und die Katze bekommt gar keine."}
+ ]
+}

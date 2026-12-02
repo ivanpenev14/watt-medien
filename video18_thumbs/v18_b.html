@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>Watt?! V18 B</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;padding:0;background:#0E2232;width:1280px;height:720px;overflow:hidden}svg{display:block}
+text{font-family:'Inter',sans-serif}</style></head><body>
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#16324A"/><stop offset=".6" stop-color="#0F2638"/><stop offset="1" stop-color="#0A1826"/></linearGradient>
+<radialGradient id="hgLicht" cx=".62" cy=".5" r=".6">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<linearGradient id="chrom" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6B7886"/><stop offset=".3" stop-color="#D5DDE5"/><stop offset=".48" stop-color="#FFFFFF"/>
+  <stop offset=".7" stop-color="#A9B5C1"/><stop offset="1" stop-color="#55616E"/></linearGradient>
+<linearGradient id="koerper" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#1B3550"/><stop offset=".28" stop-color="#4E86B3"/><stop offset=".45" stop-color="#6FA7D4"/>
+  <stop offset=".62" stop-color="#2F5A80"/><stop offset="1" stop-color="#0E2237"/></linearGradient>
+<linearGradient id="gelbBand" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#B98400"/><stop offset=".28" stop-color="#FFD21F"/><stop offset=".45" stop-color="#FFF0A0"/>
+  <stop offset=".62" stop-color="#F2B300"/><stop offset="1" stop-color="#8F6400"/></linearGradient>
+<linearGradient id="glanzOben" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFF" stop-opacity=".75"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="rotGriff" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FF8A8F"/><stop offset=".4" stop-color="#E8303B"/><stop offset="1" stop-color="#7E1118"/></linearGradient>
+<linearGradient id="schwarzGriff" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#5A6774"/><stop offset=".4" stop-color="#1E2A36"/><stop offset="1" stop-color="#070C12"/></linearGradient>
+<radialGradient id="funke" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".3" stop-color="#FFE27A" stop-opacity=".7"/>
+  <stop offset="1" stop-color="#FFC400" stop-opacity="0"/></radialGradient>
+<radialGradient id="gruenGlow" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#5FCB6E" stop-opacity=".55"/><stop offset="1" stop-color="#5FCB6E" stop-opacity="0"/></radialGradient>
+<filter id="unscharf" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="schatten" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<linearGradient id="txtY" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFE98A"/><stop offset=".55" stop-color="#FFC400"/><stop offset="1" stop-color="#FFA600"/></linearGradient>
+<radialGradient id="links" cx="0" cy="0" r=".75" gradientTransform="scale(1 1.2)"><stop offset="0" stop-color="#0A1826" stop-opacity=".8"/>
+  <stop offset=".55" stop-color="#0A1826" stop-opacity=".3"/><stop offset="1" stop-color="#0A1826" stop-opacity="0"/></radialGradient>
+<radialGradient id="vignette" cx=".65" cy=".55" r=".85"><stop offset=".55" stop-color="#000" stop-opacity="0"/>
+  <stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<linearGradient id="glas" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#2A3A4C"/><stop offset=".5" stop-color="#16222E"/><stop offset="1" stop-color="#0B141D"/></linearGradient>
+<linearGradient id="rahmen" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C9D3DD"/><stop offset=".5" stop-color="#8C9AA8"/><stop offset="1" stop-color="#5C6B7A"/></linearGradient>
+<linearGradient id="topfG" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#F3F6F9"/><stop offset=".35" stop-color="#C5CFD9"/><stop offset=".7" stop-color="#8E9CAB"/><stop offset="1" stop-color="#5B6977"/></linearGradient>
+<linearGradient id="wasserG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#7FE0F2"/><stop offset="1" stop-color="#2FA7C4"/></linearGradient>
+<radialGradient id="dampf" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glut" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#FF8A3D" stop-opacity=".8"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></radialGradient>
+<radialGradient id="kaltG" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity=".45"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<linearGradient id="fell" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#F3B65E"/><stop offset="1" stop-color="#C98430"/></linearGradient>
+<radialGradient id="anzG" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#FF4A52" stop-opacity=".9"/><stop offset="1" stop-color="#FF4A52" stop-opacity="0"/></radialGradient></defs>
+
+<rect width="1280" height="720" fill="url(#hg)"/><rect width="1280" height="720" fill="url(#hgLicht)"/>
+<g transform="translate(760,690) scale(0.95)">
+<polygon points="-620,30 620,30 540,-330 -540,-330" fill="#000" opacity=".45" transform="translate(14,22)"/>
+<polygon points="-600,20 600,20 520,-320 -520,-320" fill="url(#rahmen)" stroke="#0B1622" stroke-width="12" stroke-linejoin="round"/>
+<polygon points="-570,0 570,0 494,-300 -494,-300" fill="url(#glas)" stroke="#0B1622" stroke-width="8" stroke-linejoin="round"/>
+<ellipse cx="-270" cy="-150" rx="200" ry="110" fill="none" stroke="#7E90A3" stroke-width="5" opacity=".9"/>
+<ellipse cx="-270" cy="-150" rx="16" ry="9" fill="none" stroke="#7E90A3" stroke-width="4"/>
+<ellipse cx="270" cy="-150" rx="300" ry="190" fill="url(#kaltG)"/>
+<ellipse cx="270" cy="-150" rx="200" ry="110" fill="none" stroke="#7E90A3" stroke-width="5" opacity=".9"/>
+<ellipse cx="270" cy="-150" rx="16" ry="9" fill="none" stroke="#7E90A3" stroke-width="4"/>
+<rect x="-230" y="-70" width="460" height="52" rx="14" fill="#0A1420" stroke="#0B1622" stroke-width="4"/>
+<circle cx="-120" cy="-44" r="46" fill="url(#anzG)"/>
+<text x="-120" y="-28" text-anchor="middle" font-size="46" font-weight="900" fill="#FF5A62">9</text>
+<circle cx="120" cy="-44" r="46" fill="url(#anzG)"/>
+<text x="120" y="-28" text-anchor="middle" font-size="46" font-weight="900" fill="#FF5A62">9</text>
+<circle cx="-30" cy="-44" r="9" fill="#3A4A5C"/>
+<circle cx="0" cy="-44" r="9" fill="#3A4A5C"/>
+<circle cx="30" cy="-44" r="9" fill="#3A4A5C"/>
+</g>
+<g transform="translate(520,560) scale(0.62)">
+<ellipse cx="0" cy="0" rx="240" ry="60" fill="url(#glut)"/>
+<rect x="-180" y="-300" width="360" height="300" rx="26" fill="url(#topfG)" stroke="#0B1622" stroke-width="10"/>
+<ellipse cx="0" cy="0" rx="180" ry="48" fill="#8E9CAB" stroke="#0B1622" stroke-width="8"/>
+<rect x="-180" y="-300" width="360" height="280" rx="26" fill="url(#topfG)" stroke="none"/>
+<rect x="-172" y="-294" width="344" height="270" fill="none" stroke="#0B1622" stroke-width="0"/>
+<rect x="-310" y="-260" width="120" height="40" rx="18" fill="#1B2733" stroke="#0B1622" stroke-width="8"/>
+<rect x="190" y="-260" width="120" height="40" rx="18" fill="#1B2733" stroke="#0B1622" stroke-width="8"/>
+<ellipse cx="0" cy="-300" rx="186" ry="62" fill="#6F7E8D" stroke="#0B1622" stroke-width="10"/>
+<ellipse cx="0" cy="-300" rx="160" ry="48" fill="url(#wasserG)"/>
+<circle cx="-70" cy="-306" r="14" fill="#FFF" opacity=".85"/>
+<circle cx="-20" cy="-290" r="10" fill="#FFF" opacity=".85"/>
+<circle cx="40" cy="-312" r="16" fill="#FFF" opacity=".85"/>
+<circle cx="90" cy="-296" r="11" fill="#FFF" opacity=".85"/>
+<circle cx="10" cy="-318" r="8" fill="#FFF" opacity=".85"/>
+<circle cx="-110" cy="-296" r="9" fill="#FFF" opacity=".85"/>
+<circle cx="120" cy="-312" r="7" fill="#FFF" opacity=".85"/>
+<circle cx="-60" cy="-420" r="70" fill="url(#dampf)" opacity="0.9"/>
+<circle cx="30" cy="-480" r="90" fill="url(#dampf)" opacity="0.85"/>
+<circle cx="-10" cy="-570" r="100" fill="url(#dampf)" opacity="0.7"/>
+<circle cx="90" cy="-640" r="95" fill="url(#dampf)" opacity="0.55"/>
+<circle cx="-80" cy="-690" r="85" fill="url(#dampf)" opacity="0.45"/>
+<circle cx="40" cy="-780" r="90" fill="url(#dampf)" opacity="0.3"/>
+</g>
+<g transform="translate(1010,510) scale(0.56)">
+<ellipse cx="0" cy="70" rx="300" ry="50" fill="#000" opacity=".35"/>
+<path d="M 190,20 C 330,-10 340,-150 200,-140 C 120,-135 90,-80 120,-60" fill="none" stroke="#0B1622" stroke-width="46" stroke-linecap="round"/>
+<path d="M 190,20 C 330,-10 340,-150 200,-140 C 120,-135 90,-80 120,-60" fill="none" stroke="#C98430" stroke-width="30" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="290" ry="130" fill="url(#fell)" stroke="#0B1622" stroke-width="10"/>
+<path d="M -60,-120 q 25,40 0,90" fill="none" stroke="#B57426" stroke-width="12" stroke-linecap="round"/>
+<path d="M 20,-120 q 25,40 0,90" fill="none" stroke="#B57426" stroke-width="12" stroke-linecap="round"/>
+<path d="M 100,-120 q 25,40 0,90" fill="none" stroke="#B57426" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="-90" cy="95" rx="55" ry="28" fill="url(#fell)" stroke="#0B1622" stroke-width="8"/>
+<ellipse cx="-10" cy="105" rx="55" ry="28" fill="url(#fell)" stroke="#0B1622" stroke-width="8"/>
+<polygon points="-300,-60 -320,-170 -230,-110" fill="url(#fell)" stroke="#0B1622" stroke-width="9" stroke-linejoin="round"/>
+<polygon points="-150,-60 -130,-170 -220,-110" fill="url(#fell)" stroke="#0B1622" stroke-width="9" stroke-linejoin="round"/>
+<polygon points="-290,-80 -303,-145 -245,-105" fill="#F2B8B8"/>
+<polygon points="-160,-80 -147,-145 -205,-105" fill="#F2B8B8"/>
+<circle cx="-225" cy="-30" r="110" fill="url(#fell)" stroke="#0B1622" stroke-width="10"/>
+<path d="M -285,-35 q 25,22 50,0" fill="none" stroke="#0B1622" stroke-width="8" stroke-linecap="round"/>
+<path d="M -215,-35 q 25,22 50,0" fill="none" stroke="#0B1622" stroke-width="8" stroke-linecap="round"/>
+<polygon points="-237,5 -213,5 -225,22" fill="#D9707A"/>
+<path d="M -225,22 q -12,22 -30,8 M -225,22 q 12,22 30,8" fill="none" stroke="#0B1622" stroke-width="5" stroke-linecap="round"/>
+<line x1="-285" y1="0" x2="-395" y2="10" stroke="#FFF" stroke-width="4" opacity=".85"/>
+<line x1="-285" y1="18" x2="-395" y2="14" stroke="#FFF" stroke-width="4" opacity=".85"/>
+<line x1="-285" y1="34" x2="-395" y2="16" stroke="#FFF" stroke-width="4" opacity=".85"/>
+<line x1="-165" y1="0" x2="-55" y2="10" stroke="#FFF" stroke-width="4" opacity=".85"/>
+<line x1="-165" y1="18" x2="-55" y2="14" stroke="#FFF" stroke-width="4" opacity=".85"/>
+<line x1="-165" y1="34" x2="-55" y2="16" stroke="#FFF" stroke-width="4" opacity=".85"/>
+<text x="-110" y="-200" font-size="54" font-weight="900" fill="#FFF" opacity="0.95" stroke="#0B1622" stroke-width="6" paint-order="stroke">z</text>
+<text x="-60" y="-270" font-size="70" font-weight="900" fill="#FFF" opacity="0.8" stroke="#0B1622" stroke-width="6" paint-order="stroke">z</text>
+<text x="10" y="-360" font-size="90" font-weight="900" fill="#FFF" opacity="0.6" stroke="#0B1622" stroke-width="6" paint-order="stroke">z</text>
+</g>
+<rect width="1280" height="720" fill="url(#vignette)"/>
+<rect width="1280" height="720" fill="url(#links)"/>
+<g font-weight="900">
+ <text x="40" y="246" font-size="220" fill="none" stroke="#0B1622" stroke-width="26" stroke-linejoin="round">Eiskalt</text>
+ <text x="40" y="246" font-size="220" fill="url(#txtY)">Eiskalt</text>
+</g>
+<g transform="translate(50,299) rotate(-4)">
+ <rect x="0" y="0" width="651" height="70" rx="14" fill="#F2545B" stroke="#0B1622" stroke-width="6"/>
+ <text x="35" y="51" font-size="44" font-weight="800" fill="#FFF">und das Wasser kocht?!</text>
+</g>
+<text x="40" y="680" font-size="64" font-weight="900" fill="#FFF">Watt<tspan fill="#22D3EE">?</tspan><tspan fill="#FFC400">!</tspan></text>
+</svg></body></html>

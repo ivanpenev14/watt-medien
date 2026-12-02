@@ -1,0 +1,557 @@
+{
+ "Szene01": {
+  "dauer": 15.48,
+  "saetze": [
+   [
+    0.2,
+    2.13,
+    "Auf dem Herd kocht ein Topf Wasser."
+   ],
+   [
+    2.55,
+    6.27,
+    "Direkt daneben liegt die Katze auf der Kochplatte und schläft."
+   ],
+   [
+    6.74,
+    8.27,
+    "Die Platte ist eingeschaltet."
+   ],
+   [
+    8.66,
+    12.54,
+    "Das Wasser bekommt die ganze Hitze, und die Katze bekommt gar keine."
+   ],
+   [
+    12.87,
+    13.98,
+    "Wo bleibt die Hitze."
+   ]
+  ]
+ },
+ "Szene02": {
+  "dauer": 15.94,
+  "saetze": [
+   [
+    0.2,
+    1.5,
+    "Willkommen bei Watt?!"
+   ],
+   [
+    2.45,
+    4.18,
+    "Heute geht es um Induktion:"
+   ],
+   [
+    4.51,
+    8.38,
+    "wie ein Magnetfeld Strom erzeugt, ohne dass sich etwas berührt."
+   ],
+   [
+    8.74,
+    15.04,
+    "Und am Ende weißt du, warum der Induktionsherd nur den Topf heizt, und wann die Platte trotzdem heiß wird."
+   ]
+  ]
+ },
+ "Szene03": {
+  "dauer": 52.58,
+  "saetze": [
+   [
+    0.2,
+    1.66,
+    "Du brauchst nur drei Dinge:"
+   ],
+   [
+    2.1,
+    6.03,
+    "eine Spule aus Draht, ein Voltmeter und einen Magneten."
+   ],
+   [
+    6.57,
+    11.01,
+    "Liegt der Magnet still in der Spule, zeigt das Voltmeter null Volt."
+   ],
+   [
+    11.45,
+    13.4,
+    "Egal, wie stark der Magnet ist."
+   ],
+   [
+    13.86,
+    18.44,
+    "Jetzt bewegst du den Magneten in die Spule hinein, und der Zeiger zuckt nach rechts."
+   ],
+   [
+    18.88,
+    21.36,
+    "Ziehst du ihn heraus, zuckt er nach links."
+   ],
+   [
+    21.64,
+    25.11,
+    "Und bewegst du ihn schneller, schlägt der Zeiger weiter aus."
+   ],
+   [
+    25.53,
+    26.72,
+    "Das ist Induktion:"
+   ],
+   [
+    27.05,
+    31.23,
+    "Ein Magnetfeld, das sich ändert, erzeugt in einer Spule eine Spannung."
+   ],
+   [
+    31.7,
+    34.26,
+    "Nicht das Feld selbst, sondern seine Änderung."
+   ],
+   [
+    34.67,
+    36.92,
+    "Genau das passiert auch im Fahrraddynamo."
+   ],
+   [
+    37.39,
+    39.15,
+    "Stehst du, ist das Licht aus."
+   ],
+   [
+    39.65,
+    44.16,
+    "Fährst du, dreht sich ein Magnet an einer Spule vorbei, und die Lampe leuchtet."
+   ],
+   [
+    44.56,
+    46.76,
+    "Je schneller du fährst, desto heller."
+   ],
+   [
+    47.25,
+    51.55,
+    "Entdeckt hat das Michael Faraday im Jahr achtzehnhunderteinunddreißig."
+   ]
+  ]
+ },
+ "Szene04": {
+  "dauer": 59.92,
+  "saetze": [
+   [
+    0.2,
+    3.2,
+    "Wie groß die Spannung wird, sagt das Induktionsgesetz."
+   ],
+   [
+    3.56,
+    5.95,
+    "Dafür brauchst du den magnetischen Fluss."
+   ],
+   [
+    6.33,
+    10.45,
+    "Er heißt Phi und beschreibt, wie viel Magnetfeld durch die Spule geht."
+   ],
+   [
+    10.86,
+    12.67,
+    "Seine Einheit ist das Weber."
+   ],
+   [
+    13.06,
+    14.7,
+    "Die induzierte Spannung ist dann:"
+   ],
+   [
+    15.08,
+    18.52,
+    "Uh gleich Enn mal Delta Phi durch Delta t."
+   ],
+   [
+    19.14,
+    27.09,
+    "Enn ist die Windungszahl der Spule, Delta Phi die Änderung des Flusses, und Delta t die Zeit, in der sich der Fluss ändert."
+   ],
+   [
+    27.66,
+    30.53,
+    "Ein Weber pro Sekunde ergibt genau ein Volt."
+   ],
+   [
+    31.25,
+    32.92,
+    "Und das heißt dreierlei."
+   ],
+   [
+    33.53,
+    35.51,
+    "Mehr Windungen, mehr Spannung."
+   ],
+   [
+    35.95,
+    38.72,
+    "Eine größere Flussänderung, mehr Spannung."
+   ],
+   [
+    39.28,
+    42.95,
+    "Und dieselbe Änderung in kürzerer Zeit, auch mehr Spannung."
+   ],
+   [
+    43.72,
+    45.35,
+    "Schau noch einmal auf den Magneten."
+   ],
+   [
+    45.71,
+    49.83,
+    "Was passiert, wenn er mitten in der Spule liegen bleibt, mit seinem ganzen Feld."
+   ],
+   [
+    51.41,
+    51.84,
+    "Nichts."
+   ],
+   [
+    52.5,
+    54.78,
+    "Der Fluss ist groß, aber er ändert sich nicht."
+   ],
+   [
+    55.42,
+    58.47,
+    "Delta Phi ist null, und damit ist auch die Spannung null."
+   ]
+  ]
+ },
+ "Szene05": {
+  "dauer": 49.38,
+  "saetze": [
+   [
+    0.2,
+    2.16,
+    "Jetzt schauen wir uns das Vorzeichen an."
+   ],
+   [
+    2.5,
+    6.5,
+    "In der Formel steht eigentlich ein Minus, und das hat eine Bedeutung."
+   ],
+   [
+    6.88,
+    10.42,
+    "Der induzierte Strom wirkt immer seiner Ursache entgegen."
+   ],
+   [
+    10.69,
+    12.1,
+    "Das ist die Regel von Lenz."
+   ],
+   [
+    12.46,
+    14.28,
+    "Du siehst es an einem Kupferrohr."
+   ],
+   [
+    14.78,
+    18.46,
+    "Lässt du einen Magneten hineinfallen, fällt er wie in Zeitlupe."
+   ],
+   [
+    18.9,
+    19.9,
+    "Nichts berührt ihn."
+   ],
+   [
+    20.31,
+    27.6,
+    "Aber sein bewegtes Feld erzeugt im Rohr Ströme, und diese Ströme bauen ein Feld auf, das den Magneten bremst."
+   ],
+   [
+    28.21,
+    31.95,
+    "Schiebst du den Magneten in die Spule, wehrt sich die Spule dagegen."
+   ],
+   [
+    32.22,
+    34.45,
+    "Ziehst du ihn heraus, hält sie ihn fest."
+   ],
+   [
+    34.91,
+    39.74,
+    "Genau so bremsen schnelle Züge und Lastwagen, mit einer Wirbelstrombremse:"
+   ],
+   [
+    40.15,
+    48.23,
+    "ein Metallteil dreht sich im Magnetfeld, und die induzierten Ströme bremsen es, ganz ohne Reibung und ohne Verschleiß."
+   ]
+  ]
+ },
+ "Szene06": {
+  "dauer": 74.69,
+  "saetze": [
+   [
+    0.2,
+    2.28,
+    "Und damit zurück zum Herd."
+   ],
+   [
+    2.85,
+    5.48,
+    "Unter der Glasplatte liegt eine flache Spule."
+   ],
+   [
+    5.89,
+    15.73,
+    "Durch sie fließt ein Wechselstrom mit rund zwanzig bis fünfzig Kilohertz, also ein Magnetfeld, das sich zehntausende Male pro Sekunde umdreht."
+   ],
+   [
+    16.04,
+    20.04,
+    "Steht ein Topf darauf, geht dieses Wechselfeld durch den Topfboden."
+   ],
+   [
+    20.33,
+    23.58,
+    "Und im Metall passiert, was wir eben gesehen haben:"
+   ],
+   [
+    23.88,
+    25.64,
+    "Es werden Ströme induziert."
+   ],
+   [
+    26.04,
+    32.69,
+    "Sie laufen im Boden im Kreis, deshalb heißen sie Wirbelströme, und Strom durch Widerstand macht Wärme."
+   ],
+   [
+    33.06,
+    37.21,
+    "Der Topf heizt also von innen heraus, und das Wasser kocht."
+   ],
+   [
+    37.68,
+    42.46,
+    "Das leise Brummen beim Kochen kommt von diesem Feld, es lässt den Topfboden mitschwingen."
+   ],
+   [
+    42.7,
+    47.45,
+    "Die Glasplatte leitet keinen Strom, also fließen in ihr keine Wirbelströme."
+   ],
+   [
+    48.01,
+    51.06,
+    "Sie wird nur warm, wo der heiße Topf sie berührt."
+   ],
+   [
+    51.45,
+    54.11,
+    "Und im Fell einer Katze fließt auch nichts."
+   ],
+   [
+    54.71,
+    56.15,
+    "Dazu kommt noch etwas:"
+   ],
+   [
+    56.73,
+    61.23,
+    "Der Herd prüft über die Spule, ob überhaupt ein Metalltopf da liegt."
+   ],
+   [
+    61.62,
+    65.62,
+    "Fehlt er, gibt das Feld keine Leistung ab, und die Anzeige blinkt."
+   ],
+   [
+    66.17,
+    68.48,
+    "Deshalb funktioniert auch der Magnet-Test:"
+   ],
+   [
+    69.08,
+    73.41,
+    "Bleibt ein Magnet am Topfboden hängen, taugt der Topf für Induktion."
+   ]
+  ]
+ },
+ "Szene07": {
+  "dauer": 44.59,
+  "saetze": [
+   [
+    0.2,
+    0.98,
+    "Jetzt du."
+   ],
+   [
+    1.55,
+    3.45,
+    "Eine Spule hat fünfhundert Windungen."
+   ],
+   [
+    3.72,
+    8.63,
+    "Der magnetische Fluss steigt in zehn Millisekunden von null auf zwei Milliweber."
+   ],
+   [
+    9.13,
+    11.39,
+    "Wie groß ist die induzierte Spannung."
+   ],
+   [
+    13.38,
+    16.63,
+    "Uh gleich Enn mal Delta Phi durch Delta t."
+   ],
+   [
+    17.2,
+    19.82,
+    "Die Flussänderung sind zwei Milliweber."
+   ],
+   [
+    20.12,
+    22.77,
+    "Das sind nullkommanullnullzwei Weber."
+   ],
+   [
+    23.23,
+    25.35,
+    "Die Zeit sind zehn Millisekunden."
+   ],
+   [
+    25.63,
+    28.14,
+    "Das sind nullkommanulleins Sekunden."
+   ],
+   [
+    28.59,
+    35.08,
+    "Nullkommanullnullzwei durch nullkommanulleins, das ergibt nullkommazwei Weber pro Sekunde."
+   ],
+   [
+    35.36,
+    38.05,
+    "Das sind nullkommazwei Volt pro Windung."
+   ],
+   [
+    38.37,
+    41.87,
+    "Und mal fünfhundert Windungen ergibt das hundert Volt."
+   ],
+   [
+    42.27,
+    43.31,
+    "Hattest du es richtig?"
+   ]
+  ]
+ },
+ "Szene08": {
+  "dauer": 73.39,
+  "saetze": [
+   [
+    0.2,
+    2.01,
+    "Ein typischer Fehler in der Prüfung:"
+   ],
+   [
+    2.31,
+    5.25,
+    "Viele rechnen mit dem Fluss statt mit seiner Änderung."
+   ],
+   [
+    5.69,
+    8.63,
+    "Ändert sich der Fluss nicht, kommt aber null heraus."
+   ],
+   [
+    9.05,
+    15.32,
+    "Und wer die Zeit in Millisekunden stehen lässt, bekommt ein Ergebnis, das tausendmal zu klein ist."
+   ],
+   [
+    16.04,
+    16.94,
+    "Zusammengefasst."
+   ],
+   [
+    17.27,
+    18.27,
+    "Induktion heißt:"
+   ],
+   [
+    18.51,
+    25.23,
+    "Eine Änderung des Magnetfelds erzeugt eine Spannung, Uh gleich Enn mal Delta Phi durch Delta t."
+   ],
+   [
+    25.78,
+    29.89,
+    "Der induzierte Strom wirkt seiner Ursache entgegen, das ist Lenz."
+   ],
+   [
+    30.3,
+    34.5,
+    "Und Wirbelströme heizen Metall von innen, so wie im Topfboden."
+   ],
+   [
+    34.76,
+    36.93,
+    "Und damit ist auch die Katze erklärt."
+   ],
+   [
+    37.2,
+    42.41,
+    "Der Herd heizt nur, wo Wirbelströme fließen können, also im Metall des Topfs."
+   ],
+   [
+    43.09,
+    48.58,
+    "Glas und Fell leiten keinen Strom, und ohne Topf gibt die Platte gar keine Leistung ab."
+   ],
+   [
+    49.12,
+    49.79,
+    "Aber Achtung:"
+   ],
+   [
+    50.18,
+    55.23,
+    "Nach dem Kochen ist die Platte unter dem Topf warm bis heiß, vom Topf selbst."
+   ],
+   [
+    55.71,
+    58.22,
+    "Dafür leuchtet die Restwärme-Anzeige."
+   ],
+   [
+    58.8,
+    60.21,
+    "Also runter mit der Katze."
+   ],
+   [
+    60.57,
+    63.22,
+    "Im nächsten Video geht es um den Schutzleiter:"
+   ],
+   [
+    63.94,
+    68.14,
+    "Wozu ist der dritte Stift am Stecker da, und was passiert, wenn er fehlt."
+   ],
+   [
+    68.64,
+    71.06,
+    "Abonnier Watt?!, damit du es nicht verpasst."
+   ],
+   [
+    71.52,
+    72.48,
+    "Bis dann bei Watt?!"
+   ]
+  ]
+ }
+}
