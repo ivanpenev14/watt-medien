@@ -387,10 +387,10 @@ class WeihnachtsFilm(WattScene):
         self.play(FadeIn(sb), FadeOut(e_b), FadeOut(n_b), kt.animate.move_to(P(0, -2.35)), run_time=self.rt(0.5, 15))
         # Satz 15: 0,9 V pro Kartoffel, 3 in Reihe ≈ 2,7 V, LED braucht ≈ 2 V
         self.bis(15)
-        v1 = badge("≈ 0,9 V", GELB, NAVY, 40).move_to(K.m + P(0, -0.1))
+        v1 = badge("≈ 0,9 V", GELB, NAVY, 36).move_to(P(0, -1.0))  # unter der Kartoffel (Mediaplan 2.12.)
         self.play(FadeOut(kt), FadeOut(sb), FadeIn(v1, scale=0.7), run_time=0.5)
         self.wait(self.rt(0.8, 15, wort="drei"))
-        rechnung = MT("3 · 0,9 V ≈ <span foreground='#FFC400'>2,7 V</span>", 44, WEISS, BOLD).move_to(P(0, -1.6))
+        rechnung = MT("3 · 0,9 V ≈ <span foreground='#FFC400'>2,7 V</span>", 44, WEISS, BOLD).move_to(P(0, -1.9))
         self.play(FadeIn(rechnung, shift=UP * 0.3), run_time=0.5)
         self.wait(self.rt(1.2, 15, wort="genug"))
         lb2 = badge("LED braucht ≈ 2 V", ROT_HELL, WEISS, 30).move_to(P(0, -2.45))
@@ -414,8 +414,8 @@ class WeihnachtsFilm(WattScene):
         bg = badge("gekocht", GELB, NAVY, 30).next_to(gek, DOWN, buff=0.3)
         self.play(FadeIn(roh), FadeIn(gek), FadeIn(tr), FadeIn(br), FadeIn(bg), run_time=0.5)
         self.add(fl1, fl2, fl3, fl4)
-        zehn = MT("Innenwiderstand ≈ <span foreground='#FFC400'>ein Zehntel</span>", 32, WEISS, BOLD).move_to(P(0, -0.9))
-        mehr = badge("zehnmal besser", CYAN, NAVY, 30).move_to(P(0, -1.7))
+        zehn = MT("Innenwiderstand ≈ <span foreground='#FFC400'>ein Zehntel</span>", 32, WEISS, BOLD).move_to(P(0, -1.3))
+        mehr = badge("zehnmal besser", CYAN, NAVY, 30).move_to(P(0, -2.1))
         self.play(FadeIn(zehn, shift=UP * 0.2), run_time=0.4)
         self.play(FadeIn(mehr), run_time=self.rt(0.4, 17))
         # Satz 17: zurueck an den Tisch, Familie froh, Kartoffelbatterie leuchtet, Frohe Weihnachten
