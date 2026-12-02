@@ -1,0 +1,148 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20w/media/videos/video20_shorts/1440p60/ShortKartoffel_55.mp4",
+   0,
+   55.13,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · WEIHNACHTEN",
+ "titel": "Licht aus an Weihnachten:\\NKartoffeln als Batterie?",
+ "hook": {
+  "text": "Kartoffel?!",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20w/media/videos/video20_shorts/1440p60/ShortKartoffel_55.mp4",
+   15.79
+  ],
+  "gross": "Kartoffel?!",
+  "band": "Licht aus an Weihnachten",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts/short20-x_kartoffel_cover.jpg"
+ },
+ "captions": [
+  [
+   0.0,
+   4.26,
+   "Heiligabend, Raclette auf dem Tisch,\\Nund plötzlich ist das Licht aus."
+  ],
+  [
+   4.57,
+   6.41,
+   "Nur der Ofen glüht noch nach."
+  ],
+  [
+   6.72,
+   8.5,
+   "Dann hat der Sohn eine Idee:"
+  ],
+  [
+   8.81,
+   11.8,
+   "Zinknagel und Kupfermünze\\Nin eine gekochte Kartoffel,"
+  ],
+  [
+   11.71,
+   14.94,
+   "drei Kartoffeln in Reihe,\\Neine LED dazwischen."
+  ],
+  [
+   15.25,
+   16.36,
+   "Und sie leuchtet.",
+   "Gelb"
+  ],
+  [
+   16.67,
+   18.09,
+   "Woher kommt der Strom?",
+   "Gelb"
+  ],
+  [
+   18.4,
+   19.93,
+   "Nicht aus der Kartoffel."
+  ],
+  [
+   20.24,
+   21.96,
+   "Die Energie steckt im Zink:"
+  ],
+  [
+   22.27,
+   26.77,
+   "Es löst sich langsam auf und gibt Elektronen ab,\\Ndas Kupfer nimmt sie an."
+  ],
+  [
+   27.08,
+   29.89,
+   "Zwei verschiedene Metalle,\\Ndas ist der Trick.",
+   "Gelb"
+  ],
+  [
+   30.2,
+   34.33,
+   "Die Kartoffel ist nur die Salzbrücke,\\Ndurch die die Ladung wandert."
+  ],
+  [
+   34.64,
+   40.18,
+   "Rund 0,9 V pro Kartoffel, drei in Reihe\\Nfast 3 V, genug für eine LED."
+  ],
+  [
+   40.48,
+   41.66,
+   "Und warum gekocht?",
+   "Gelb"
+  ],
+  [
+   41.96,
+   46.26,
+   "Beim Kochen platzen die Zellwände,\\Nder Innenwiderstand sinkt auf ein Zehntel,"
+  ],
+  [
+   46.17,
+   49.07,
+   "und erst dann fließt genug Strom."
+  ],
+  [
+   49.38,
+   51.76,
+   "Frohe Weihnachten,\\Nund probier es aus.",
+   "Gelb"
+  ]
+ ],
+ "extras": [
+  [
+   52.29,
+   56.4,
+   "Stempel",
+   "Abonnieren"
+  ]
+ ],
+ "endkarte": {
+  "ab": 52.29,
+  "video": "Innenwiderstand",
+  "zeile": "Mehr dazu auf YouTube",
+  "vorspann": {
+   "youtube": "Mehr dazu:",
+   "tiktok": "Mehr dazu auf YouTube:",
+   "instagram": "Mehr dazu: Link in Bio"
+  }
+ },
+ "audio": "video20/stimme/shortkartoffel_stumm55.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts/short20-x_kartoffel_stumm.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts/ass/short20-x_kartoffel_stumm_youtube.ass",
+ "varianten": [
+  "youtube"
+ ]
+}

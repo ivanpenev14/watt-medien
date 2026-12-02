@@ -1,0 +1,6 @@
+WATT?! VIDEO 20 (Weihnachtsspecial Fr 18.12.2026) und Weihnachts-Short (Fr 25.12.2026) – SPRECHTEXT
+Quelle für die Stimme (elevenlabs_tts.py). Zahlen ausgeschrieben. W-Fragen mit Punkt, wenn die Melodie fallen soll.
+Short: 400 bis 800 Zeichen. Zahlen vor der Vertonung in den Faktencheck (0,9 V je Kartoffel Zink/Kupfer; gekocht ≈ zehnfacher Strom, Golberg/Rabinowitch 2010).
+
+===== shortkartoffel =====
+Heiligabend, Raclette auf dem Tisch, und plötzlich ist das Licht aus. Nur der Ofen glüht noch nach. Dann hat der Sohn eine Idee: Zinknagel und Kupfermünze in eine gekochte Kartoffel, drei Kartoffeln in Reihe, eine LED dazwischen. Und sie leuchtet. Woher kommt der Strom. Nicht aus der Kartoffel. Die Energie steckt im Zink: Es löst sich langsam auf und gibt Elektronen ab, das Kupfer nimmt sie an. Zwei verschiedene Metalle, das ist der Trick. Die Kartoffel ist nur die Salzbrücke, durch die die Ladung wandert. Rund null Komma neun Volt pro Kartoffel, drei in Reihe fast drei Volt, genug für eine LED. Und warum gekocht. Beim Kochen platzen die Zellwände, der Innenwiderstand sinkt etwa auf ein Zehntel, und erst dann fließt genug Strom. Frohe Weihnachten, und probier es aus. Mehr davon zweimal pro Woche bei Watt?!
