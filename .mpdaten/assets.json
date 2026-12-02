@@ -483,63 +483,63 @@
  },
  "video14/teile/video14_teil00.mp4": {
   "stand": "fest",
-  "url": "/_blob/d402d2d04e5e3b695da9e386c32502c1",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/36d9f0a979bf780b954d80bff12b275c"
+  "url": "/_blob/36d9f0a979bf780b954d80bff12b275c",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil01.mp4": {
   "stand": "fest",
-  "url": "/_blob/b3ae423f75d7e0df286e6bdf1b637ad9",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/fff442d25b34e76fd55d2d6b3138b2f2"
+  "url": "/_blob/fff442d25b34e76fd55d2d6b3138b2f2",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil02.mp4": {
   "stand": "fest",
-  "url": "/_blob/5c6c0a76b56eb3bb783b8af6bf8ccde4",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/6e3468924de6464bb5c003dd59e124de"
+  "url": "/_blob/6e3468924de6464bb5c003dd59e124de",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil03.mp4": {
   "stand": "fest",
-  "url": "/_blob/64a8d258e8d41dc37bd7c619dae5821b",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/a03ea8d29b929f4db263b8119a6172df"
+  "url": "/_blob/a03ea8d29b929f4db263b8119a6172df",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil04.mp4": {
   "stand": "fest",
-  "url": "/_blob/f86d0af6646914a14f6f2fc7951192c6",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/f1bcba685eb5715dfab9deff4a2264bf"
+  "url": "/_blob/f1bcba685eb5715dfab9deff4a2264bf",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil05.mp4": {
   "stand": "fest",
-  "url": "/_blob/976e711869bca7ebee1cb07b0d52c53c",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/695f8742f8b9285f2cb056121924eca8"
+  "url": "/_blob/695f8742f8b9285f2cb056121924eca8",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil06.mp4": {
   "stand": "fest",
-  "url": "/_blob/d6bf897eded8805a55f72fe40827a532",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/03d5ce5f2d0a8f09135803e9170dd534"
+  "url": "/_blob/03d5ce5f2d0a8f09135803e9170dd534",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil07.mp4": {
   "stand": "fest",
-  "url": "/_blob/daf8d4e39b19487a595b6afbe72c6624",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/25512d2934ed5764173c916dde69f1e7"
+  "url": "/_blob/25512d2934ed5764173c916dde69f1e7",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil08.mp4": {
   "stand": "fest",
-  "url": "/_blob/aeeded243af592a86cba8799d70bdbad",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/655fbb30438fcff3f8ce026b8ae4a22b"
+  "url": "/_blob/655fbb30438fcff3f8ce026b8ae4a22b",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/teile/video14_teil09.mp4": {
   "stand": "fest",
-  "url": "/_blob/d25ef62af63a82bc4a4f3cf8cff7b93b",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/ceddb07defe549d3c0f4109d2921dc01"
+  "url": "/_blob/ceddb07defe549d3c0f4109d2921dc01",
+  "nur_1440p_wiederherstellung": true
  },
  "video14/shorts_neu2/short14-a_knall.mp4": {
   "stand": "fest",
@@ -608,69 +608,69 @@
  },
  "video15/teile/video15_teil00.mp4": {
   "stand": "fest",
-  "url": "/_blob/300cd3a2d6c9f20fdca2a56c3457bfac",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/60ff9371a9bc5fb7839b10f8d9b4d40b"
+  "url": "/_blob/60ff9371a9bc5fb7839b10f8d9b4d40b",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil01.mp4": {
   "stand": "fest",
-  "url": "/_blob/8757b702ba688e20d66a8c54dca5f6b8",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/6c971b1e4780e6d96ffdb6fa4e5b0358"
+  "url": "/_blob/6c971b1e4780e6d96ffdb6fa4e5b0358",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil02.mp4": {
   "stand": "fest",
-  "url": "/_blob/a3d9b760a9eafa3c4c834ff9a1230468",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/b2bdd62b163f1fdef4f0a862e4a8948d"
+  "url": "/_blob/b2bdd62b163f1fdef4f0a862e4a8948d",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil03.mp4": {
   "stand": "fest",
-  "url": "/_blob/395edbada99f9878f8bd209d68992c74",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/447422f54ce56964712886aeb9e11fed"
+  "url": "/_blob/447422f54ce56964712886aeb9e11fed",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil04.mp4": {
   "stand": "fest",
-  "url": "/_blob/fa7dc73f2353e1332c70aa34c4eb1a4b",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/51077f2e3c09a22accc6f69502da0d83"
+  "url": "/_blob/51077f2e3c09a22accc6f69502da0d83",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil05.mp4": {
   "stand": "fest",
-  "url": "/_blob/d0489707996c47e09c04c15779adb112",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/2db4addee2d70975aeaf718304201bff"
+  "url": "/_blob/2db4addee2d70975aeaf718304201bff",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil06.mp4": {
   "stand": "fest",
-  "url": "/_blob/fb16492deb75cc57bb371bfc3fe10c2a",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/9340cb98d044b577f862d798640688e5"
+  "url": "/_blob/9340cb98d044b577f862d798640688e5",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil07.mp4": {
   "stand": "fest",
-  "url": "/_blob/e5905c503095074c0acab59fd7c84094",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/0cf8d351f91f5d5decf7c5189dc52cca"
+  "url": "/_blob/0cf8d351f91f5d5decf7c5189dc52cca",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil08.mp4": {
   "stand": "fest",
-  "url": "/_blob/3347576a7539a5b7dfc1872f0237c0f9",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/016d7ec3e9e20671bf1cbf2b06d2cd88"
+  "url": "/_blob/016d7ec3e9e20671bf1cbf2b06d2cd88",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil09.mp4": {
   "stand": "fest",
-  "url": "/_blob/1dab7e5dd39c5236ab5d1c26fd261b25",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/ae6deee2a9cc1e4cda904eca0d70087a"
+  "url": "/_blob/ae6deee2a9cc1e4cda904eca0d70087a",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/teile/video15_teil10.mp4": {
   "stand": "fest",
-  "url": "/_blob/2076d324b6e0ad494f4ef3bb2d21a437",
   "fest": true,
-  "alt_1440p_wiederherstellung": "/_blob/47fa83b5b17bdfd5d1d16eeeb3982e4f"
+  "url": "/_blob/47fa83b5b17bdfd5d1d16eeeb3982e4f",
+  "nur_1440p_wiederherstellung": true
  },
  "video15/shorts_neu2/short15-a_waage.mp4": {
   "stand": "fest",
