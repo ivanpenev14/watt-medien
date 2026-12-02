@@ -12,3 +12,8 @@
 | Zwei verschiedene Metalle nötig (gleiche Metalle: 0 V) | ok | Grundprinzip galvanische Zelle |
 
 Polung im Bild: Kupfer = Pluspol, Zink = Minuspol; LED-Anode (+, langes Bein) an Kupfer, Kathode an Zink. Elektronenfluss aussen von Zink über die LED zum Kupfer.
+
+## Nachtrag 2.12. (Filmfassung «Papa, die Kartoffel leuchtet!»)
+- «verzinkter Nagel und ein Stück Kupferdraht»: Zink = verzinkte Oberfläche des Nagels (Minuspol), Kupferdraht statt Münze (Ivan 2.12.: «geht nicht Draht?») – blanker Kupferdraht funktioniert gleich wie eine Kupfermünze. Noch zu prüfen (Web): typische Spannung Zn/Cu-Kartoffelzelle 0,8–0,9 V.
+- «Gekocht leitet sie zehnmal besser als roh»: vereinfachte Aussage für Innenwiderstand ≈ ein Zehntel (Golberg/Rabinowitch/Alon 2010: bis zu 10× Leistung nach 8 min Kochen). Im Bild steht «Innenwiderstand ≈ ein Zehntel».
+- «LED dran, langes Bein an Kupfer, das ist Plus»: langes Bein = Anode (+), korrekt.

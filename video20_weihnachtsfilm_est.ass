@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,52,&H00FAF7F5,&H00FAF7F5,&H0026180A,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,100,100,0,1
+Style: Gelb,Inter,52,&H0000C4FF,&H0000C4FF,&H0026180A,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,100,100,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.43,Cap,,0,0,0,,{\pos(540,1470)}Heiligabend, Raclette, die\Nganze Familie am Tisch.
+Dialogue: 0,0:00:03.48,0:00:05.79,Gelb,,0,0,0,,{\pos(540,1470)}Und plötzlich: Licht aus.
+Dialogue: 0,0:00:05.83,0:00:08.23,Cap,,0,0,0,,{\pos(540,1470)}Nur der Raclette-Ofen\Nglüht noch.
+Dialogue: 0,0:00:08.29,0:00:10.26,Cap,,0,0,0,,{\pos(540,1470)}Da hat der Sohn eine Idee:
+Dialogue: 0,0:00:10.31,0:00:13.44,Cap,,0,0,0,,{\pos(540,1470)}Die gekochten Kartoffeln\Nwerden zur Batterie.
+Dialogue: 0,0:00:13.49,0:00:17.59,Cap,,0,0,0,,{\pos(540,1470)}In jede kommt ein verzinkter\NNagel und ein Stück Kupferdraht.
+Dialogue: 0,0:00:17.64,0:00:21.64,Cap,,0,0,0,,{\pos(540,1470)}Drei in Reihe: Nagel an den\NKupferdraht der nächsten.
+Dialogue: 0,0:00:21.69,0:00:24.87,Cap,,0,0,0,,{\pos(540,1470)}LED dran, langes Bein an\NKupfer, das ist Plus.
+Dialogue: 0,0:00:24.92,0:00:26.36,Gelb,,0,0,0,,{\pos(540,1470)}Und sie leuchtet.
+Dialogue: 0,0:00:26.41,0:00:28.44,Cap,,0,0,0,,{\pos(540,1470)}Aber woher kommt der Strom.
+Dialogue: 0,0:00:28.49,0:00:31.68,Gelb,,0,0,0,,{\pos(540,1470)}Nicht aus der Kartoffel,\Nsondern aus dem Zink.
+Dialogue: 0,0:00:31.73,0:00:36.92,Cap,,0,0,0,,{\pos(540,1470)}Das Zink löst sich langsam auf und gibt\NElektronen ab, das Kupfer nimmt sie an.
+Dialogue: 0,0:00:36.97,0:00:42.40,Gelb,,0,0,0,,{\pos(540,1470)}Zwei verschiedene Metalle, das ist der\NTrick, die Kartoffel ist nur die Salzbrücke.
+Dialogue: 0,0:00:42.45,0:00:48.00,Cap,,0,0,0,,{\pos(540,1470)}Etwa null Komma neun Volt pro Kartoffel,\Ndrei in Reihe fast drei, genug für eine LED.
+Dialogue: 0,0:00:48.05,0:00:50.99,Cap,,0,0,0,,{\pos(540,1470)}Gekocht leitet sie\Nzehnmal besser als roh.
+Dialogue: 0,0:00:51.04,0:00:53.95,Gelb,,0,0,0,,{\pos(540,1470)}Frohe Weihnachten,\Nund probier es aus.

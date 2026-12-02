@@ -1,0 +1,182 @@
+{
+ "ShortKartoffel": {
+  "dauer": 62.86,
+  "saetze": [
+   [
+    0.0,
+    4.759,
+    "Heiligabend, Raclette auf dem Tisch, und plötzlich ist das Licht aus."
+   ],
+   [
+    5.209,
+    7.209,
+    "Nur der Ofen glüht noch nach."
+   ],
+   [
+    7.659,
+    9.59,
+    "Dann hat der Sohn eine Idee:"
+   ],
+   [
+    10.04,
+    16.936,
+    "Zinknagel und Kupfermünze in eine gekochte Kartoffel, drei Kartoffeln in Reihe, eine LED dazwischen."
+   ],
+   [
+    17.386,
+    18.559,
+    "Und sie leuchtet."
+   ],
+   [
+    19.009,
+    20.526,
+    "Woher kommt der Strom."
+   ],
+   [
+    20.976,
+    22.631,
+    "Nicht aus der Kartoffel."
+   ],
+   [
+    23.081,
+    24.943,
+    "Die Energie steckt im Zink:"
+   ],
+   [
+    25.393,
+    30.428,
+    "Es löst sich langsam auf und gibt Elektronen ab, das Kupfer nimmt sie an."
+   ],
+   [
+    30.878,
+    33.981,
+    "Zwei verschiedene Metalle, das ist der Trick."
+   ],
+   [
+    34.431,
+    39.052,
+    "Die Kartoffel ist nur die Salzbrücke, durch die die Ladung wandert."
+   ],
+   [
+    39.502,
+    45.709,
+    "Rund null Komma neun Volt pro Kartoffel, drei in Reihe fast drei Volt, genug für eine LED."
+   ],
+   [
+    46.159,
+    47.4,
+    "Und warum gekocht."
+   ],
+   [
+    47.85,
+    55.85,
+    "Beim Kochen platzen die Zellwände, der Innenwiderstand sinkt etwa auf ein Zehntel, und erst dann fließt genug Strom."
+   ],
+   [
+    56.3,
+    58.921,
+    "Frohe Weihnachten, und probier es aus."
+   ],
+   [
+    59.371,
+    62.06,
+    "Mehr davon zweimal pro Woche bei Watt?!"
+   ]
+  ]
+ },
+ "WeihnachtsFilm": {
+  "dauer": 54.147,
+  "saetze": [
+   [
+    0.0,
+    3.03,
+    "Heiligabend, Raclette, die ganze Familie am Tisch."
+   ],
+   [
+    3.48,
+    4.329,
+    "Und plötzlich:"
+   ],
+   [
+    4.779,
+    5.385,
+    "Licht aus."
+   ],
+   [
+    5.835,
+    7.835,
+    "Nur der Raclette-Ofen glüht noch."
+   ],
+   [
+    8.285,
+    9.861,
+    "Da hat der Sohn eine Idee:"
+   ],
+   [
+    10.311,
+    13.038,
+    "Die gekochten Kartoffeln werden zur Batterie."
+   ],
+   [
+    13.488,
+    17.185,
+    "In jede kommt ein verzinkter Nagel und ein Stück Kupferdraht."
+   ],
+   [
+    17.635,
+    18.483,
+    "Drei in Reihe:"
+   ],
+   [
+    18.933,
+    21.236,
+    "Nagel an den Kupferdraht der nächsten."
+   ],
+   [
+    21.686,
+    24.474,
+    "LED dran, langes Bein an Kupfer, das ist Plus."
+   ],
+   [
+    24.924,
+    25.955,
+    "Und sie leuchtet."
+   ],
+   [
+    26.405,
+    28.041,
+    "Aber woher kommt der Strom."
+   ],
+   [
+    28.491,
+    31.279,
+    "Nicht aus der Kartoffel, sondern aus dem Zink."
+   ],
+   [
+    31.729,
+    36.517,
+    "Das Zink löst sich langsam auf und gibt Elektronen ab, das Kupfer nimmt sie an."
+   ],
+   [
+    36.967,
+    41.997,
+    "Zwei verschiedene Metalle, das ist der Trick, die Kartoffel ist nur die Salzbrücke."
+   ],
+   [
+    42.447,
+    47.598,
+    "Etwa null Komma neun Volt pro Kartoffel, drei in Reihe fast drei, genug für eine LED."
+   ],
+   [
+    48.048,
+    50.594,
+    "Gekocht leitet sie zehnmal besser als roh."
+   ],
+   [
+    51.044,
+    53.347,
+    "Frohe Weihnachten, und probier es aus."
+   ]
+  ]
+ }
+}
