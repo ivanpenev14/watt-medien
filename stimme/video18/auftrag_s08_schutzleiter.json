@@ -1,0 +1,10 @@
+{
+ "alt": "stimme/s08.wav",
+ "align": "stimme/s08.align.json",
+ "ziel": "stimme/s08_neu",
+ "modus": "neutral",
+ "gruppen": [
+  {"von": 17, "bis": 17, "text": "Wozu ist der Schutzleiter da, und was passiert, wenn er fehlt.", "take": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v18/frag/p_t2",
+   "vorher": "Im nächsten Video geht es um den Schutzleiter:", "nachher": "Abonnier Watt?!, damit du es nicht verpasst."}
+ ]
+}

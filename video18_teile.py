@@ -348,7 +348,7 @@ def feldlinien(mag, staerke=1.0, farbe=CYAN, n=3):
     return always_redraw(bau)
 
 
-def voltmeter_mitte(mitte, anteil, r=0.9, farbe=WEISS, text="V"):
+def voltmeter_mitte(mitte, anteil, r=0.9, farbe=WEISS, text="V", plus_links=False):
     """Zeigerinstrument mit Nullpunkt in der Mitte: anteil -1..1 (Tracker). Mit + und − Klemmen (polung).
     g.kreis, g.klemme_p, g.klemme_m (Punkte unten)."""
     m = np.array(mitte, dtype=float)
@@ -367,6 +367,8 @@ def voltmeter_mitte(mitte, anteil, r=0.9, farbe=WEISS, text="V"):
         return Line(z0, z0 + r * 0.84 * np.array([np.cos(a), np.sin(a), 0]), stroke_color=GELB, stroke_width=4)
 
     kp, km = m + P(r * 0.45, -r - 0.22), m + P(-r * 0.45, -r - 0.22)
+    if plus_links:   # + links, − rechts: Leitungen von einer Spule links kreuzen sich dann nicht (Mediaplan 2.12.)
+        kp, km = km, kp
     klemmen = VGroup(Dot(kp, 0.07, color=ROT_HELL), Dot(km, 0.07, color=GRAU))
     pol = polung(kp + DOWN * 0.26, km + DOWN * 0.26, WEISS, int(24 * r / 0.9))
     g = VGroup(ring, skala, striche, null, mi, pl, always_redraw(zeiger), Dot(radius=0.05, color=GELB).move_to(z0),
