@@ -183,6 +183,26 @@ def batterie(mitte, s=1.0, mit_led=True, schein=0.0):
     return g
 
 
+def titel_thumb(zeilen, groessen, band=None, drehung=-0.06, mitte=ORIGIN, band_farbe="#E8303B"):
+    """Headline im Thumbnail-Stil (V18 «Kalt?!»): Inter Black, Gelbverlauf, dicker dunkler Umriss, leicht gedreht,
+    darunter ein rotes gedrehtes Band mit weisser Zeile."""
+    g = VGroup()
+    for z, s in zip(zeilen, groessen):
+        umriss = Text(z, font=FONT, font_size=s, weight=HEAVY).set_fill(UMRISS, 1).set_stroke(UMRISS, width=s * 0.32, opacity=1)
+        fuell = Text(z, font=FONT, font_size=s, weight=HEAVY).set_color_by_gradient("#FFE98A", "#FFC400", "#FFA600")
+        fuell.set_sheen_direction(DOWN)
+        g.add(VGroup(umriss, fuell))
+    g.arrange(DOWN, buff=0.1)
+    if band:
+        bt = T(band, 30, WEISS, BOLD)
+        bb = RoundedRectangle(width=bt.width + 0.5, height=bt.height + 0.3, corner_radius=0.1, stroke_color=UMRISS, stroke_width=4,
+                              fill_color=band_farbe, fill_opacity=1)
+        bgrp = VGroup(bb, bt.move_to(bb)).rotate(0.03).next_to(g, DOWN, buff=0.12).shift(RIGHT * 0.3)
+        g.add(bgrp)
+    g.rotate(drehung).move_to(mitte)
+    return g
+
+
 class WeihnachtsFilm(WattScene):
     sternenstaub = False
 
@@ -238,12 +258,7 @@ class WeihnachtsFilm(WattScene):
     def construct(self):
         r = self.wohnzimmer()
         # Headline verspielt (Hook), leicht gedreht, oben im Bild
-        h1 = T("Papa, die Kartoffel", 48, GELB, HEAVY)
-        h2 = T("leuchtet!", 48, GELB, HEAVY)
-        head = VGroup(h1, h2).arrange(DOWN, buff=0.08).rotate(-0.06).move_to(P(0, 2.1))
-        hbox = RoundedRectangle(width=head.width + 0.6, height=head.height + 0.4, corner_radius=0.3, stroke_width=0, fill_color=NAVY,
-                                fill_opacity=0.75).rotate(-0.06).move_to(head)
-        headline = VGroup(hbox, head).set_z_index(30)
+        headline = titel_thumb(["Papa, die", "Kartoffel", "leuchtet!"], [60, 78, 78], "Stromausfall an Heiligabend", mitte=P(0, 2.9)).set_z_index(30)
         self.add(headline)  # ab Bild 1 sichtbar (TikTok: erstes Bild = Cover)
         self.wait(self.rt(3.1, 1))
         self.play(FadeOut(headline), run_time=0.4)
@@ -441,11 +456,10 @@ class WeihnachtsFilm(WattScene):
         bt = batterie(P(1.9, TISCH_Y + 0.25), 0.42, mit_led=True, schein=0.65).set_z_index(9)
         schein2 = Circle(radius=1.5, stroke_width=0, fill_color=WARM, fill_opacity=0.18).move_to(bt.led.m).set_z_index(6)
         puls(schein2, 0.08, 1.0)
-        fw = T("Frohe Weihnachten!", 46, GELB, HEAVY).rotate(-0.05).move_to(P(0, 3.6)).set_z_index(30)
-        fbox = RoundedRectangle(width=fw.width + 0.6, height=fw.height + 0.4, corner_radius=0.3, stroke_width=0, fill_color=NAVY,
-                                fill_opacity=0.75).rotate(-0.05).move_to(fw).set_z_index(29)
+        fw = titel_thumb(["Frohe", "Weihnachten!"], [66, 66], "probier es aus", mitte=P(0, 3.4)).set_z_index(30)
+        fbox = VGroup()
         self.add(d2, schein2, bt)
-        self.play(FadeIn(fbox), FadeIn(fw, scale=0.9), *arm_heben(r2["sohn"], "r", 2.2), run_time=0.6)
+        self.play(FadeIn(fw, scale=0.9), *arm_heben(r2["sohn"], "r", 2.2), run_time=0.6)
         logo = VGroup(T("Watt?!", 44, CYAN, HEAVY), T("Elektrotechnik einfach erklärt", 22, GRAU)).arrange(DOWN, buff=0.1).move_to(P(0, -3.6)).set_z_index(30)
         self.play(FadeIn(logo), run_time=self.rt(0.5, 18))
         self.ende_abspann(1.6)
