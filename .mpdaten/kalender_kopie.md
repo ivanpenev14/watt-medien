@@ -45,7 +45,7 @@ Zeiten Europe/Zurich. Metricool brand 7487409.
 | 19 | Di 15.12. | Schutzleiter / Erdung | Wozu der dritte Stift am Stecker? |
 | 20 | Fr 18.12. | Weihnachtsspecial | Was kostet die Weihnachtsbeleuchtung wirklich? |
 | 21 | Di 22.12. | Transformator | 230 V → 5 V im Ladegerät, warum brummt er? |
-| – | Fr 25.12. | Weihnachten | Pause oder nur ein Short (offen) |
+| – | Fr 25.12. | Weihnachten | Weihnachts-Short 19:00 (Ivan 2.12.; Thema offen: Lichterkette/Adapter oder Kerze; einplanen erst nach Lieferung + Freigabe) |
 | 22 | Di 29.12. | Magnetfeld und Spule (Start Wechselstrom-Block 2027) | Haken noch offen; Jahresrückblick mit Prüfungsfragen von Ivan 25.10. 00:55 gestrichen |
 | KI | bei 10k TikTok-Followern | Warum braucht KI so viel Strom? | zusätzlich |
 | 23 | Di 5.1.2027 (Vorschlag) | Netzsysteme: Schutzleiter, TN-C, TN-S, TN-C-S | Föhn fällt in den Wassereimer, und der FI tut nichts? (TikTok-Kommentar zum FI-Short, Ivan 10.11. 20:36: «plan ein video, wo wir schutzleiter, tnc, tns und tncs erklären»); Konzept in video23/konzept.md, Termin wartet auf Ivans Ok |
