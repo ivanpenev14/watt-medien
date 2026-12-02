@@ -1,6 +1,6 @@
 {
  "_hinweis": "Quelle für die Mediaplan-Seite. Zeiten/IDs aus kalender.md, Texte und Status aus metricool.json (mc = Metricool-ID). Pfade relativ zu youtube-kanal/, 'pa:' = Datei aus der alten Prüfansicht. Nach jeder Änderung: python3 mediaplan/bau.py, dann veröffentlichen (siehe PROZESS.md).",
- "stand": "1.12.2026 22:45",
+ "stand": "2.12. 11:30",
  "pruefen": [
   {
    "id": "video13",
@@ -174,6 +174,48 @@
    "titel": "Video 17 · Lampe flackert in Zeitlupe, mit Shorts 17A/17B und Slider",
    "frist": "bis So 6.12. 22:00 (Video erscheint Di 8.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00 am selben Tag)",
    "text": "Alles zu Video 17: das ganze Video (6:52) mit Abspann, Thumbnail, Titel und Beschreibung mit Kapiteln, Instagram-Story, TikTok-Ankündigung, TikTok-Fassung mit Hochformat-Cover, die Shorts 17A und 17B je Plattform und der Slider mit 10 Folien. Ein „Video 17 ok“ im Chat reicht.",
+   "lang": [
+    "video17/teile/video17_teil00.mp4",
+    "video17/teile/video17_teil01.mp4",
+    "video17/teile/video17_teil02.mp4",
+    "video17/teile/video17_teil03.mp4",
+    "video17/teile/video17_teil04.mp4",
+    "video17/teile/video17_teil05.mp4",
+    "video17/teile/video17_teil06.mp4",
+    "video17/teile/video17_teil07.mp4",
+    "video17/teile/video17_teil08.mp4",
+    "video17/teile/video17_teil09.mp4"
+   ],
+   "shorts": [
+    {
+     "name": "Short 17A · Lampe in Zeitlupe",
+     "wann": "Fr 11.12. 19:00",
+     "video": "video17/shorts_neu2/short17-a_zeitlupe.mp4",
+     "cover": "video17/shorts_neu2/short17-a_zeitlupe_cover.jpg"
+    },
+    {
+     "name": "Short 17B · Prüfungsfrage Scheitelwert",
+     "wann": "Fr 11.12. 20:00",
+     "video": "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert.mp4",
+     "cover": "video17/shorts_neu2/short17-b_pruefungsfrage-scheitelwert_cover.jpg"
+    }
+   ],
+   "bilder": [
+    [
+     "video17/thumbs/v17_b.png",
+     "Thumbnail-Alternative B (eingeplant ist A)"
+    ],
+    [
+     "video17/karussell/vorschau.png",
+     "Slider: alle 10 Folien"
+    ]
+   ]
+  },
+  {
+   "id": "video18",
+   "titel": "Video 18 · Katze auf dem Induktionsherd, mit Shorts 18A/18B/18C und Slider",
+   "frist": "bis Do 10.12. 22:00 (Video erscheint Fr 11.12. 08:00, Shorts 19:00 und 20:00, Slider 21:00, Short 18C Sa 12.12. 19:00)",
+   "text": "Alles zu Video 18 (6:28), Shorts 18A/18B/18C, Slider. Quelle Upload-Zweig d99e7da. Seite von gen18.py gebaut.",
    "lang": [
     "video17/teile/video17_teil00.mp4",
     "video17/teile/video17_teil01.mp4",
