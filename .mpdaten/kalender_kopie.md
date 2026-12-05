@@ -39,15 +39,15 @@ Zeiten Europe/Zurich. Metricool brand 7487409.
 | 13 | Di 24.11. | Innenwiderstand | Messgerät sagt "voll", Fernbedienung sagt "tot". Produziert 4.11. (Wochenlauf): video13/video13_final_1440p.mp4 7:17, Kapitel 0:00/0:18/0:31/1:36/2:51/4:01/5:13/6:09, Thumbnails A «1,3 V / und trotzdem tot?!» + B, TikTok-Fassung video13/video13_tiktok_1080p.mp4, Shorts 13A «Fernbedienung» (33 s) + 13B «Prüfungsfrage Klemmenspannung» (41 s) je YT/IG/TT, Slider 10 Folien, Story; Prüfpaket im Mediaplan, Frist So 22.11.; Freigabe «Video 13 ok». Nach Freigabe: YT 08:00, Story+TT-Push 08:30, TT lang 18:00, 13A 19:00, 13B 20:00, Slider 21:00 Nachlauf-Standard 8.11. (Abo-Satz + 7 s Endcard): Final neu 7:27, Teile 8×60 s; alter Stand in alt_vor_nachlauf/. |
 | 14 | Fr 27.11. | Messen / Messbereich | Multimeter falsch eingesteckt, es knallt (Sicherheitshinweis Pflicht). Final 18.11. (Wochenlauf) aus den 10 Teilen im Mediaplan-Speicher wiederhergestellt (6:55.5, Qualitätscheck ok), TikTok-Fassung neu; beide auf dem Upload-Zweig Commit 12265ee (md5 63dd6b89…/a1ed59d7…), Mediaplan informiert. |
 | 15 | Mi 2.12. | Brückenschaltung | Personenwaage misst mit Strom (Dehnmessstreifen). Freigegeben 1.12. 22:25, eingeplant (IDs in der Statuszeile oben) |
-| 16 | Fr 4.12. | Kondensator | Stecker gezogen, LED leuchtet weiter |
-| 17 | Di 8.12. | Wechselstrom 50 Hz | Lampe flackert in Zeitlupe |
-| 18 | Fr 11.12. | Induktion | Wasser kocht, Herdplatte bleibt kalt |
-| 19 | Di 15.12. | Schutzleiter / Erdung | Wozu der dritte Stift am Stecker? |
+| 16 | Di 8.12. (Fall B 5.12.: keine Freigabe bis Sa 16:00) | Kondensator | Stecker gezogen, LED leuchtet weiter |
+| 17 | Fr 11.12. | Wechselstrom 50 Hz | Lampe flackert in Zeitlupe |
+| 18 | Di 15.12. (18C Mi 16.12.) | Induktion | Wasser kocht, Herdplatte bleibt kalt |
+| 19 | Di 22.12. | Schutzleiter / Erdung | Wozu ist der Schutzleiter da? (DACH-neutral) |
 | 20 | Fr 18.12. | Weihnachtsspecial | Was kostet die Weihnachtsbeleuchtung wirklich? |
-| 21 | Di 22.12. | Transformator | 230 V → 5 V im Ladegerät, warum brummt er? |
+| 21 | Di 29.12. | Transformator | 230 V → 5 V im Ladegerät, warum brummt er? |
 | – | Fr 25.12. | Weihnachten | Weihnachts-Short 19:00 (Ivan 2.12.; Thema offen: Lichterkette/Adapter oder Kerze; einplanen erst nach Lieferung + Freigabe) |
-| 22 | Di 29.12. | Magnetfeld und Spule (Start Wechselstrom-Block 2027) | Haken noch offen; Jahresrückblick mit Prüfungsfragen von Ivan 25.10. 00:55 gestrichen |
+| 22 | Di 5.1.2027 | Magnetfeld und Spule (Start Wechselstrom-Block 2027) | Haken noch offen; Jahresrückblick mit Prüfungsfragen von Ivan 25.10. 00:55 gestrichen |
 | KI | bei 10k TikTok-Followern | Warum braucht KI so viel Strom? | zusätzlich |
-| 23 | Di 5.1.2027 (Vorschlag) | Netzsysteme: Schutzleiter, TN-C, TN-S, TN-C-S | Föhn fällt in den Wassereimer, und der FI tut nichts? (TikTok-Kommentar zum FI-Short, Ivan 10.11. 20:36: «plan ein video, wo wir schutzleiter, tnc, tns und tncs erklären»); Konzept in video23/konzept.md, Termin wartet auf Ivans Ok |
+| 23 | Fr 8.1.2027 (Vorschlag) | Netzsysteme: Schutzleiter, TN-C, TN-S, TN-C-S | Föhn fällt in den Wassereimer, und der FI tut nichts? (TikTok-Kommentar zum FI-Short, Ivan 10.11. 20:36: «plan ein video, wo wir schutzleiter, tnc, tns und tncs erklären»); Konzept in video23/konzept.md, Termin wartet auf Ivans Ok |
 
 Spannungsfall auf Leitungen als eigenes Video gestrichen (in V8 enthalten).
