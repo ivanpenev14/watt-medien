@@ -1,0 +1,11 @@
+WATT?! VIDEO 16 – NEUE STELLEN (Ivan 8.12.: Lämpchen ersetzt durch «Schlag trotz gezogenem Stecker»)
+s01 = Einstieg, s02 = Intro, s09 = Auflösung (ohne «Und jetzt die Auflösung.», das bleibt original).
+
+===== s01 =====
+Der Stecker ist seit einer Minute draußen. Du schraubst das Netzteil deiner Werkstattlampe auf, berührst die Platine, und es zuckt dir durch die Hand. Da ist kein Akku drin und kein Kabel mehr dran. Woher kommt der Strom.
+
+===== s02 =====
+Willkommen bei Watt?! <break time="0.6s" /> Heute geht es um den Kondensator. Ein Bauteil, das Ladung speichert, in jedem Netzteil, in jedem Handy, in jeder Waschmaschine. Und am Ende weißt du, woher der Schlag kam, und warum du ein Netzteil nie gleich nach dem Ausstecken aufschraubst.
+
+===== s09 =====
+Im Netzteil sitzt hinter dem Gleichrichter ein Elko, geladen auf 325 Volt. Ziehst du den Stecker, behält er seine Ladung. Ist der Entladewiderstand zu groß oder kaputt, sinkt die Spannung nur langsam, über Minuten. Berührst du die Platine, entlädt sich der Elko über dich, mit fast 25 Joule. Wie beim Kessel, der noch unter Druck steht, obwohl der Kompressor längst aus ist.
