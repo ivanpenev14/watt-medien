@@ -1,0 +1,8 @@
+===== s01 =====
+Klick, und für eine tausendstel Sekunde ist das ganze Zimmer taghell. Im Blitzgerät stecken nur zwei kleine Batterien, zusammen drei Volt. Die Blitzröhre braucht aber über dreihundert Volt, und für diesen kurzen Moment mehr Leistung als drei Wasserkocher. Woher kommt diese Kraft.
+
+===== s02 =====
+Willkommen bei Watt?! <break time="0.6s" /> Heute geht es um den Kondensator. Ein Kondensator ist ein Speicher für elektrische Ladung. Man füllt ihn langsam, und er kann alles auf einmal wieder abgeben. Du findest ihn im Kamerablitz, im Handy, im Netzteil und im Motor der Waschmaschine. Und am Ende weißt du, wie aus drei Volt ein Blitz wird.
+
+===== s09 =====
+Im Blitzgerät macht eine kleine Schaltung aus den drei Volt der Batterien rund dreihundertdreißig Volt. Damit lädt sie einen Elko. Das dauert ein paar Sekunden, deshalb leuchtet die Bereitschaftslampe erst danach. Drückst du ab, entlädt sich der Elko in einer tausendstel Sekunde über die Blitzröhre. Die Energie ist klein, nur etwa sechseinhalb Joule. Aber sie kommt auf einmal, und das sind für diesen Moment über sechs Kilowatt. Wie beim Luftkessel: Der Kompressor füllt ihn langsam, und beim Öffnen zischt alles auf einmal raus.
