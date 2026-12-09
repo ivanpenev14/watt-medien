@@ -330,7 +330,7 @@ class Szene09(WattScene):
         # Satz 4: Kessel unter Druck, Kompressor aus
         self.bis_wort(4, "Kessel")
         ks = kessel([-6.1, -3.3, 0], 0.85)
-        druck = badge("steht noch unter Druck", CYAN, NAVY, 24).next_to(ks, RIGHT, 0.3).shift(UP * 0.05)
+        druck = badge("noch unter Druck", CYAN, NAVY, 24).next_to(ks, RIGHT, 0.3).shift(UP * 0.05)
         self.play(FadeIn(ks, shift=UP * 0.2), run_time=0.4)
         wackeln(ks[-1], 0.15, 2.0)
         self.bis_wort(4, "Druck")
