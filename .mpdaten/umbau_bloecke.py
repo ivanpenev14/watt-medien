@@ -92,11 +92,18 @@ def block(k, cls, inner):
             i = body.find('<div class="pterm">'); body = body[:i] + body[ende(body, i, 'div'):]
         if frist: teile.append('<p class="vfrist">%s</p>' % frist.group(1))
         teile.append(body)
-    a = [schlank(x, pid in pk) for x in arts.get(k, [])]
+    roh = arts.get(k, [])
+    story = None
+    if roh:
+        i = roh[0].find('<div class="col col-instagram">')
+        if i >= 0:
+            f = re.search(r'<div class="imgs hoch"><figure><img src="([^"]+)"', roh[0][i:ende(roh[0], i, 'div')])
+            story = f and f.group(1)
+    a = [schlank(x, pid in pk) for x in roh]
     if pid in pk and a:
         f = re.search(r'<div class="imgs"><figure><img src="([^"]+)"', a[0])
         if f and teile and '<div class="pextra">' in teile[-1]:
-            teile[-1] = teile[-1].replace('<div class="pextra">', '<div class="pextra"><figure><img src="%s" alt="Thumbnail A (eingeplant)" loading="lazy"><figcaption>Thumbnail A (eingeplant)</figcaption></figure>' % f.group(1), 1)
+            teile[-1] = teile[-1].replace('<div class="pextra">', '<div class="pextra"><figure><img src="%s" alt="Thumbnail A (eingeplant)" loading="lazy"><figcaption>Thumbnail A (eingeplant)</figcaption></figure>' % f.group(1) + ('<figure><img src="%s" alt="Story (Instagram, TikTok-Ankündigung gleich)" loading="lazy"><figcaption>Story (Instagram, TikTok-Ankündigung gleich)</figcaption></figure>' % story if story else ''), 1)
     if a:
         n = len(a)
         teile.append('<details class="tbox"%s><summary>Termine und Beitragstexte (%d %s)</summary><div class="termine">%s</div></details>'
