@@ -336,7 +336,7 @@ class Szene02(BlitzSzene):
         b3 = badge("3 V", GELB, NAVY, 38).next_to(icons[0][0], RIGHT, 0.2).shift(DOWN * 0.45)
         self.play(FadeIn(b3, scale=1.2), run_time=0.35)
         puls(b3, 0.05, 0.8)
-        self.bis_wort(5, "Blitz")
+        self.bis_wort(5, " Blitz ")
         cam = icons[0][0]
         st = strahlen(cam.glanz.get_center(), 0.4, 1.3, 10, sw=5)
         bz2 = blitz_form(0.6, GELB).move_to(cam.glanz.get_center() + P(1.0, 0.2))
