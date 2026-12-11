@@ -1,0 +1,502 @@
+{
+ "Szene01": {
+  "dauer": 16.31,
+  "saetze": [
+   [
+    0.2,
+    1.94,
+    "Der Hund schläft an der Waschmaschine."
+   ],
+   [
+    2.21,
+    5.36,
+    "Drinnen löst sich ein Draht und berührt das Metallgehäuse."
+   ],
+   [
+    5.87,
+    8.79,
+    "Jetzt stehen zweihundertdreißig Volt am Gehäuse."
+   ],
+   [
+    9.2,
+    13.75,
+    "Im Sicherungskasten macht es klick, und der Hund schläft einfach weiter."
+   ],
+   [
+    14.21,
+    15.18,
+    "Was hat ihn gerettet."
+   ]
+  ]
+ },
+ "Szene02": {
+  "dauer": 13.62,
+  "saetze": [
+   [
+    0.2,
+    1.43,
+    "Willkommen bei Watt?!"
+   ],
+   [
+    2.24,
+    4.07,
+    "Heute geht es um den Schutzleiter:"
+   ],
+   [
+    4.28,
+    7.46,
+    "den grün-gelben Draht, der fast immer gar nichts tut."
+   ],
+   [
+    7.67,
+    12.66,
+    "Und am Ende weißt du, warum es nur klick gemacht hat, und was ohne diesen Draht passiert wäre."
+   ]
+  ]
+ },
+ "Szene03": {
+  "dauer": 56.99,
+  "saetze": [
+   [
+    0.2,
+    3.08,
+    "In einem Gerätekabel stecken drei Adern."
+   ],
+   [
+    3.4,
+    7.87,
+    "Die braune ist der Außenleiter, über ihn kommt der Strom ins Gerät."
+   ],
+   [
+    8.18,
+    12.06,
+    "Die blaue ist der Neutralleiter, über ihn fließt der Strom zurück."
+   ],
+   [
+    12.51,
+    15.97,
+    "So schließt sich der Stromkreis, und die Maschine läuft."
+   ],
+   [
+    16.35,
+    18.31,
+    "Die dritte Ader ist grün-gelb."
+   ],
+   [
+    18.67,
+    20.08,
+    "Das ist der Schutzleiter."
+   ],
+   [
+    20.56,
+    24.89,
+    "Im Gerät ist er nur an einer Stelle angeschlossen, nämlich am Metallgehäuse."
+   ],
+   [
+    25.17,
+    32.08,
+    "Am anderen Ende ist er mit der Erde verbunden, und in den meisten Hausinstallationen auch mit dem Neutralleiter des Netzes."
+   ],
+   [
+    32.58,
+    36.02,
+    "Solange alles in Ordnung ist, fließt durch ihn kein Strom."
+   ],
+   [
+    36.33,
+    38.22,
+    "Am Stecker findest du ihn sofort."
+   ],
+   [
+    38.66,
+    41.43,
+    "In der Schweiz ist es der dritte Stift in der Mitte."
+   ],
+   [
+    41.93,
+    46.56,
+    "In Deutschland und Österreich sind es die beiden Metallbügel am Rand des Steckers."
+   ],
+   [
+    46.95,
+    51.4,
+    "Daher kommt auch der Name Schuko, das ist die Abkürzung für Schutzkontakt."
+   ],
+   [
+    51.9,
+    55.95,
+    "Aber wozu braucht man einen Draht, durch den kein Strom fließt."
+   ]
+  ]
+ },
+ "Szene04": {
+  "dauer": 63.08,
+  "saetze": [
+   [
+    0.2,
+    3.39,
+    "Stell dir dieselbe Waschmaschine ohne Schutzleiter vor."
+   ],
+   [
+    3.9,
+    8.15,
+    "Drinnen löst sich wieder der Draht, und der Außenleiter berührt das Gehäuse."
+   ],
+   [
+    8.73,
+    13.66,
+    "Jetzt steht das ganze Gehäuse unter Spannung, mit zweihundertdreißig Volt gegen Erde."
+   ],
+   [
+    14.12,
+    15.29,
+    "Und das Tückische ist:"
+   ],
+   [
+    16.11,
+    17.35,
+    "Du merkst nichts davon."
+   ],
+   [
+    17.79,
+    21.23,
+    "Die Maschine wäscht weiter, und keine Sicherung löst aus."
+   ],
+   [
+    21.78,
+    26.53,
+    "Über das Gehäuse fließt nämlich kein Strom, denn von dort führt kein Weg zurück."
+   ],
+   [
+    27.17,
+    35.32,
+    "Dieser Weg entsteht erst, wenn jemand das Gehäuse berührt und dabei Kontakt zur Erde hat, zum Beispiel auf einem feuchten Kellerboden."
+   ],
+   [
+    35.78,
+    38.04,
+    "Dann schließt der Körper den Stromkreis."
+   ],
+   [
+    38.42,
+    42.18,
+    "Als Rechenwert nimmt man für den Körper rund tausend Ohm."
+   ],
+   [
+    42.75,
+    48.28,
+    "Zweihundertdreißig Volt durch tausend Ohm, das sind zweihundertdreißig Milliampär."
+   ],
+   [
+    48.6,
+    51.75,
+    "Schon ab etwa fünfzig Milliampär besteht Lebensgefahr."
+   ],
+   [
+    52.15,
+    53.69,
+    "Und was macht die Sicherung."
+   ],
+   [
+    54.13,
+    57.16,
+    "Sie ist für dreizehn oder sechzehn Ampär gebaut."
+   ],
+   [
+    57.7,
+    62.06,
+    "Zweihundertdreißig Milliampär sind für sie nicht mehr als eine Glühlampe."
+   ]
+  ]
+ },
+ "Szene05": {
+  "dauer": 50.44,
+  "saetze": [
+   [
+    0.2,
+    2.36,
+    "Jetzt dieselbe Maschine mit Schutzleiter."
+   ],
+   [
+    2.82,
+    5.17,
+    "Wieder berührt der Außenleiter das Gehäuse."
+   ],
+   [
+    5.71,
+    7.71,
+    "Was glaubst du, was jetzt passiert."
+   ],
+   [
+    9.12,
+    10.96,
+    "Der Strom hat sofort einen Rückweg:"
+   ],
+   [
+    11.23,
+    14.05,
+    "vom Gehäuse in den Schutzleiter und zurück zum Netz."
+   ],
+   [
+    14.57,
+    20.73,
+    "Dieser Weg besteht nur aus Kupfer, und sein Widerstand ist winzig, meist rund ein Ohm oder weniger."
+   ],
+   [
+    21.1,
+    25.45,
+    "Deshalb fließen jetzt nicht Milliampär, sondern hundert Ampär und mehr."
+   ],
+   [
+    25.82,
+    29.92,
+    "Das ist ein Kurzschluss, und den bemerkt der Leitungsschutzschalter sofort."
+   ],
+   [
+    30.3,
+    35.26,
+    "Es macht klick, und nach wenigen Hundertstelsekunden ist die Maschine vom Netz getrennt."
+   ],
+   [
+    35.73,
+    40.02,
+    "Die Norm verlangt für Steckdosen höchstens nullkommavier Sekunden."
+   ],
+   [
+    40.46,
+    44.26,
+    "Der Schutzleiter schützt also nicht, indem er den Strom aufhält."
+   ],
+   [
+    44.78,
+    49.37,
+    "Er macht aus einem unsichtbaren Fehler einen Kurzschluss, der sich selbst abschaltet."
+   ]
+  ]
+ },
+ "Szene06": {
+  "dauer": 63.68,
+  "saetze": [
+   [
+    0.2,
+    3.17,
+    "Noch empfindlicher ist der Fehlerstromschutzschalter."
+   ],
+   [
+    3.58,
+    7.76,
+    "Er vergleicht den Strom im Außenleiter mit dem Strom im Neutralleiter."
+   ],
+   [
+    8.2,
+    14.12,
+    "Fließt ein Teil über den Schutzleiter oder über einen Körper ab, dann fehlt er im Neutralleiter."
+   ],
+   [
+    14.53,
+    20.21,
+    "Schon bei dreißig Milliampär Unterschied schaltet er ab, lange bevor eine Sicherung etwas merkt."
+   ],
+   [
+    20.73,
+    25.17,
+    "Aber warum haben dein Föhn und dein Handyladegerät gar keinen Schutzleiter."
+   ],
+   [
+    25.61,
+    29.35,
+    "Sie sind anders geschützt, nämlich mit einer doppelten Isolierung."
+   ],
+   [
+    29.69,
+    36.47,
+    "Selbst wenn eine Isolierung versagt, hält die zweite, und kein Teil, das du anfassen kannst, gerät unter Spannung."
+   ],
+   [
+    36.98,
+    38.79,
+    "Das ist die Schutzklasse zwei."
+   ],
+   [
+    39.3,
+    45.62,
+    "Du erkennst sie am Zeichen mit zwei Quadraten ineinander und am flachen Stecker mit nur zwei Stiften."
+   ],
+   [
+    46.0,
+    53.8,
+    "Geräte mit Metallgehäuse und Schutzleiter gehören zur Schutzklasse eins, zum Beispiel Waschmaschine, Kühlschrank und Backofen."
+   ],
+   [
+    54.35,
+    62.74,
+    "Und die Schutzklasse drei arbeitet nur mit Kleinspannung, also mit höchstens fünfzig Volt Wechselspannung, wie eine Modelleisenbahn."
+   ]
+  ]
+ },
+ "Szene07": {
+  "dauer": 51.84,
+  "saetze": [
+   [
+    0.2,
+    1.05,
+    "Jetzt du."
+   ],
+   [
+    1.64,
+    4.79,
+    "In der Waschmaschine berührt der Außenleiter das Gehäuse."
+   ],
+   [
+    5.17,
+    7.5,
+    "Die Spannung beträgt zweihundertdreißig Volt."
+   ],
+   [
+    7.71,
+    13.76,
+    "Die ganze Fehlerschleife, also Außenleiter und Schutzleiter zusammen, hat einskommaeinsfünf Ohm."
+   ],
+   [
+    14.31,
+    18.5,
+    "Abgesichert ist der Stromkreis mit einem Leitungsschutzschalter B sechzehn."
+   ],
+   [
+    19.0,
+    22.62,
+    "Wie groß ist der Fehlerstrom, und löst der Schalter sofort aus."
+   ],
+   [
+    24.4,
+    26.37,
+    "Der Strom ist Spannung durch Widerstand."
+   ],
+   [
+    26.67,
+    32.11,
+    "Zweihundertdreißig Volt durch einskommaeinsfünf Ohm, das ergibt zweihundert Ampär."
+   ],
+   [
+    32.52,
+    38.37,
+    "Ein Schalter mit der Charakteristik B löst spätestens beim fünffachen Nennstrom sofort aus."
+   ],
+   [
+    38.79,
+    42.03,
+    "Fünf mal sechzehn Ampär, das sind achtzig Ampär."
+   ],
+   [
+    42.5,
+    44.99,
+    "Zweihundert Ampär liegen weit darüber."
+   ],
+   [
+    45.28,
+    49.19,
+    "Der Schalter löst also sofort aus, und die Abschaltbedingung ist erfüllt."
+   ],
+   [
+    49.69,
+    50.73,
+    "Hattest du es richtig?"
+   ]
+  ]
+ },
+ "Szene08": {
+  "dauer": 73.15,
+  "saetze": [
+   [
+    0.2,
+    2.07,
+    "Ein typischer Fehler in der Prüfung:"
+   ],
+   [
+    2.64,
+    5.8,
+    "Neutralleiter und Schutzleiter werden verwechselt."
+   ],
+   [
+    6.4,
+    11.43,
+    "Beide sind mit der Erde verbunden, aber nur der Neutralleiter führt im Betrieb Strom."
+   ],
+   [
+    12.0,
+    18.07,
+    "Der Schutzleiter führt nur im Fehlerfall Strom, und er darf nie unterbrochen und nie geschaltet werden."
+   ],
+   [
+    18.58,
+    19.48,
+    "Zusammengefasst."
+   ],
+   [
+    19.88,
+    23.07,
+    "Der Schutzleiter verbindet das Metallgehäuse mit der Erde."
+   ],
+   [
+    23.48,
+    29.24,
+    "Berührt ein Außenleiter das Gehäuse, entsteht ein Kurzschluss, und die Sicherung schaltet ab."
+   ],
+   [
+    29.78,
+    34.32,
+    "Ohne Schutzleiter bleibt der Fehler unsichtbar, bis jemand das Gehäuse berührt."
+   ],
+   [
+    34.65,
+    36.57,
+    "Und damit ist auch der Hund erklärt."
+   ],
+   [
+    37.09,
+    43.8,
+    "Der Fehlerstrom floss über den grün-gelben Draht zurück, und nach einem Wimpernschlag war die Maschine vom Netz."
+   ],
+   [
+    44.18,
+    44.89,
+    "Aber Achtung:"
+   ],
+   [
+    45.07,
+    48.68,
+    "Das klappt nur, wenn der Schutzleiter überall angeschlossen ist."
+   ],
+   [
+    48.96,
+    55.14,
+    "Wenn er im Kabel gebrochen ist oder an einer Steckdose fehlt, dann ist der Schutz weg, und du merkst es nicht."
+   ],
+   [
+    55.37,
+    59.77,
+    "Und fliegt bei einem Gerät die Sicherung, dann steck es aus und lass es prüfen."
+   ],
+   [
+    60.07,
+    62.72,
+    "Im nächsten Video geht es um den Transformator:"
+   ],
+   [
+    63.08,
+    68.27,
+    "Wie macht er aus zweihundertdreißig Volt eine kleine Spannung, und warum brummt er."
+   ],
+   [
+    68.54,
+    70.87,
+    "Abonnier Watt?!, damit du es nicht verpasst."
+   ],
+   [
+    71.14,
+    72.03,
+    "Bis dann bei Watt?!"
+   ]
+  ]
+ }
+}
