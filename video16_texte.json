@@ -3,9 +3,9 @@
   "datei": "video16_final_1440p.mp4",
   "thumbnail": "video16_thumbnail.png",
   "thumbnail_b": "video16_thumbnail_b.png",
-  "datum": "2026-12-10 16:00",
+  "datum": "2026-12-11 16:00",
   "titel": "3 Volt Batterie, aber ein Blitz mit über 300 Volt? Der Kondensator einfach erklärt | Watt?!",
-  "beschreibung": "Klick, und für eine tausendstel Sekunde ist das ganze Zimmer taghell.\n\nIm Blitzgerät stecken nur zwei kleine Batterien mit zusammen 3 Volt. Die Blitzröhre braucht aber über 300 Volt und für diesen Moment mehr Leistung als drei Wasserkocher. Woher kommt diese Kraft?\n\nIn diesem Video lernst du den Kondensator: einen Speicher für elektrische Ladung, den man langsam füllt und der alles auf einmal wieder abgeben kann. Du findest ihn im Kamerablitz, im Handy, im Netzteil und im Motor der Waschmaschine.\n\nDu siehst, was Kapazität bedeutet, wie Laden und Entladen mit der Zeitkonstante τ = R · C ablaufen, wie viel Energie in einem Kondensator steckt, und wie aus 3 Volt ein Blitz wird.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 3 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen der Elektrotechnik (Studium)\n\nKapitel\n0:00 Wie macht ein Blitz aus 3 Volt einen Lichtblitz\n0:20 Was ein Kondensator ist und wo er steckt\n0:42 Kapazität, der Luftkessel\n1:47 Laden: Zeitkonstante τ = R · C, nach 5 τ voll\n2:47 Entladen, Energie, Entladen vor Arbeiten\n4:02 Netzteil, Fotoblitz, Anlaufkondensator, Reihe und parallel\n5:07 Prüfungsaufgabe: τ, Entladezeit, Energie\n6:04 Typischer Fehler, Auflösung: der Elko im Blitzgerät, Zusammenfassung\n\nMerke: Ein Kondensator speichert Ladung. Die Kapazität C (Farad) sagt, wie viel Ladung bei welcher Spannung hineinpasst.\n\nLaden und Entladen: τ = R · C. Nach 1 τ sind 63 % erreicht, nach 5 τ ist der Kondensator praktisch voll bzw. leer (über 99 %).\n\nEnergie: W = ½ · C · U². Beispiel Blitzgerät: 120 µF an 330 V sind rund 6,5 J. In einer tausendstel Sekunde abgegeben sind das über 6 kW.\n\nVor jeder Arbeit an Geräten mit Kondensatoren: ausschalten und sichern, warten, mit dem Voltmeter am Kondensator nachmessen, erst dann anfassen. Entladen immer über einen Widerstand, nie mit dem Schraubenzieher.\n\nRechenbeispiel: 2200 µF über 1,2 kΩ entladen: τ = 2,64 s, praktisch leer nach rund 13 s; Energie bei 12 V: 0,16 J.\n\nVorheriges Video: Brückenschaltung\nNächstes Video: Wechselstrom 50 Hz (ab 11.12.)\n\nHinweis: Werte im Video sind typische Beispielwerte. Blitzgeräte nicht öffnen, der Elko kann noch lange geladen sein.\n\n#elektrotechnik #kondensator #azubi",
+  "beschreibung": "Klick, und für eine tausendstel Sekunde ist das ganze Zimmer taghell.\n\nIm Blitzgerät stecken nur zwei kleine Batterien mit zusammen 3 Volt. Die Blitzröhre braucht aber über 300 Volt und für diesen Moment mehr Leistung als drei Wasserkocher. Woher kommt diese Kraft?\n\nIn diesem Video lernst du den Kondensator: einen Speicher für elektrische Ladung, den man langsam füllt und der alles auf einmal wieder abgeben kann. Du findest ihn im Kamerablitz, im Netzteil und im Motor der Waschmaschine.\n\nDu siehst, was Kapazität bedeutet, wie Laden und Entladen mit der Zeitkonstante τ = R · C ablaufen, wie viel Energie in einem Kondensator steckt, und wie aus 3 Volt ein Blitz wird.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 3 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Grundlagen der Elektrotechnik (Studium)\n\nKapitel\n0:00 Wie macht ein Blitz aus 3 Volt einen Lichtblitz\n0:20 Was ein Kondensator ist und wo er steckt\n0:42 Kapazität, der Luftkessel\n1:47 Laden: Zeitkonstante τ = R · C, nach 5 τ voll\n2:46 Entladen, Energie, Entladen vor Arbeiten\n4:01 Netzteil, Fotoblitz, Anlaufkondensator, Reihe und parallel\n5:07 Prüfungsaufgabe: τ, Entladezeit, Energie\n6:03 Typischer Fehler, Auflösung: der Elko im Blitzgerät, Zusammenfassung\n\nMerke: Ein Kondensator speichert Ladung. Die Kapazität C (Farad) sagt, wie viel Ladung bei welcher Spannung hineinpasst.\n\nLaden und Entladen: τ = R · C. Nach 1 τ sind 63 % erreicht, nach 5 τ ist der Kondensator praktisch voll bzw. leer (über 99 %).\n\nEnergie: W = ½ · C · U². Beispiel Blitzgerät: 120 µF an 330 V sind rund 6,5 J. In einer tausendstel Sekunde abgegeben sind das über 6 kW.\n\nVor jeder Arbeit an Geräten mit Kondensatoren: ausschalten und sichern, warten, mit dem Voltmeter am Kondensator nachmessen, erst dann anfassen. Entladen immer über einen Widerstand, nie mit dem Schraubenzieher.\n\nRechenbeispiel: 2200 µF über 1,2 kΩ entladen: τ = 2,64 s, praktisch leer nach rund 13 s; Energie bei 12 V: 0,16 J.\n\nVorheriges Video: Brückenschaltung\nNächstes Video: Wechselstrom 50 Hz (ab 15.12.)\n\nHinweis: Werte im Video sind typische Beispielwerte. Blitzgeräte nicht öffnen, der Elko kann noch lange geladen sein.\n\n#elektrotechnik #kondensator #azubi",
   "tags": [
    "Kondensator",
    "Elko",
@@ -39,7 +39,7 @@
    "datei_instagram": "video16_short16-a_blitz_instagram.mp4",
    "datei_tiktok": "video16_short16-a_blitz_tiktok.mp4",
    "cover": "video16_short16-a_blitz_cover.jpg",
-   "datum": "2026-12-10 19:00",
+   "datum": "2026-12-11 19:00",
    "titel": "3 Volt Batterie, aber ein Blitz mit über 300 Volt: Woher kommt die Kraft? #shorts",
    "beschreibung": "Im Blitzgerät stecken nur zwei Batterien mit 3 Volt, die Blitzröhre braucht aber über 300 Volt.\n\nEine kleine Schaltung lädt einen Elko auf rund 330 V, und der gibt seine Energie in einer tausendstel Sekunde ab.\n\nGanze Erklärung: Video \"Kondensator\" auf dem Kanal Watt?!\n\n#elektrotechnik #kondensator #shorts",
    "tags": [
@@ -57,7 +57,7 @@
    "datei_instagram": "video16_short16-b_pruefungsfrage-zeitkonstante_instagram.mp4",
    "datei_tiktok": "video16_short16-b_pruefungsfrage-zeitkonstante_tiktok.mp4",
    "cover": "video16_short16-b_pruefungsfrage-zeitkonstante_cover.jpg",
-   "datum": "2026-12-10 20:00",
+   "datum": "2026-12-11 20:00",
    "titel": "Prüfungsfrage: Wie groß ist die Zeitkonstante τ beim Entladen? #shorts",
    "beschreibung": "Ein Elko mit 2200 µF wird über 1,2 kΩ entladen.\n\nWie groß ist die Zeitkonstante τ: 0,26 s, 2,6 s oder 26 s?\n\nDie ganze Erklärung: Video \"Kondensator\" auf dem Kanal Watt?!\n\n#elektrotechnik #prüfungsfrage #shorts",
    "tags": [
@@ -72,7 +72,7 @@
  ],
  "karussell": {
   "ordner": "video16_karussell",
-  "datum": "2026-12-10 21:00",
+  "datum": "2026-12-11 21:00",
   "text": "3 Volt aus zwei Batterien, und trotzdem ein Blitz mit über 300 Volt. Der Grund ist ein Kondensator.\n\nIn 10 Folien: was Kapazität bedeutet, der Luftkessel am Kompressor, Laden und Entladen mit τ = R · C, die Energie im Kondensator und die vier Schritte vor jeder Arbeit.\n\nDazu eine Aufgabe zum Selberrechnen, die Lösung steht auf Folie 8.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #kondensator #elektroniker #azubi #wattkanal"
  },
  "tiktok": true

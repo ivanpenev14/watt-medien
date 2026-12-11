@@ -313,8 +313,8 @@ class Szene02(BlitzSzene):
         alt = VGroup(ks, lb, tank, fuell, bl1, bz, ba)
         alle_updater_weg(alt)
         self.play(FadeOut(alt), run_time=0.4)
-        xs = (-4.9, -1.65, 1.6, 4.85)
-        icons = [(kamera(ORIGIN, 0.52), "Kamerablitz", "Kamerablitz"), (handy(ORIGIN, 1.3), "Handy", "Handy"),
+        xs = (-4.4, 0.0, 4.4)
+        icons = [(kamera(ORIGIN, 0.52), "Kamerablitz", "Kamerablitz"),
                  (netzteil_icon(ORIGIN, 1.5), "Netzteil", "Netzteil"),
                  (waschmaschine_motor(ORIGIN, 1.15), "Motor", "Motor der\nWaschmaschine")]
         gruppen = []
@@ -323,7 +323,7 @@ class Szene02(BlitzSzene):
             lbl = T(name, 28, WEISS, BOLD).move_to([xs[i], y - 1.6, 0])
             gruppen.append(VGroup(ic, lbl))
             self.bis_wort(4, wort)
-            self.play(FadeIn(ic, shift=UP * 0.25), FadeIn(lbl), run_time=self.rt(0.45, 5) if i == 3 else 0.45)
+            self.play(FadeIn(ic, shift=UP * 0.25), FadeIn(lbl), run_time=self.rt(0.45, 5) if i == 2 else 0.45)
             schweben(gruppen[-1], 0.04, 0.45, phase=i * 0.7)
         kb = gruppen[0]
         # Satz 5: wie aus 3 V ein Blitz wird
