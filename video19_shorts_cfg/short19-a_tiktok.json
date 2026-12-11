@@ -1,0 +1,195 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene01.mp4",
+   0.0,
+   13.45,
+   0
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene02.mp4",
+   4.8,
+   10.1,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene03.mp4",
+   27.2,
+   30.1,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene05.mp4",
+   9.2,
+   12.4,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene05.mp4",
+   23.4,
+   25.2,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene05.mp4",
+   30.2,
+   32.2,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene04.mp4",
+   1.0,
+   4.0,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene08.mp4",
+   36.0,
+   51.0,
+   0,
+   0.4
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · ALLTAGSRÄTSEL",
+ "titel": "230 V am Gehäuse,\\Nund der Hund schläft?",
+ "hook": {
+  "text": "Klick?!",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_schutzleiter/1440p60/Szene01.mp4",
+   8.0
+  ],
+  "gross": "Klick?!",
+  "band": "230 V am Gehäuse",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/short19-a_hund_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   1.89,
+   "Der Hund schläft\\Nan der Waschmaschine."
+  ],
+  [
+   2.11,
+   5.51,
+   "Drinnen löst sich ein Draht\\Nund berührt das Metallgehäuse."
+  ],
+  [
+   5.73,
+   8.83,
+   "Jetzt stehen 230 V am Gehäuse.",
+   "Gelb"
+  ],
+  [
+   9.09,
+   13.16,
+   "Im Sicherungskasten macht es klick,\\Nund der Hund schläft einfach weiter."
+  ],
+  [
+   13.42,
+   18.55,
+   "Gerettet hat ihn ein Draht, der sonst nie\\Netwas tut: der grün-gelbe Schutzleiter."
+  ],
+  [
+   18.86,
+   21.04,
+   "Er verbindet das Gehäuse\\Nmit der Erde."
+  ],
+  [
+   21.39,
+   24.39,
+   "Bei einem Fehler fließt der Strom\\Nüber ihn zurück,"
+  ],
+  [
+   24.5,
+   28.0,
+   "und zwar so stark, dass die Sicherung\\Nsofort abschaltet."
+  ],
+  [
+   28.31,
+   31.11,
+   "Weißt du, was ohne diesen Draht\\Npassiert wäre?",
+   "Gelb"
+  ],
+  [
+   31.32,
+   32.78,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   33.12,
+   38.0,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Schutzleiter"
+  ],
+  [
+   38.1,
+   46.46,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 38.1,
+  "video": "Schutzleiter",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/stimme/short19-a_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/short19-a_hund.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/ass/short19-a_hund_tiktok.ass",
+ "varianten": [
+  "tiktok"
+ ]
+}

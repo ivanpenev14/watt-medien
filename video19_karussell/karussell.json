@@ -1,0 +1,94 @@
+{
+ "folien": [
+  {
+   "art": "titel",
+   "oben": "Alltagsrätsel",
+   "zahl": "Klick?!",
+   "titel": "230 V am Gehäuse. Es macht nur klick, und der Hund schläft weiter. Was hat ihn gerettet?"
+  },
+  {
+   "art": "text",
+   "kopf": "Die drei Adern",
+   "zeilen": [
+    "Braun: Außenleiter, bringt den Strom",
+    "Blau: Neutralleiter, führt ihn zurück",
+    "Grün-gelb: Schutzleiter",
+    "Im Betrieb fließt über ihn kein Strom"
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Der Schutzkontakt",
+   "zeilen": [
+    "Der Schutzleiter verbindet das Metallgehäuse mit der Erde.",
+    "Schweiz: dritter Stift in der Mitte",
+    "Deutschland, Österreich: Metallbügel am Rand",
+    "Schuko = Schutzkontakt"
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Ohne Schutzleiter",
+   "zeilen": [
+    "Draht am Gehäuse: 230 V gegen Erde",
+    "Die Maschine läuft weiter, nichts löst aus.",
+    "Dein Körper: rund 1000 Ω",
+    "230 V / 1000 Ω = 230 mA",
+    "Ab etwa 50 mA besteht Lebensgefahr."
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Mit Schutzleiter",
+   "zeilen": [
+    "Der Fehlerstrom fließt über Kupfer zurück.",
+    "Rund 1 Ω oder weniger: 100 A und mehr",
+    "Das ist ein Kurzschluss.",
+    "Der Leitungsschutzschalter trennt in höchstens 0,4 s."
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "FI-Schalter und Schutzklassen",
+   "zeilen": [
+    "Fehlerstromschutzschalter: trennt bei 30 mA Unterschied",
+    "Schutzklasse I: Metallgehäuse mit Schutzleiter",
+    "Schutzklasse II: doppelte Isolierung",
+    "Schutzklasse III: Kleinspannung"
+   ]
+  },
+  {
+   "art": "frage",
+   "kopf": "Prüfungsfrage",
+   "frage": "Löst der Leitungsschutzschalter sofort aus?",
+   "werte": [
+    "U = 230 V",
+    "Fehlerschleife: 1,15 Ω",
+    "Leitungsschutzschalter B16"
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Lösung",
+   "schritte": [
+    "I = U / R",
+    "I = 230 V / 1,15 Ω = 200 A",
+    "Typ B: ab 5 × Nennstrom",
+    "5 · 16 A = 80 A"
+   ],
+   "ergebnis": "200 A > 80 A: löst sofort aus"
+  },
+  {
+   "art": "fehler",
+   "kopf": "Typischer Fehler",
+   "falsch": "Neutralleiter und Schutzleiter verwechseln, oder den Schutzleiter über einen Schalter führen.",
+   "richtig": "Der Schutzleiter führt nur im Fehlerfall Strom. Er wird nie unterbrochen und nie geschaltet."
+  },
+  {
+   "art": "cta",
+   "titel": "Ganzes Video auf YouTube",
+   "unter": "Link im Profil",
+   "bild": "video19/video19_thumbnail.png"
+  }
+ ]
+}

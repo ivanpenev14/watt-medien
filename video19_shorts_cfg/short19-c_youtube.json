@@ -1,0 +1,137 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_shorts/1440p60/ShortFoehn.mp4",
+   0,
+   51.24,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · ALLTAGSRÄTSEL",
+ "titel": "Föhn ohne Schutzleiter:\\Nist das gefährlich?",
+ "hook": {
+  "text": "Nur 2 Stifte?!",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_shorts/1440p60/ShortFoehn.mp4",
+   8.2
+  ],
+  "gross": "2 Stifte",
+  "band": "kein Schutzleiter?!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/short19-c_foehn_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   2.43,
+   "Dein Föhn hat nur zwei Stifte\\Nam Stecker."
+  ],
+  [
+   2.64,
+   5.05,
+   "Die Waschmaschine hat drei Kontakte."
+  ],
+  [
+   5.23,
+   7.77,
+   "Dem Föhn fehlt also der Schutzleiter."
+  ],
+  [
+   8.24,
+   9.33,
+   "Ist das gefährlich?",
+   "Gelb"
+  ],
+  [
+   9.68,
+   12.16,
+   "Die Waschmaschine hat\\Nein Metallgehäuse."
+  ],
+  [
+   12.37,
+   17.46,
+   "Berührt innen ein Draht das Gehäuse,\\Ndann leitet der Schutzleiter den Strom ab,"
+  ],
+  [
+   17.59,
+   19.59,
+   "und die Sicherung schaltet ab."
+  ],
+  [
+   20.11,
+   23.85,
+   "Der Föhn ist anders gebaut,\\Ner hat eine doppelte Isolierung."
+  ],
+  [
+   24.13,
+   27.34,
+   "Selbst wenn eine Isolierung versagt,\\Nhält die zweite,"
+  ],
+  [
+   27.42,
+   30.67,
+   "und kein Teil, das du anfasst,\\Ngerät unter Spannung."
+  ],
+  [
+   31.02,
+   32.5,
+   "Das ist die Schutzklasse II,",
+   "Gelb"
+  ],
+  [
+   32.55,
+   35.68,
+   "und du erkennst sie am Zeichen\\Nmit den zwei Quadraten."
+  ],
+  [
+   35.86,
+   39.96,
+   "Nur vor Wasser schützt sie nicht:\\NDer Föhn gehört nie an die Badewanne."
+  ],
+  [
+   40.39,
+   42.72,
+   "Findest du das Zeichen\\Nauf deinem Ladegerät?",
+   "Gelb"
+  ],
+  [
+   43.29,
+   44.76,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   45.27,
+   49.64,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Schutzleiter"
+  ],
+  [
+   50.03,
+   53.24,
+   "Stempel",
+   "Abonnieren"
+  ]
+ ],
+ "endkarte": {
+  "ab": 49.74,
+  "video": "Schutzleiter",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/stimme/short19-c.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/short19-c_foehn.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/ass/short19-c_foehn_youtube.ass",
+ "varianten": [
+  "youtube"
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "ShortHund": {
+  "dauer": 44.461,
+  "saetze": [
+   [
+    0.25,
+    2.04,
+    "Der Hund schläft an der Waschmaschine."
+   ],
+   [
+    2.41,
+    5.66,
+    "Drinnen löst sich ein Draht und berührt das Metallgehäuse."
+   ],
+   [
+    6.03,
+    8.98,
+    "Jetzt stehen zweihundertdreißig Volt am Gehäuse."
+   ],
+   [
+    9.39,
+    13.31,
+    "Im Sicherungskasten macht es klick, und der Hund schläft einfach weiter."
+   ],
+   [
+    13.72,
+    16.68,
+    "Gerettet hat ihn ein Draht, der sonst nie etwas tut:"
+   ],
+   [
+    16.86,
+    18.7,
+    "der grün-gelbe Schutzleiter."
+   ],
+   [
+    19.16,
+    21.19,
+    "Er verbindet das Gehäuse mit der Erde."
+   ],
+   [
+    21.69,
+    28.15,
+    "Bei einem Fehler fließt der Strom über ihn zurück, und zwar so stark, dass die Sicherung sofort abschaltet."
+   ],
+   [
+    28.61,
+    31.26,
+    "Weißt du, was ohne diesen Draht passiert wäre?"
+   ],
+   [
+    31.62,
+    32.93,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    33.12,
+    37.68,
+    "Die ganze Erklärung siehst du im Video über den Schutzleiter, auf unserem Kanal."
+   ],
+   [
+    38.1,
+    44.16,
+    "Und abonnier Watt?!, zweimal pro Woche ein Thema aus der Elektrotechnik, animiert."
+   ]
+  ]
+ },
+ "ShortFehlerstrom": {
+  "dauer": 52.495,
+  "saetze": [
+   [
+    0.25,
+    1.31,
+    "Prüfungsfrage!"
+   ],
+   [
+    1.82,
+    5.27,
+    "In einem Gerät berührt der Außenleiter das Metallgehäuse."
+   ],
+   [
+    5.59,
+    11.93,
+    "Die Spannung beträgt zweihundertdreißig Volt, und die Fehlerschleife hat einskommaeinsfünf Ohm."
+   ],
+   [
+    12.63,
+    14.35,
+    "Wie groß ist der Fehlerstrom:"
+   ],
+   [
+    14.82,
+    19.05,
+    "zwanzig Ampär, zweihundert Ampär oder zweitausend Ampär."
+   ],
+   [
+    19.55,
+    21.31,
+    "Halte kurz an und rechne."
+   ],
+   [
+    24.57,
+    26.23,
+    "Es sind zweihundert Ampär."
+   ],
+   [
+    26.76,
+    32.59,
+    "Zweihundertdreißig Volt durch einskommaeinsfünf Ohm, das ergibt zweihundert Ampär."
+   ],
+   [
+    33.21,
+    40.62,
+    "Ein Leitungsschutzschalter B sechzehn löst spätestens bei achtzig Ampär sofort aus, er schaltet hier also sofort ab."
+   ],
+   [
+    41.41,
+    42.49,
+    "Hattest du es richtig?"
+   ],
+   [
+    42.77,
+    44.1,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    44.43,
+    48.71,
+    "Die ganze Erklärung siehst du im Video über den Schutzleiter, auf unserem Kanal."
+   ],
+   [
+    49.17,
+    52.19,
+    "Und abonnier Watt?!, damit dir kein Thema fehlt."
+   ]
+  ]
+ },
+ "ShortFoehn": {
+  "dauer": 51.241,
+  "saetze": [
+   [
+    0.25,
+    2.58,
+    "Dein Föhn hat nur zwei Stifte am Stecker."
+   ],
+   [
+    2.94,
+    5.2,
+    "Die Waschmaschine hat drei Kontakte."
+   ],
+   [
+    5.53,
+    7.92,
+    "Dem Föhn fehlt also der Schutzleiter."
+   ],
+   [
+    8.54,
+    9.48,
+    "Ist das gefährlich?"
+   ],
+   [
+    9.98,
+    12.31,
+    "Die Waschmaschine hat ein Metallgehäuse."
+   ],
+   [
+    12.67,
+    19.74,
+    "Berührt innen ein Draht das Gehäuse, dann leitet der Schutzleiter den Strom ab, und die Sicherung schaltet ab."
+   ],
+   [
+    20.31,
+    23.99,
+    "Der Föhn ist anders gebaut, er hat eine doppelte Isolierung."
+   ],
+   [
+    24.43,
+    30.82,
+    "Selbst wenn eine Isolierung versagt, hält die zweite, und kein Teil, das du anfasst, gerät unter Spannung."
+   ],
+   [
+    31.32,
+    35.83,
+    "Das ist die Schutzklasse zwei, und du erkennst sie am Zeichen mit den zwei Quadraten."
+   ],
+   [
+    36.16,
+    37.7,
+    "Nur vor Wasser schützt sie nicht:"
+   ],
+   [
+    38.06,
+    40.11,
+    "Der Föhn gehört nie an die Badewanne."
+   ],
+   [
+    40.69,
+    42.87,
+    "Findest du das Zeichen auf deinem Ladegerät?"
+   ],
+   [
+    43.59,
+    44.91,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    45.27,
+    49.53,
+    "Die ganze Erklärung siehst du im Video über den Schutzleiter, auf unserem Kanal."
+   ],
+   [
+    50.03,
+    50.93,
+    "Und abonnier Watt?!"
+   ]
+  ]
+ }
+}

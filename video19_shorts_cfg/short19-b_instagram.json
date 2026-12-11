@@ -1,0 +1,119 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_shorts/1440p60/ShortFehlerstrom.mp4",
+   0,
+   52.49,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · PRÜFUNGSRELEVANT",
+ "titel": "Fehlerstrom:\\N20, 200 oder 2000 A?",
+ "hook": {
+  "text": "230 V · 1,15 Ω",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v19/media/videos/video19_shorts/1440p60/ShortFehlerstrom.mp4",
+   19.5
+  ],
+  "gross": "? A",
+  "band": "Prüfungsfrage!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/short19-b_pruefungsfrage-fehlerstrom_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   1.16,
+   "Prüfungsfrage!",
+   "Gelb"
+  ],
+  [
+   1.52,
+   5.12,
+   "In einem Gerät berührt der Außenleiter\\Ndas Metallgehäuse."
+  ],
+  [
+   5.29,
+   11.78,
+   "Die Spannung beträgt 230 V,\\Ndie Fehlerschleife hat 1,15 Ω."
+  ],
+  [
+   12.33,
+   18.9,
+   "Wie groß ist der Fehlerstrom:\\N20 A, 200 A oder 2000 A?"
+  ],
+  [
+   19.25,
+   21.16,
+   "Halte kurz an und rechne.",
+   "Gelb"
+  ],
+  [
+   24.27,
+   26.08,
+   "200 A",
+   "Gelb"
+  ],
+  [
+   26.46,
+   32.45,
+   "230 V / 1,15 Ω = 200 A"
+  ],
+  [
+   32.91,
+   38.41,
+   "Ein Leitungsschutzschalter B16\\Nlöst spätestens bei 80 A sofort aus,"
+  ],
+  [
+   38.58,
+   40.47,
+   "er schaltet hier also sofort ab."
+  ],
+  [
+   41.11,
+   42.34,
+   "Hattest du es richtig?",
+   "Gelb"
+  ],
+  [
+   42.47,
+   43.95,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   44.43,
+   49.07,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Schutzleiter"
+  ],
+  [
+   49.17,
+   54.49,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 49.17,
+  "video": "Schutzleiter",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/stimme/short19-b_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/short19-b_pruefungsfrage-fehlerstrom.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video19/shorts/ass/short19-b_pruefungsfrage-fehlerstrom_instagram.ass",
+ "varianten": [
+  "instagram"
+ ],
+ "countdown": 21.16
+}
