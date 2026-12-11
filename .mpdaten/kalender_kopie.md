@@ -40,9 +40,9 @@ Zeiten Europe/Zurich. Metricool brand 7487409.
 | 14 | Fr 27.11. | Messen / Messbereich | Multimeter falsch eingesteckt, es knallt (Sicherheitshinweis Pflicht). Final 18.11. (Wochenlauf) aus den 10 Teilen im Mediaplan-Speicher wiederhergestellt (6:55.5, Qualitätscheck ok), TikTok-Fassung neu; beide auf dem Upload-Zweig Commit 12265ee (md5 63dd6b89…/a1ed59d7…), Mediaplan informiert. |
 | 15 | Mi 2.12. | Brückenschaltung | Personenwaage misst mit Strom (Dehnmessstreifen). Freigegeben 1.12. 22:25, eingeplant (IDs in der Statuszeile oben) |
 | 16 | Do 10.12. bei Freigabe bis 13:00 (YT 16:00), sonst Fr 11.12. (Ivan 9.12.: «will eig schon morgen wenns geht / oder übermorgen») | Kondensator | 3 V, aber ein Kamerablitz mit über 300 V |
-| 17 | Fr 11.12. | Wechselstrom 50 Hz | Lampe flackert in Zeitlupe |
-| 18 | Di 15.12. (18C Mi 16.12.) | Induktion | Wasser kocht, Herdplatte bleibt kalt |
-| 19 | Di 22.12. | Schutzleiter / Erdung | Wozu ist der Schutzleiter da? (DACH-neutral) |
+| 17 | Di 15.12. (Vorschlag 11.12., Ivan bestätigt mit nächster Freigabe) | Wechselstrom 50 Hz | Lampe flackert in Zeitlupe |
+| 18 | Di 22.12. (18C Mi 23.12.) (Vorschlag 11.12.) | Induktion | Wasser kocht, Herdplatte bleibt kalt |
+| 19 | Di 29.12. (Vorschlag 11.12.) | Schutzleiter / Erdung | Wozu ist der Schutzleiter da? (DACH-neutral) |
 | 20 | Fr 18.12. | Weihnachtsspecial | Was kostet die Weihnachtsbeleuchtung wirklich? |
 | 21 | Di 29.12. | Transformator | 230 V → 5 V im Ladegerät, warum brummt er? |
 | – | Fr 25.12. | Weihnachten | Weihnachts-Short 19:00 (Ivan 2.12.; Thema offen: Lichterkette/Adapter oder Kerze; einplanen erst nach Lieferung + Freigabe) |
