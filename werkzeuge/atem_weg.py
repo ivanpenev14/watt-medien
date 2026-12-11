@@ -5,7 +5,9 @@ Stumm wird nur, was ALLE Bedingungen erfüllt:
  - liegt in einer Sprechpause >= 250 ms (zwischen Sprach-Läufen > LAUT)
  - liegt in einer STT-Wortlücke (kein Wort wird angeschnitten)
  - gehört nicht zum Ausklang des letzten Wortes (zusammenhängend) und ist kein Verschlusslaut-Nachschlag
-   (kurze Insel <= 140 ms, Beginn <= 130 ms nach dem Ausklang: das t von «Volt», «Kapazität»)
+   (kurze Insel <= 140 ms, Beginn <= 130 ms nach dem Ausklang: das t von «Volt», «Kapazität»; oder Insel mit hartem
+   Einsatz <= 250 ms, die noch im STT-Wort beginnt: «Takt», «Effekt»). Atem, der ohne Stille am Ausklang hängt
+   (Minimum, dann langsames Anschwellen >= 140 ms), wird ab dem Minimum stumm.
  - liegt nicht in den letzten 60 ms vor dem Sprechbeginn (Anlaut), ausser davor ist ein klarer Einbruch
 Länge und alles andere bleiben gleich. Danach IMMER hoerpruefung.py und Textvergleich der STT."""
 import json, os, re, subprocess, sys, wave
@@ -56,14 +58,27 @@ def main():
         if b - a - 1 >= 25:                     # Pause a+1 .. b-1
             p0, p1 = a + 1, b
             t = p0                               # Ausklang: zusammenhängend bis zum ersten stillen Rahmen
-            while t < p1 and r[t] >= STILL: t += 1
-            # Verschlusslaut-Nachschlag
-            u = t
-            while u < p1 and u - t <= 13 and r[u] < STILL: u += 1
-            if u < p1 and u - t <= 13 and r[u] >= STILL:
+            while t < p1 and r[t] >= STILL:
+                # Atem hängt direkt am Ausklang: Minimum, danach langsames Anschwellen über >= 140 ms
+                if r[t] < 1000 and t > p0 and r[t] <= r[t - 1] and t + 1 < p1 and r[t] <= r[t + 1]:
+                    v = t
+                    while v < p1 and r[v] >= STILL: v += 1
+                    nach = r[t + 1:min(v, t + 13)]
+                    if v - t >= 14 and len(nach) >= 6 and (nach >= 1.6 * r[t]).sum() >= 3 \
+                            and r[t + 1:t + 4].max() < 0.6 * r[t:v].max() and int(np.argmax(r[t:v])) >= 6:
+                        break
+                t += 1
+            # Wortteil nach dem Ausklang stehen lassen: Verschlusslaut-Nachschlag (kurze Insel kurz nach dem Wort)
+            # oder Insel mit hartem Einsatz, die noch im STT-Wort beginnt (das t von «Takt», «Effekt», «steigt»)
+            for _ in range(3):                   # «Takt»: k-Lösung und t-Lösung sind zwei Inseln
+                u = t
+                while u < p1 and r[u] < STILL: u += 1
+                if u >= p1: break
                 v = u
                 while v < p1 and r[v] >= STILL: v += 1
-                if v - u <= 14 and v < p1 - 6: t = v
+                hart = r[u:u + 3].max() >= 0.6 * r[u:v].max()
+                if v < p1 - 6 and ((u - t <= 13 and v - u <= 14) or (hart and v - u <= 25 and not ok[u])): t = v
+                else: break
             # Anlaut: letzte 60 ms, oder bis zum Einbruch davor
             e = p1 - 6
             fenster = r[max(t, p1 - 12):p1]

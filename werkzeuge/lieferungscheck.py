@@ -10,6 +10,7 @@ Prüft per ElevenLabs Speech-to-Text (Schlüssel setzt der Proxy):
   5 Lücken > 2,5 s mitten im Ton (nur Hinweis, Denkpausen sind gewollt)
   6 Bild-/Tonlänge gleich, Nachlauf nach dem letzten Wort 1,0-3,0 s (Shorts: bis 8 s)
   7 Pegel: Spitze <= -0,5 dBTP, Lautheit -19..-13 LUFS
+  8 Hörprüfung der GANZEN Tonspur (hoerpruefung.py: Tonlage/Pegel je Satz, Wortdoppel, Atem); Satzliste in <video>_hoer.txt
 Ausgabe: OK / HINWEIS / FEHLER je Punkt, Exit 1 bei FEHLER."""
 import json, os, re, subprocess, sys, tempfile, wave
 import numpy as np
@@ -156,7 +157,20 @@ def main():
     print("ERGEBNIS:", "FEHLER" if fehler else "ok", f"({len(fehler)} Fehler, {sum(1 for b in bef if b[0]=='HINWEIS')} Hinweise)")
     json.dump({"datei": p, "befunde": bef, "text": a.get("text", "")}, open(os.path.join(tmp, "bericht.json"), "w"), ensure_ascii=False)
     print("Bericht:", os.path.join(tmp, "bericht.json"))
-    sys.exit(1 if fehler else 0)
+    # 8 Hörprüfung (Ivan 11.12.): IMMER die ganze Tonspur, auch wiederverwendete alte Teile
+    hoer_fehler = False
+    if "--ohne-hoer" not in sys.argv:
+        hp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hoerpruefung.py")
+        hb = os.path.splitext(p)[0] + "_hoer.txt"
+        r = subprocess.run([sys.executable, hp, p, os.path.join(tmp, "hoer.json")], capture_output=True, text=True)
+        open(hb, "w").write(r.stdout + r.stderr)
+        zeilen = (r.stdout.strip().splitlines() or ["ERGEBNIS: FEHLER (Hörprüfung lief nicht)"])
+        for z in zeilen:
+            if z.startswith(("FEHLER", "HINWEIS")):
+                print("HÖR " + z)
+        print("HÖRPRÜFUNG", zeilen[-1], "| alle Sätze lesen:", hb)
+        hoer_fehler = r.returncode != 0
+    sys.exit(1 if (fehler or hoer_fehler) else 0)
 
 
 if __name__ == "__main__":
