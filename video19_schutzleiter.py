@@ -315,14 +315,14 @@ class Szene04(WattScene):
         self.bis_wort(13, "dreizehn")
         a13 = badge("13 A oder 16 A", WEISS, NAVY, 22).move_to([c.xs + 0.75, 0.78, 0])
         self.play(ReplacementTransform(drin, a13), run_time=self.rt(0.4, 14))
-        # nicht mehr als eine Gluehlampe
-        self.bis_wort(14, "Glühlampe")
-        gl = gluehlampe([-2.48, 2.15, 0], 0.55)
-        gt = VGroup(MT('<span foreground="#FFC400">230 mA</span>', 22, WEISS, BOLD), T("wie eine Glühlampe", 19, WEISS, BOLD)).arrange(DOWN, buff=0.1, aligned_edge=LEFT)
+        # nicht mehr als ein Laptop-Ladegeraet (Ivan 13.12.: zeitgemaesse Beispiele, keine Gluehlampe)
+        self.bis_wort(14, "nicht mehr")
+        gl = ladegeraet([-2.52, 2.15, 0], 0.72)
+        gt = VGroup(MT('<span foreground="#FFC400">230 mA</span> wie ein', 22, WEISS, BOLD), T("Laptop-Ladegerät", 20, WEISS, BOLD)).arrange(DOWN, buff=0.1, aligned_edge=LEFT)
         gt.move_to([0, 2.15, 0])
         gt.shift(RIGHT * (-2.05 - gt.get_left()[0]))
         self.play(FadeIn(gt, shift=UP * 0.1), FadeIn(gl, scale=0.6), run_time=self.rt(0.5, 15))
-        flimmern(gl[1], 0.6, 1.0, 1.0, stroke=False, fill=True)
+        flimmern(gl[3], 0.6, 1.0, 1.0, stroke=False, fill=True)
         self.ende()
 
 
