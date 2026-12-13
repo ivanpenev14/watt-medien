@@ -140,6 +140,36 @@ def netzteil_icon(mitte, s=1.0):
     return VGroup(stifte, k).move_to(mitte)
 
 
+def rollladen(mitte, s=1.0, anteil=0.6):
+    """Fenster mit Rollladenkasten und Rohrmotor. g.panzer_fn(a) liefert den Panzer für den Stand a (0 offen, 1 zu)."""
+    m = np.array(mitte, dtype=float)
+    b, h = 2.0 * s, 1.9 * s
+    rahmen = Rectangle(width=b, height=h, stroke_color=WEISS, stroke_width=4, fill_color="#1E4F78", fill_opacity=1).move_to(m)
+    sprossen = VGroup(Line(m + UP * h / 2, m + DOWN * h / 2), Line(m + LEFT * b / 2, m + RIGHT * b / 2)).set_stroke(WEISS, 2, 0.6)
+    kasten = RoundedRectangle(width=b + 0.26 * s, height=0.44 * s, corner_radius=0.07 * s, stroke_color=WEISS, stroke_width=3,
+                              fill_color=METALL_D, fill_opacity=1).move_to(m + UP * (h / 2 + 0.2 * s))
+    motor = VGroup(Circle(0.17 * s, stroke_color=WEISS, stroke_width=2, fill_color=KUPFER, fill_opacity=1),
+                   T("M", max(8, int(15 * s)), NAVY, HEAVY)).move_to(kasten.get_right() + LEFT * 0.3 * s)
+
+    def panzer_fn(a, dx=0.0):
+        hh = max(0.03, (h - 0.04) * float(a))
+        oben = m[1] + h / 2
+        p = Rectangle(width=b - 0.1 * s, height=hh, stroke_width=0, fill_color=METALL, fill_opacity=1
+                      ).move_to([m[0] + dx, oben - hh / 2, 0])
+        lam = VGroup()
+        y = oben - hh + 0.02
+        while y < oben - 0.02:
+            lam.add(Line([m[0] + dx - b / 2 + 0.06 * s, y, 0], [m[0] + dx + b / 2 - 0.06 * s, y, 0]))
+            y += 0.17 * s
+        lam.set_stroke(METALL_D, 2.5)
+        return VGroup(p, lam)
+
+    panzer = panzer_fn(anteil)
+    g = VGroup(rahmen, sprossen, panzer, kasten, motor)
+    g.panzer_fn, g.panzer, g.kasten, g.motor, g.rahmen = panzer_fn, panzer, kasten, motor, rahmen
+    return g
+
+
 def waschmaschine_motor(mitte, s=1.0):
     k = RoundedRectangle(width=1.4 * s, height=1.55 * s, corner_radius=0.14 * s, stroke_color=WEISS, stroke_width=3,
                          fill_color=NAVY2, fill_opacity=1)
@@ -316,7 +346,7 @@ class Szene02(BlitzSzene):
         xs = (-4.4, 0.0, 4.4)
         icons = [(kamera(ORIGIN, 0.52), "Kamerablitz", "Kamerablitz"),
                  (netzteil_icon(ORIGIN, 1.5), "Netzteil", "Netzteil"),
-                 (waschmaschine_motor(ORIGIN, 1.15), "Motor", "Motor der\nWaschmaschine")]
+                 (rollladen(ORIGIN, 0.8, 0.55), "Rollladenmotor", "Rollladenmotor")]
         gruppen = []
         for i, (ic, wort, name) in enumerate(icons):
             ic.move_to([xs[i], y + 0.1, 0])

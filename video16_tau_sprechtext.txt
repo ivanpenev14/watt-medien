@@ -1,0 +1,26 @@
+===== s21 =====
+Der Strom wird kleiner. Die Kurve wird flacher und flacher, wie beim Kessel, der sich dem Druck des Kompressors nähert. Wie schnell das geht, sagt die Zeitkonstante. Tau ist gleich R mal C, Widerstand mal Kapazität. Ein Kilo Ohm mal tausend Mikrofarad, das ist eine Sekunde.
+
+===== s22 =====
+Nach einem Tau hat der Kondensator dreiundsechzig Prozent der Spannung. Danach geht es immer langsamer, denn je voller er ist, desto weniger Strom fließt nach. In jedem weiteren Tau schafft er wieder dreiundsechzig Prozent von dem, was noch fehlt. Nach zwei Tau sind es sechsundachtzig Prozent, nach drei Tau fünfundneunzig Prozent, nach vier Tau achtundneunzig Prozent und nach fünf Tau über neunundneunzig Prozent. Ganz voll wird er rechnerisch nie, aber das letzte Prozent merkt in der Praxis niemand. Deshalb gilt die Faustregel: Nach fünf Tau ist der Kondensator voll. Hier also nach fünf Sekunden. Das gilt beim Laden und beim Entladen: Fünf Tau, dann ist Schluss.
+
+===== s23 =====
+Entladen geht genauso, nur rückwärts. Du nimmst die Quelle weg und verbindest die beiden Anschlüsse des Kondensators über den Widerstand. Am Anfang fließt viel Strom, dann immer weniger. Nach einem Tau sind noch siebenunddreißig Prozent der Spannung da, und nach fünf Tau ist er praktisch leer. Wie viel Energie in einem geladenen Kondensator steckt, rechnest du mit W ist gleich ein halb mal C mal U zum Quadrat. Die Spannung geht im Quadrat ein. Zum Beispiel hat der Elko in einem Netzteil vierhundertsiebzig Mikrofarad und liegt an dreihundertfünfundzwanzig Volt Gleichspannung. Das sind fast fünfundzwanzig Joule. Das ist genug für einen kräftigen Schlag, und der Elko behält seine Ladung noch lange, nachdem der Stecker draußen ist.
+
+===== s24 =====
+Deshalb gilt auf der Baustelle: Freischalten reicht bei Kondensatoren nicht. Wo steckt das überall drin. Im Netzteil macht der Elko aus der welligen Spannung nach dem Gleichrichter eine glatte. Er füllt die Lücken hundert Mal pro Sekunde. Deshalb brummt dein Ladegerät nicht und flackert nicht.
+
+===== s25 =====
+Im Fotoblitz lädt ein Kondensator ein paar Sekunden lang auf gut dreihundert Volt und gibt alles in einer tausendstel Sekunde ab. Im Rollladenmotor sitzt ein Betriebskondensator, der die zweite Wicklung versorgt. Ist er kaputt, brummt der Motor und läuft nicht an. Und neben jedem Chip sitzt ein kleiner Kondensator, der kurze Spannungseinbrüche abfängt.
+
+===== s26 =====
+Schaltest du Kondensatoren parallel, addieren sich die Kapazitäten, wie zwei Kessel nebeneinander. In Reihe wird es weniger, so wie bei Widerständen parallel.
+
+===== s27 =====
+Aber sie kommt auf einmal, und das sind für diesen Moment über sechs Kilowatt. Wie beim Luftkessel: Der Kompressor füllt ihn langsam, und beim Öffnen zischt alles auf einmal raus.
+
+===== s28 =====
+Kamerablitze und Studioblitze arbeiten bis heute genau so, mit Blitzröhre und Kondensator. Im Handy blitzt dagegen eine LED. Sie braucht keine Hochspannung, ist aber viel schwächer.
+
+===== s29 =====
+Zusammengefasst: Ein Kondensator speichert Ladung, seine Kapazität steht in Farad. Laden und Entladen dauern fünf Tau, mit Tau gleich R mal C.
