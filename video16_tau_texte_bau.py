@@ -25,7 +25,7 @@ L["beschreibung"] = "\n\n".join([
  "Und heute? Kamerablitze und Studioblitze arbeiten weiter mit Blitzröhre und Kondensator. Im Handy blitzt eine LED: ohne Hochspannung, aber viel schwächer.",
  "Vor jeder Arbeit an Geräten mit Kondensatoren: ausschalten und sichern, warten, mit dem Voltmeter am Kondensator nachmessen, erst dann anfassen. Entladen immer über einen Widerstand, nie mit dem Schraubenzieher.",
  "Rechenbeispiel: 2200 µF über 1,2 kΩ entladen: τ = 2,64 s, praktisch leer nach rund 13 s; Energie bei 12 V: 0,16 J.",
- "Vorheriges Video: Brückenschaltung\nNächstes Video: Wechselstrom 50 Hz (ab 15.12.)",
+ "Vorheriges Video: Brückenschaltung\nNächstes Video: Wechselstrom 50 Hz",
  "Hinweis: Werte im Video sind typische Beispielwerte. Blitzgeräte nicht öffnen, der Elko kann noch lange geladen sein.",
  "#elektrotechnik #kondensator #azubi"])
 L["tiktok_text"] = "\n\n".join([
