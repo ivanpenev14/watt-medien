@@ -1,0 +1,124 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special_shorts/1440p60/ShortLichtervorhang.mp4",
+   0,
+   55.86,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · PRÜFUNGSRELEVANT",
+ "titel": "Lichtervorhang:\\N0,18, 1,8 oder 18 kWh?",
+ "hook": {
+  "text": "10 W · 30 Tage",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special_shorts/1440p60/ShortLichtervorhang.mp4",
+   18.0
+  ],
+  "gross": "? kWh",
+  "band": "Prüfungsfrage!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts_special/short20-b_pruefungsfrage-lichtervorhang_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   5.34,
+   "Prüfungsfrage: Ein Lichtervorhang\\Nmit LEDs hat eine Leistung von 10 W."
+  ],
+  [
+   5.63,
+   8.76,
+   "Er leuchtet 6 Stunden am Tag,\\N30 Tage lang."
+  ],
+  [
+   9.02,
+   11.61,
+   "Wie viel Energie braucht er\\Nin dieser Zeit?"
+  ],
+  [
+   12.09,
+   16.8,
+   "0,18 kWh, 1,8 kWh\\Noder 18 kWh?",
+   "Gelb"
+  ],
+  [
+   17.07,
+   18.84,
+   "Halte kurz an und rechne.",
+   "Gelb"
+  ],
+  [
+   21.8,
+   24.42,
+   "Es sind 1,8 kWh.",
+   "Gelb"
+  ],
+  [
+   24.71,
+   28.79,
+   "6 Stunden mal 30 Tage,\\Ndas sind 180 Stunden."
+  ],
+  [
+   29.01,
+   34.01,
+   "10 W mal 180 Stunden,\\Ndas ergibt 1800 Wh,"
+  ],
+  [
+   34.19,
+   36.81,
+   "also 1,8 kWh."
+  ],
+  [
+   37.05,
+   43.75,
+   "Bei 30 Rappen oder Cent je kWh kostet das\\Nnur 54 Rappen oder Cent."
+  ],
+  [
+   44.01,
+   45.15,
+   "Hattest du es richtig?",
+   "Gelb"
+  ],
+  [
+   45.41,
+   46.9,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   47.34,
+   52.53,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Weihnachtsbeleuchtung"
+  ],
+  [
+   52.63,
+   57.87,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 52.63,
+  "video": "Weihnachtsbeleuchtung",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/stimme_special/short20-b_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts_special/short20-b_pruefungsfrage-lichtervorhang.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts_special/ass/short20-b_pruefungsfrage-lichtervorhang_tiktok.ass",
+ "varianten": [
+  "tiktok"
+ ],
+ "countdown": 18.84
+}

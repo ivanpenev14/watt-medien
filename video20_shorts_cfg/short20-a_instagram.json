@@ -1,0 +1,201 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene01.mp4",
+   0.0,
+   6.0,
+   0
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene01.mp4",
+   8.2,
+   21.1,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene08.mp4",
+   16.9,
+   18.9,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene08.mp4",
+   22.75,
+   26.15,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene08.mp4",
+   26.7,
+   28.6,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene08.mp4",
+   31.2,
+   32.0,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene08.mp4",
+   37.7,
+   42.55,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene01.mp4",
+   0.0,
+   8.72,
+   0,
+   0.4
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.05,
+   "cx": 985,
+   "cy": 540
+  },
+  {
+   "z": 1.05,
+   "cx": 985,
+   "cy": 540
+  },
+  {
+   "z": 1.05,
+   "cx": 985,
+   "cy": 540
+  },
+  {
+   "z": 1.05,
+   "cx": 985,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · ALLTAGSRÄTSEL",
+ "titel": "2000 Lämpchen am Haus:\\Nwas kostet der Strom?",
+ "hook": {
+  "text": "2000 Lämpchen",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v20/media/videos/video20_special/1440p60/Szene01.mp4",
+   4.4
+  ],
+  "gross": "Wie teuer?",
+  "band": "2000 Lämpchen am Haus",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts_special/short20-a_haus_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   4.21,
+   "Das Haus gegenüber leuchtet\\Nseit Ende November wie ein Flughafen."
+  ],
+  [
+   4.61,
+   7.94,
+   "2000 Lämpchen,\\Njeden Abend 5 Stunden lang."
+  ],
+  [
+   8.19,
+   10.83,
+   "Was kostet das an Strom,\\Ndie ganze Saison?",
+   "Gelb"
+  ],
+  [
+   11.08,
+   12.66,
+   "So viel wie ein Kaffee,"
+  ],
+  [
+   12.71,
+   15.23,
+   "so viel wie ein Abendessen\\Nim Restaurant,"
+  ],
+  [
+   15.34,
+   18.36,
+   "oder so viel wie ein Wochenende\\Nim Hotel?"
+  ],
+  [
+   18.73,
+   22.23,
+   "2000 LEDs brauchen zusammen\\Nnur 80 W."
+  ],
+  [
+   22.54,
+   25.91,
+   "In 40 Tagen (200 Stunden)\\Nsind das 16 kWh."
+  ],
+  [
+   26.04,
+   29.58,
+   "Und die kosten ungefähr so viel\\Nwie ein Kaffee.",
+   "Gelb"
+  ],
+  [
+   29.83,
+   31.12,
+   "Hättest du das gedacht?",
+   "Gelb"
+  ],
+  [
+   31.87,
+   33.38,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   33.76,
+   38.72,
+   "CTA",
+   "Die ganze Rechnung auf YouTube:\\N▶ Weihnachtsbeleuchtung"
+  ],
+  [
+   38.82,
+   43.91,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 38.82,
+  "video": "Weihnachtsbeleuchtung",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/stimme_special/short20-a_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts_special/short20-a_haus.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video20/shorts_special/ass/short20-a_haus_instagram.ass",
+ "varianten": [
+  "instagram"
+ ]
+}
