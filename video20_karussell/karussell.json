@@ -50,10 +50,10 @@
    "art": "text",
    "kopf": "Früher und heute",
    "zeilen": [
-    "100 Glühlämpchen: rund 35 W",
-    "In 200 h sind das 7 kWh: 2.10",
-    "100 LEDs: 4 W, 0,8 kWh, 24 Rp.",
-    "Ein Braten im Ofen: rund 2 kWh"
+    "100 Glühlämpchen, rund 35 W:",
+    "7 kWh, 2.10 Fr. oder 2,10 €",
+    "100 LEDs, 4 W:",
+    "0,8 kWh, 24 Rp. oder 24 ct"
    ]
   },
   {
@@ -89,7 +89,7 @@
    "zeilen": [
     "20 Ketten · 4 W = 80 W",
     "80 W · 200 h = 16 kWh",
-    "16 kWh · 30 Rp./kWh = 4.80",
+    "Das kostet 4.80 Fr. oder 4,80 €",
     "Etwa so viel wie ein Kaffee"
    ]
   },
