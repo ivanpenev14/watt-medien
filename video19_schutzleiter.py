@@ -798,7 +798,7 @@ class Szene08(WattScene):
         # Abspann
         self.bis(14, -0.03)
         alles_weg(self, 0.5)
-        self.abspann("Transformator", k=14, bild=trafo_icon(0.8), datum="ab 5.1.")
+        self.abspann("Transformator", k=14, bild=trafo_icon(0.8), datum=None)
         self.bis_wort(15, "Wie")
         self.abspann_video_zeigen(run_time=self.rt(1.0, 16))
         self.bis(16)

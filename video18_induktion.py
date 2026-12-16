@@ -692,7 +692,7 @@ class Szene08(WattScene):
         self.bis(16, -0.03)
         alles_weg(self, 0.5)
         bild = stecker_icon(0.9)
-        self.abspann("Schutzleiter", k=16, bild=bild, datum="ab 15.12.")
+        self.abspann("Schutzleiter", k=16, bild=bild, datum=None)
         self.bis_wort(17, "dritte")
         self.abspann_video_zeigen(run_time=self.rt(1.0, 18))
         self.bis(18)
