@@ -1,0 +1,103 @@
+{
+ "folien": [
+  {
+   "art": "titel",
+   "oben": "Weihnachtsspecial",
+   "zahl": "Teuer?!",
+   "titel": "2000 Lämpchen, jeden Abend 5 Stunden. Was kostet das an Strom?"
+  },
+  {
+   "art": "formel",
+   "kopf": "Elektrische Arbeit",
+   "formel": "W = P · t",
+   "legende": [
+    [
+     "W",
+     "Arbeit in Wh oder kWh"
+    ],
+    [
+     "P",
+     "Leistung in W"
+    ],
+    [
+     "t",
+     "Zeit in h"
+    ]
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Aus Arbeit wird Geld",
+   "zeilen": [
+    "Kosten = W · Preis",
+    "Der Preis gilt für eine Kilowattstunde.",
+    "1000 Wh = 1 kWh",
+    "Beispielwert: 30 Rp. oder 30 ct je kWh"
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Eine LED-Lichterkette",
+   "schritte": [
+    "100 LEDs, P = 4 W",
+    "t = 5 h · 40 Tage = 200 h",
+    "W = 4 W · 200 h = 0,8 kWh",
+    "0,8 kWh · 30 Rp./kWh"
+   ],
+   "ergebnis": "24 Rp. oder 24 ct"
+  },
+  {
+   "art": "text",
+   "kopf": "Früher und heute",
+   "zeilen": [
+    "100 Glühlämpchen: rund 35 W",
+    "In 200 h sind das 7 kWh: 2.10",
+    "100 LEDs: 4 W, 0,8 kWh, 24 Rp.",
+    "Ein Braten im Ofen: rund 2 kWh"
+   ]
+  },
+  {
+   "art": "frage",
+   "kopf": "Jetzt du",
+   "frage": "Was kostet der Lichtervorhang in 30 Tagen?",
+   "werte": [
+    "P = 10 W",
+    "6 h am Tag, 30 Tage",
+    "30 Rp. oder 30 ct je kWh"
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Lösung",
+   "schritte": [
+    "t = 6 h · 30 = 180 h",
+    "W = 10 W · 180 h = 1800 Wh",
+    "W = 1,8 kWh",
+    "1,8 kWh · 30 Rp./kWh"
+   ],
+   "ergebnis": "54 Rp. oder 54 ct"
+  },
+  {
+   "art": "fehler",
+   "kopf": "Typischer Fehler",
+   "falsch": "Mit Wattstunden weiterrechnen: 1800 · 30 Rp. = 54 000 Rp. Das wären 540 Franken oder Euro.",
+   "richtig": "Zuerst durch 1000 teilen. Der Preis gilt immer für eine ganze Kilowattstunde."
+  },
+  {
+   "art": "text",
+   "kopf": "Das Haus mit 2000 LEDs",
+   "zeilen": [
+    "20 Ketten · 4 W = 80 W",
+    "80 W · 200 h = 16 kWh",
+    "16 kWh · 30 Rp./kWh = 4.80",
+    "Etwa so viel wie ein Kaffee"
+   ]
+  },
+  {
+   "art": "cta",
+   "titel": "Ganzes Video auf YouTube",
+   "unter": "Link im Profil",
+   "bild": "video20/video20_thumbnail.png"
+  }
+ ]
+}

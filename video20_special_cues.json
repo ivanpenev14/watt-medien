@@ -1,0 +1,507 @@
+{
+ "Szene01": {
+  "dauer": 21.84,
+  "saetze": [
+   [
+    0.2,
+    4.21,
+    "Das Haus gegenüber leuchtet seit Ende November wie ein Flughafen."
+   ],
+   [
+    4.58,
+    10.3,
+    "Zweitausend Lämpchen am Dach, an den Fenstern und am Baum im Garten, jeden Abend fünf Stunden lang."
+   ],
+   [
+    10.68,
+    13.27,
+    "Was kostet das an Strom, die ganze Saison."
+   ],
+   [
+    13.61,
+    20.51,
+    "So viel wie ein Kaffee, so viel wie ein Abendessen im Restaurant, oder so viel wie ein Wochenende im Hotel."
+   ]
+  ]
+ },
+ "Szene02": {
+  "dauer": 13.15,
+  "saetze": [
+   [
+    0.2,
+    1.2,
+    "Willkommen bei Watt?!"
+   ],
+   [
+    2.06,
+    5.26,
+    "Heute rechnen wir aus, was Weihnachtsbeleuchtung wirklich kostet."
+   ],
+   [
+    5.59,
+    8.01,
+    "Dafür brauchst du nur zwei kurze Formeln."
+   ],
+   [
+    8.46,
+    11.97,
+    "Und am Ende weißt du, was die Nachbarn für ihr Lichtermeer bezahlen."
+   ]
+  ]
+ },
+ "Szene03": {
+  "dauer": 71.11,
+  "saetze": [
+   [
+    0.2,
+    3.93,
+    "Auf dem Netzteil einer Lichterkette steht eine Zahl in Watt."
+   ],
+   [
+    4.31,
+    5.38,
+    "Das ist die Leistung."
+   ],
+   [
+    5.84,
+    9.43,
+    "Sie sagt, wie schnell die Kette elektrische Energie umsetzt."
+   ],
+   [
+    9.82,
+    15.78,
+    "Bezahlen musst du aber nicht die Leistung, sondern die Energie, die über die ganze Zeit zusammenkommt."
+   ],
+   [
+    16.29,
+    19.61,
+    "In der Elektrotechnik heißt sie elektrische Arbeit."
+   ],
+   [
+    20.09,
+    21.33,
+    "Das ist wie beim Auto:"
+   ],
+   [
+    21.85,
+    27.46,
+    "Die Leistung entspricht der Geschwindigkeit, die Arbeit entspricht der gefahrenen Strecke."
+   ],
+   [
+    28.23,
+    34.22,
+    "Fährst du zwei Stunden lang mit fünfzig Kilometern pro Stunde, dann kommst du hundert Kilometer weit."
+   ],
+   [
+    34.88,
+    37.53,
+    "Strecke ist also Geschwindigkeit mal Zeit."
+   ],
+   [
+    38.07,
+    39.83,
+    "Genauso lautet die erste Formel:"
+   ],
+   [
+    40.13,
+    42.54,
+    "Arbeit gleich Leistung mal Zeit."
+   ],
+   [
+    43.09,
+    47.81,
+    "Achtung, das große W in der Formel steht für die Arbeit, nicht für Watt."
+   ],
+   [
+    48.51,
+    52.06,
+    "Rechnest du mit Watt und Stunden, dann bekommst du Wattstunden."
+   ],
+   [
+    52.53,
+    59.46,
+    "Tausend Wattstunden sind eine Kilowattstunde, und genau diese Kilowattstunden zählt dein Stromzähler."
+   ],
+   [
+    59.84,
+    62.08,
+    "Die zweite Formel macht daraus Geld:"
+   ],
+   [
+    62.4,
+    64.54,
+    "Kosten gleich Arbeit mal Preis."
+   ],
+   [
+    64.96,
+    70.02,
+    "Der Preis steht auf deiner Stromrechnung, in Rappen oder in Cent je Kilowattstunde."
+   ]
+  ]
+ },
+ "Szene04": {
+  "dauer": 65.04,
+  "saetze": [
+   [
+    0.2,
+    2.66,
+    "Rechnen wir eine einzelne Lichterkette durch."
+   ],
+   [
+    2.93,
+    9.38,
+    "Die Leistung liest du vom Netzteil ab, die Zeit schätzt du, und den Preis findest du auf der Stromrechnung."
+   ],
+   [
+    9.85,
+    13.74,
+    "Unsere Kette hat hundert LEDs und eine Leistung von vier Watt."
+   ],
+   [
+    14.14,
+    20.25,
+    "Sie leuchtet jeden Abend fünf Stunden, und das vierzig Tage lang, von Ende November bis nach Neujahr."
+   ],
+   [
+    20.66,
+    25.09,
+    "Fünf Stunden mal vierzig Tage, das sind zweihundert Stunden."
+   ],
+   [
+    25.6,
+    26.86,
+    "Dann die Arbeit:"
+   ],
+   [
+    27.19,
+    32.0,
+    "vier Watt mal zweihundert Stunden, das ergibt achthundert Wattstunden."
+   ],
+   [
+    32.37,
+    36.19,
+    "Geteilt durch tausend sind das nullkommaacht Kilowattstunden."
+   ],
+   [
+    36.67,
+    39.28,
+    "Als Preis nehmen wir einen runden Beispielwert:"
+   ],
+   [
+    39.69,
+    45.59,
+    "dreißig Rappen je Kilowattstunde, oder dreißig Cent, je nachdem, wo du wohnst."
+   ],
+   [
+    46.05,
+    46.89,
+    "Jetzt die Kosten:"
+   ],
+   [
+    47.36,
+    52.56,
+    "dreißig Rappen mal nullkommaacht Kilowattstunden, das ergibt vierundzwanzig Rappen."
+   ],
+   [
+    53.0,
+    58.0,
+    "Die Lichterkette kostet also für die ganze Saison vierundzwanzig Rappen oder Cent."
+   ],
+   [
+    58.67,
+    63.91,
+    "Bei dir kann der Preis etwas höher oder tiefer liegen, an der Größenordnung ändert das nichts."
+   ]
+  ]
+ },
+ "Szene05": {
+  "dauer": 60.43,
+  "saetze": [
+   [
+    0.32,
+    1.88,
+    "Früher sah das anders aus."
+   ],
+   [
+    2.24,
+    8.78,
+    "Eine Lichterkette mit hundert Glühlämpchen brauchte rund fünfunddreißig Watt, also fast neunmal so viel."
+   ],
+   [
+    9.12,
+    16.8,
+    "In denselben zweihundert Stunden sind das sieben Kilowattstunden, und die kosten zwei Franken zehn oder zwei Euro zehn."
+   ],
+   [
+    17.1,
+    17.67,
+    "Der Grund:"
+   ],
+   [
+    18.03,
+    23.6,
+    "Ein Glühlämpchen macht aus fast der ganzen Energie Wärme und nur aus wenigen Prozent Licht."
+   ],
+   [
+    24.04,
+    28.29,
+    "Eine LED holt aus derselben Energie ein Vielfaches an Licht heraus."
+   ],
+   [
+    28.75,
+    31.03,
+    "Und jetzt ein Vergleich aus der Küche."
+   ],
+   [
+    31.51,
+    37.96,
+    "Der Backofen braucht für einen Braten, zwei Stunden bei zweihundert Grad, rund zwei Kilowattstunden."
+   ],
+   [
+    38.25,
+    40.4,
+    "Das sind sechzig Rappen oder Cent."
+   ],
+   [
+    40.9,
+    47.84,
+    "Ein einziger Braten braucht also mehr als doppelt so viel Energie wie die LED-Lichterkette in der ganzen Saison."
+   ],
+   [
+    48.35,
+    49.4,
+    "Und noch ein Vergleich."
+   ],
+   [
+    49.66,
+    53.57,
+    "Ein Elektroauto lädt an der Wallbox mit elf Kilowatt."
+   ],
+   [
+    53.8,
+    59.39,
+    "Es nimmt in gut vier Minuten so viel Energie auf wie die Lichterkette in vierzig Tagen."
+   ]
+  ]
+ },
+ "Szene06": {
+  "dauer": 47.38,
+  "saetze": [
+   [
+    0.2,
+    1.06,
+    "Jetzt du."
+   ],
+   [
+    1.58,
+    6.0,
+    "Am Balkon hängt ein Lichtervorhang mit LEDs und einer Leistung von zehn Watt."
+   ],
+   [
+    6.41,
+    9.56,
+    "Er leuchtet sechs Stunden am Tag, dreißig Tage lang."
+   ],
+   [
+    10.04,
+    14.32,
+    "Der Preis beträgt wieder dreißig Rappen oder Cent je Kilowattstunde."
+   ],
+   [
+    14.83,
+    17.89,
+    "Was kostet der Lichtervorhang in diesen dreißig Tagen."
+   ],
+   [
+    18.22,
+    19.66,
+    "Halte kurz an und rechne."
+   ],
+   [
+    21.91,
+    22.88,
+    "Zuerst die Zeit:"
+   ],
+   [
+    23.23,
+    27.48,
+    "sechs Stunden mal dreißig Tage, das sind hundertachtzig Stunden."
+   ],
+   [
+    27.75,
+    28.57,
+    "Dann die Arbeit:"
+   ],
+   [
+    28.93,
+    36.61,
+    "zehn Watt mal hundertachtzig Stunden, das ergibt tausendachthundert Wattstunden, also einskommaacht Kilowattstunden."
+   ],
+   [
+    36.89,
+    38.53,
+    "Und zum Schluss die Kosten:"
+   ],
+   [
+    38.9,
+    44.92,
+    "einskommaacht Kilowattstunden mal dreißig Rappen, das ergibt vierundfünfzig Rappen oder Cent."
+   ],
+   [
+    45.4,
+    46.43,
+    "Hattest du es richtig?"
+   ]
+  ]
+ },
+ "Szene07": {
+  "dauer": 53.0,
+  "saetze": [
+   [
+    0.2,
+    2.24,
+    "Der typische Fehler bei dieser Rechnung:"
+   ],
+   [
+    2.49,
+    5.82,
+    "Die Wattstunden werden nicht in Kilowattstunden umgerechnet."
+   ],
+   [
+    6.1,
+    12.15,
+    "Dann steht da tausendachthundert mal dreißig Rappen, und heraus kommen vierundfünfzigtausend Rappen."
+   ],
+   [
+    12.53,
+    17.44,
+    "Das wären fünfhundertvierzig Franken oder Euro, also tausendmal zu viel."
+   ],
+   [
+    17.86,
+    20.89,
+    "Der Preis gilt immer für eine ganze Kilowattstunde."
+   ],
+   [
+    21.17,
+    26.18,
+    "Deshalb teilst du zuerst durch tausend, und erst dann rechnest du mit dem Preis."
+   ],
+   [
+    26.9,
+    28.04,
+    "Der zweite Fehler:"
+   ],
+   [
+    28.54,
+    30.9,
+    "Kilowatt und Kilowattstunde werden verwechselt."
+   ],
+   [
+    31.3,
+    35.01,
+    "Kilowatt ist die Leistung, also wie schnell Energie umgesetzt wird."
+   ],
+   [
+    35.39,
+    40.37,
+    "Kilowattstunde ist die Arbeit, also wie viel Energie zusammengekommen ist."
+   ],
+   [
+    40.83,
+    43.68,
+    "Auf der Stromrechnung stehen deshalb Kilowattstunden."
+   ],
+   [
+    44.16,
+    47.1,
+    "Und schau dir dein Ergebnis am Schluss noch einmal an:"
+   ],
+   [
+    47.62,
+    51.71,
+    "Ein kleiner Lichtervorhang kann nicht so viel kosten wie ein neues Fahrrad."
+   ]
+  ]
+ },
+ "Szene08": {
+  "dauer": 69.38,
+  "saetze": [
+   [
+    0.32,
+    1.24,
+    "Zusammengefasst."
+   ],
+   [
+    1.7,
+    5.23,
+    "Arbeit ist Leistung mal Zeit, gemessen in Kilowattstunden."
+   ],
+   [
+    5.76,
+    7.36,
+    "Kosten sind Arbeit mal Preis."
+   ],
+   [
+    7.66,
+    14.48,
+    "Und eine Lichterkette mit LEDs braucht nur einen Bruchteil von dem, was früher eine Kette mit Glühlämpchen brauchte."
+   ],
+   [
+    14.99,
+    16.52,
+    "Und damit zum Haus gegenüber."
+   ],
+   [
+    17.18,
+    24.05,
+    "Zweitausend LEDs, das sind zwanzig Lichterketten mit je vier Watt, zusammen also achtzig Watt."
+   ],
+   [
+    24.6,
+    29.1,
+    "Achtzig Watt mal zweihundert Stunden, das ergibt sechzehn Kilowattstunden."
+   ],
+   [
+    29.51,
+    34.62,
+    "Mal dreißig Rappen sind das vier Franken achtzig, oder eben vier Euro achtzig."
+   ],
+   [
+    35.04,
+    40.24,
+    "Das ganze Lichtermeer kostet in der ganzen Saison also ungefähr so viel wie ein Kaffee."
+   ],
+   [
+    40.68,
+    44.01,
+    "Das gilt aber nur, wenn die Lichter nicht die ganze Nacht brennen."
+   ],
+   [
+    44.45,
+    51.19,
+    "Rund um die Uhr wäre es fast fünfmal so viel, und eine Zeitschaltuhr erledigt das Ausschalten für dich."
+   ],
+   [
+    51.69,
+    57.79,
+    "Wer wirklich Strom sparen will, schaut aber besser auf die großen Geräte, zum Beispiel auf den Backofen."
+   ],
+   [
+    58.51,
+    62.54,
+    "Jetzt kannst du selbst ausrechnen, was ein Gerät bei dir zu Hause kostet."
+   ],
+   [
+    63.06,
+    66.1,
+    "Abonnier Watt?!, damit du das nächste Video nicht verpasst."
+   ],
+   [
+    66.43,
+    68.49,
+    "Frohe Weihnachten, und bis dann bei Watt?!"
+   ]
+  ]
+ }
+}
