@@ -1,0 +1,115 @@
+{
+ "folien": [
+  {
+   "art": "titel",
+   "oben": "Der Transformator",
+   "zahl": "Brummt?!",
+   "titel": "Der graue Kasten an der Straße brummt Tag und Nacht. Warum?"
+  },
+  {
+   "art": "text",
+   "kopf": "So ist er aufgebaut",
+   "zeilen": [
+    "Ein Eisenkern und zwei Spulen aus Kupferdraht",
+    "Primärwicklung am Eingang, Sekundärwicklung am Ausgang",
+    "Keine leitende Verbindung dazwischen",
+    "Das Magnetfeld im Kern überträgt die Energie"
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Nur mit Wechselspannung",
+   "zeilen": [
+    "Nur ein Magnetfeld, das sich ändert, erzeugt eine Spannung",
+    "Wechselspannung: Das Feld ändert sich ständig",
+    "Gleichspannung: Das Feld bleibt stehen",
+    "Dann liegen am Ausgang 0 V"
+   ]
+  },
+  {
+   "art": "formel",
+   "kopf": "Spannungen und Windungen",
+   "formel": "U<sub>1</sub>/U<sub>2</sub> = N<sub>1</sub>/N<sub>2</sub>",
+   "legende": [
+    [
+     "U",
+     "Spannung in V"
+    ],
+    [
+     "N",
+     "Windungszahl"
+    ],
+    [
+     "1",
+     "Primärseite (Eingang)"
+    ],
+    [
+     "2",
+     "Sekundärseite (Ausgang)"
+    ]
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Beispiel Klingeltrafo",
+   "schritte": [
+    "230 V auf 12 V, N<sub>1</sub> = 1150",
+    "Spannung je Windung:",
+    "230 V / 1150 = 0,2 V",
+    "12 V / 0,2 V = 60 Windungen"
+   ],
+   "ergebnis": "N<sub>2</sub> = 60"
+  },
+  {
+   "art": "text",
+   "kopf": "Und der Strom?",
+   "zeilen": [
+    "Die Leistung bleibt gleich",
+    "I<sub>1</sub> / I<sub>2</sub> = N<sub>2</sub> / N<sub>1</sub>",
+    "Ausgang: 12 V · 2 A = 24 W",
+    "Eingang: 230 V, rund 0,1 A"
+   ]
+  },
+  {
+   "art": "frage",
+   "kopf": "Jetzt du",
+   "frage": "Wie viele Windungen braucht die Sekundärwicklung?",
+   "werte": [
+    "U<sub>1</sub> = 230 V",
+    "U<sub>2</sub> = 24 V",
+    "N<sub>1</sub> = 920 Windungen"
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Lösung",
+   "schritte": [
+    "N<sub>2</sub> = N<sub>1</sub> · U<sub>2</sub> / U<sub>1</sub>",
+    "N<sub>2</sub> = 920 · 24 V / 230 V"
+   ],
+   "ergebnis": "N<sub>2</sub> = 96"
+  },
+  {
+   "art": "fehler",
+   "kopf": "Typischer Fehler",
+   "falsch": "Das Verhältnis umdrehen: 920 · 230 / 24 ergibt über 8000 Windungen. Die Spannung würde steigen statt sinken.",
+   "richtig": "Die kleinere Spannung gehört zur Wicklung mit weniger Windungen."
+  },
+  {
+   "art": "text",
+   "kopf": "Warum brummt der Kasten?",
+   "zeilen": [
+    "Der Eisenkern verformt sich im Magnetfeld",
+    "Das passiert zweimal pro Schwingung",
+    "50 Hz im Netz ergeben einen Ton mit 100 Hz",
+    "Der Effekt heißt Magnetostriktion"
+   ]
+  },
+  {
+   "art": "cta",
+   "titel": "Ganzes Video auf YouTube",
+   "unter": "Link im Profil",
+   "bild": "video21_thumbnail.png"
+  }
+ ]
+}

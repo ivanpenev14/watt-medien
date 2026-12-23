@@ -1,0 +1,597 @@
+{
+ "Szene01": {
+  "dauer": 20.68,
+  "saetze": [
+   [
+    0.2,
+    2.72,
+    "Mitten in der Nacht, in einer stillen Straße."
+   ],
+   [
+    3.06,
+    8.03,
+    "Ein Fuchs trabt vorbei, und vor einem grauen Kasten bleibt er stehen und spitzt die Ohren."
+   ],
+   [
+    8.35,
+    9.37,
+    "Der Kasten brummt."
+   ],
+   [
+    9.7,
+    13.48,
+    "Er brummt am Tag und in der Nacht, immer im selben tiefen Ton."
+   ],
+   [
+    13.73,
+    18.36,
+    "Dabei dreht sich in seinem Inneren gar nichts, kein Motor und kein Zahnrad."
+   ],
+   [
+    18.68,
+    19.56,
+    "Was brummt da."
+   ]
+  ]
+ },
+ "Szene02": {
+  "dauer": 18.96,
+  "saetze": [
+   [
+    0.2,
+    1.24,
+    "Willkommen bei Watt?!"
+   ],
+   [
+    2.05,
+    5.29,
+    "Heute geht es um den Transformator, kurz Trafo."
+   ],
+   [
+    5.83,
+    13.89,
+    "Du erfährst, wie er aufgebaut ist, wie er aus einer hohen Spannung eine kleine macht, und warum er nur mit Wechselspannung funktioniert."
+   ],
+   [
+    14.43,
+    17.79,
+    "Und am Ende weißt du, warum der graue Kasten brummt."
+   ]
+  ]
+ },
+ "Szene03": {
+  "dauer": 80.21,
+  "saetze": [
+   [
+    0.2,
+    2.57,
+    "Ein Transformator besteht aus drei Teilen:"
+   ],
+   [
+    2.79,
+    6.77,
+    "einem Kern aus Eisen und zwei Spulen aus Kupferdraht."
+   ],
+   [
+    7.29,
+    12.69,
+    "Die Spule am Eingang heißt Primärwicklung, die am Ausgang Sekundärwicklung."
+   ],
+   [
+    13.19,
+    16.54,
+    "Zwischen den beiden Spulen gibt es keine leitende Verbindung."
+   ],
+   [
+    16.89,
+    19.34,
+    "Trotzdem liefert der Ausgang eine Spannung."
+   ],
+   [
+    19.79,
+    20.66,
+    "Und das geht so:"
+   ],
+   [
+    21.18,
+    24.07,
+    "An der Primärwicklung liegt eine Wechselspannung."
+   ],
+   [
+    24.48,
+    32.07,
+    "Der Strom in dieser Spule schwingt fünfzigmal pro Sekunde hin und her, und mit ihm das Magnetfeld im Eisenkern."
+   ],
+   [
+    32.74,
+    36.24,
+    "Es wird stärker, wieder schwächer, und dann dreht es sich um."
+   ],
+   [
+    36.76,
+    39.76,
+    "Der Kern führt dieses Feld durch die zweite Spule."
+   ],
+   [
+    40.27,
+    44.74,
+    "Und ein Magnetfeld, das sich ändert, erzeugt in einer Spule eine Spannung."
+   ],
+   [
+    45.25,
+    49.32,
+    "Das ist die Induktion, die du schon vom Induktionsherd kennst."
+   ],
+   [
+    49.6,
+    51.67,
+    "Und was passiert mit Gleichspannung."
+   ],
+   [
+    52.07,
+    56.14,
+    "Beim Einschalten baut sich das Feld einmal auf, und dann bleibt es stehen."
+   ],
+   [
+    56.54,
+    61.35,
+    "Es ändert sich nicht mehr, also entsteht in der zweiten Spule keine Spannung."
+   ],
+   [
+    61.73,
+    63.78,
+    "Am Ausgang liegen null Volt."
+   ],
+   [
+    64.22,
+    65.37,
+    "Und es kommt noch schlimmer."
+   ],
+   [
+    65.66,
+    69.59,
+    "Den Gleichstrom bremst nur der kleine Widerstand des Drahtes."
+   ],
+   [
+    70.09,
+    75.12,
+    "Bei gleicher Spannung würde der Strom viel zu groß, und die Wicklung würde heiß."
+   ],
+   [
+    75.76,
+    79.17,
+    "Ein Transformator braucht deshalb immer Wechselspannung."
+   ]
+  ]
+ },
+ "Szene04": {
+  "dauer": 76.68,
+  "saetze": [
+   [
+    0.2,
+    4.17,
+    "Wie groß die Spannung am Ausgang wird, bestimmen die Windungszahlen."
+   ],
+   [
+    4.73,
+    11.77,
+    "Jede Windung um den Kern bekommt gleich viel Spannung ab, auf der Primärseite genauso wie auf der Sekundärseite."
+   ],
+   [
+    12.22,
+    17.39,
+    "Hat die Sekundärwicklung also weniger Windungen, dann ist ihre Spannung kleiner."
+   ],
+   [
+    18.06,
+    18.78,
+    "Als Formel:"
+   ],
+   [
+    19.02,
+    23.57,
+    "Uh eins durch Uh zwei gleich Enn eins durch Enn zwei."
+   ],
+   [
+    24.15,
+    27.44,
+    "Ein Beispiel aus dem Sicherungskasten ist der Klingeltrafo."
+   ],
+   [
+    27.82,
+    34.91,
+    "Er versorgt die Türklingel oder die Türsprechanlage und macht aus zweihundertdreißig Volt nur zwölf Volt."
+   ],
+   [
+    35.48,
+    40.57,
+    "Seine Primärwicklung hat in unserem Beispiel tausendeinhundertfünfzig Windungen."
+   ],
+   [
+    40.89,
+    43.52,
+    "Das sind nullkommazwei Volt pro Windung."
+   ],
+   [
+    43.92,
+    48.29,
+    "Für zwölf Volt braucht die Sekundärwicklung dann sechzig Windungen."
+   ],
+   [
+    48.7,
+    51.13,
+    "Und jetzt zum grauen Kasten an der Straße."
+   ],
+   [
+    51.45,
+    53.36,
+    "Er ist eine Trafostation."
+   ],
+   [
+    53.72,
+    58.77,
+    "Über ein Kabel im Boden kommt Mittelspannung an, zum Beispiel zwanzigtausend Volt."
+   ],
+   [
+    59.19,
+    63.9,
+    "Der Transformator im Kasten macht daraus vierhundert Volt, also ein Fünfzigstel."
+   ],
+   [
+    64.31,
+    71.48,
+    "Mit diesen vierhundert Volt versorgt er die ganze Straße, und daraus stammen auch die zweihundertdreißig Volt an deiner Steckdose."
+   ],
+   [
+    72.03,
+    75.63,
+    "Mit mehr Windungen am Ausgang wird die Spannung übrigens größer."
+   ]
+  ]
+ },
+ "Szene05": {
+  "dauer": 75.75,
+  "saetze": [
+   [
+    0.2,
+    1.91,
+    "Und was ist mit dem Strom."
+   ],
+   [
+    2.27,
+    5.18,
+    "Ein Transformator kann Energie nicht vermehren."
+   ],
+   [
+    5.42,
+    9.62,
+    "Im Idealfall gibt er genau so viel Leistung ab, wie er aufnimmt."
+   ],
+   [
+    10.0,
+    12.06,
+    "Leistung ist Spannung mal Strom."
+   ],
+   [
+    12.56,
+    15.33,
+    "Sinkt die Spannung, muss der Strom also steigen."
+   ],
+   [
+    15.81,
+    19.56,
+    "Die Ströme verhalten sich genau umgekehrt wie die Windungszahlen:"
+   ],
+   [
+    19.9,
+    23.99,
+    "Ih eins durch Ih zwei gleich Enn zwei durch Enn eins."
+   ],
+   [
+    24.59,
+    31.2,
+    "Der Klingeltrafo liefert am Ausgang zwölf Volt und zwei Ampär, das sind vierundzwanzig Watt."
+   ],
+   [
+    31.57,
+    36.93,
+    "Am Eingang sind es dieselben vierundzwanzig Watt, aber bei zweihundertdreißig Volt."
+   ],
+   [
+    37.33,
+    39.94,
+    "Dafür reichen rund nullkommaeins Ampär."
+   ],
+   [
+    40.44,
+    47.87,
+    "Die Seite mit der kleinen Spannung führt also den großen Strom, und die Seite mit der großen Spannung den kleinen."
+   ],
+   [
+    48.36,
+    53.33,
+    "Genau deshalb wird elektrische Energie über weite Strecken mit hoher Spannung übertragen."
+   ],
+   [
+    53.7,
+    60.95,
+    "Bei gleicher Leistung fließt dann ein kleiner Strom, und in den Leitungen geht weniger Energie als Wärme verloren."
+   ],
+   [
+    61.29,
+    67.59,
+    "In Wirklichkeit geht auch im Transformator etwas Energie verloren, als Wärme im Kupfer und im Eisen."
+   ],
+   [
+    68.02,
+    74.63,
+    "Große Transformatoren im Stromnetz erreichen trotzdem einen Wirkungsgrad von über neunundneunzig Prozent."
+   ]
+  ]
+ },
+ "Szene06": {
+  "dauer": 73.8,
+  "saetze": [
+   [
+    0.2,
+    2.24,
+    "Und dein Ladegerät fürs Handy."
+   ],
+   [
+    2.77,
+    6.12,
+    "Auch darin steckt ein Transformator, aber ein winziger."
+   ],
+   [
+    6.53,
+    13.33,
+    "Früher saß im Steckernetzteil ein Trafo für fünfzig Hertz, mit einem dicken Eisenkern und viel Kupferdraht."
+   ],
+   [
+    13.83,
+    16.47,
+    "Deshalb waren diese Netzteile groß und schwer."
+   ],
+   [
+    16.99,
+    21.26,
+    "Heute steckt im Ladegerät ein Schaltnetzteil, und das arbeitet in drei Schritten."
+   ],
+   [
+    21.7,
+    25.02,
+    "Zuerst macht ein Gleichrichter aus der Netzspannung eine Gleichspannung."
+   ],
+   [
+    25.39,
+    32.46,
+    "Dann zerhackt ein elektronischer Schalter diese Gleichspannung, und zwar zehntausende bis hunderttausende Male pro Sekunde."
+   ],
+   [
+    32.91,
+    38.69,
+    "So entsteht wieder eine Spannung, die sich ständig ändert, und erst sie geht auf den Transformator."
+   ],
+   [
+    39.15,
+    40.08,
+    "Der Trick dabei:"
+   ],
+   [
+    40.36,
+    43.48,
+    "Je höher die Frequenz, desto kleiner darf der Kern sein."
+   ],
+   [
+    43.87,
+    50.71,
+    "In jeder einzelnen Schwingung muss er nämlich nur wenig Energie übertragen, dafür kommt er viel öfter an die Reihe."
+   ],
+   [
+    51.01,
+    55.36,
+    "Deshalb passt ein Ladegerät mit zwanzig Watt heute in jede Hosentasche."
+   ],
+   [
+    55.84,
+    58.64,
+    "Weglassen kann man den Transformator aber nicht."
+   ],
+   [
+    59.13,
+    64.72,
+    "Er trennt dein Handy vom Stromnetz, denn zwischen seinen Wicklungen gibt es keine leitende Verbindung."
+   ],
+   [
+    65.1,
+    72.73,
+    "Auf der einen Seite liegen zweihundertdreißig Volt, und auf der anderen nur die kleine Spannung, die du gefahrlos anfassen kannst."
+   ]
+  ]
+ },
+ "Szene07": {
+  "dauer": 68.93,
+  "saetze": [
+   [
+    0.2,
+    1.0,
+    "Jetzt du."
+   ],
+   [
+    1.64,
+    5.3,
+    "Ein Transformator versorgt die Ventile einer Gartenbewässerung."
+   ],
+   [
+    5.76,
+    9.46,
+    "Er macht aus zweihundertdreißig Volt vierundzwanzig Volt."
+   ],
+   [
+    10.08,
+    13.45,
+    "Seine Primärwicklung hat neunhundertzwanzig Windungen."
+   ],
+   [
+    13.96,
+    16.72,
+    "Wie viele Windungen braucht die Sekundärwicklung."
+   ],
+   [
+    17.19,
+    18.94,
+    "Halte kurz an und rechne."
+   ],
+   [
+    21.28,
+    24.11,
+    "Die Spannungen verhalten sich wie die Windungszahlen."
+   ],
+   [
+    24.55,
+    29.85,
+    "Enn zwei ist also Enn eins mal Uh zwei durch Uh eins."
+   ],
+   [
+    30.58,
+    38.08,
+    "Neunhundertzwanzig mal vierundzwanzig, geteilt durch zweihundertdreißig, das ergibt sechsundneunzig Windungen."
+   ],
+   [
+    38.75,
+    39.84,
+    "Hattest du es richtig?"
+   ],
+   [
+    40.59,
+    42.86,
+    "Der typische Fehler bei dieser Aufgabe:"
+   ],
+   [
+    43.26,
+    45.26,
+    "Das Verhältnis wird umgedreht."
+   ],
+   [
+    45.58,
+    53.2,
+    "Dann kommen über achttausend Windungen heraus, und die Spannung würde nicht sinken, sondern auf über zweitausend Volt steigen."
+   ],
+   [
+    53.78,
+    55.37,
+    "Prüf dein Ergebnis deshalb:"
+   ],
+   [
+    55.73,
+    59.13,
+    "Die kleinere Spannung gehört zur Wicklung mit weniger Windungen."
+   ],
+   [
+    59.54,
+    60.71,
+    "Und der zweite Fehler:"
+   ],
+   [
+    60.99,
+    63.77,
+    "Der Strom wird wie die Spannung umgerechnet."
+   ],
+   [
+    64.12,
+    67.82,
+    "Dabei führt die Wicklung mit der kleineren Spannung den größeren Strom."
+   ]
+  ]
+ },
+ "Szene08": {
+  "dauer": 68.09,
+  "saetze": [
+   [
+    0.2,
+    1.14,
+    "Zusammengefasst."
+   ],
+   [
+    1.71,
+    7.53,
+    "Ein Transformator hat zwei Wicklungen auf einem Eisenkern, ohne leitende Verbindung dazwischen."
+   ],
+   [
+    7.93,
+    12.46,
+    "Die Spannungen verhalten sich wie die Windungszahlen, die Ströme genau umgekehrt."
+   ],
+   [
+    12.74,
+    18.3,
+    "Und er braucht Wechselspannung, weil nur ein Magnetfeld, das sich ändert, eine Spannung erzeugt."
+   ],
+   [
+    18.71,
+    20.95,
+    "Und damit zurück zum grauen Kasten."
+   ],
+   [
+    21.41,
+    24.94,
+    "In ihm bewegt sich tatsächlich etwas, nur siehst du es nicht."
+   ],
+   [
+    25.24,
+    29.63,
+    "Der Eisenkern ändert im Magnetfeld ein winziges bisschen seine Form."
+   ],
+   [
+    30.18,
+    34.33,
+    "Wird das Feld stärker, verformt er sich, und lässt es nach, federt er zurück."
+   ],
+   [
+    34.74,
+    37.39,
+    "Dieser Effekt heißt Magnetostriktion."
+   ],
+   [
+    37.9,
+    41.07,
+    "Dem Eisen ist es dabei egal, in welche Richtung das Feld zeigt."
+   ],
+   [
+    41.53,
+    46.22,
+    "Es verformt sich also zweimal pro Schwingung, einmal bei jeder Halbwelle."
+   ],
+   [
+    46.65,
+    50.55,
+    "Bei fünfzig Hertz im Netz sind das hundert Bewegungen pro Sekunde."
+   ],
+   [
+    50.91,
+    54.92,
+    "Der Kern schwingt mit hundert Hertz, und das Gehäuse schwingt mit."
+   ],
+   [
+    55.61,
+    58.28,
+    "Das ist der tiefe Ton, den der Fuchs hört."
+   ],
+   [
+    58.85,
+    61.88,
+    "Und solange der Kasten brummt, steht er unter Spannung."
+   ],
+   [
+    62.41,
+    65.56,
+    "Abonnier Watt?!, damit du das nächste Video nicht verpasst."
+   ],
+   [
+    66.28,
+    67.22,
+    "Bis dann bei Watt?!"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "lang": {
+  "datei": "video21_final_1440p.mp4",
+  "thumbnail": "video21_thumbnail.png",
+  "thumbnail_b": "video21_thumbnail_b.png",
+  "datum": "2027-01-08 08:00",
+  "titel": "Warum brummt der graue Kasten an der Straße? Transformator erklärt | Watt?!",
+  "beschreibung": "Mitten in der Nacht bleibt ein Fuchs vor einem grauen Kasten stehen.\n\nDer Kasten brummt, am Tag und in der Nacht, und in seinem Inneren dreht sich gar nichts.\n\nWas brummt da?\n\nIn diesem Video lernst du, wie ein Transformator aufgebaut ist, wie er aus einer hohen Spannung eine kleine macht und warum er nur mit Wechselspannung funktioniert.\n\nDu siehst den Klingeltrafo (230 V auf 12 V), die Trafostation an der Straße (zum Beispiel 20 000 V auf 400 V) und das Ladegerät fürs Handy mit seinem winzigen Transformator.\n\nDie Formeln dazu: U₁/U₂ = N₁/N₂ und I₁/I₂ = N₂/N₁.\n\nDazu eine Aufgabe zum Mitrechnen: Ein Transformator macht aus 230 V 24 V, seine Primärwicklung hat 920 Windungen.\n\nAm Ende weißt du, warum der Kasten mit 100 Hz brummt, obwohl das Netz 50 Hz hat.\n\nWichtig: Trafostationen stehen unter Hochspannung, öffnen dürfen sie nur Fachleute.\n\nPasst zu: Elektroniker/in Lernfeld 5 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Transformator, Übersetzungsverhältnis, Wechselspannung.\n\nKapitel:\n0:00 Der Fuchs am grauen Kasten\n0:21 Worum es geht\n0:40 Aufbau und Prinzip\n2:00 Windungszahlen und Spannung\n3:17 Strom und Leistung\n4:32 Im Ladegerät\n5:46 Aufgabe zum Mitrechnen\n6:26 Typische Fehler\n6:55 Zusammenfassung und Auflösung\n\nWatt?! erklärt Elektrotechnik animiert, zweimal pro Woche, für Lehre, Berufsschule und alle, die es wissen wollen.",
+  "tags": [
+   "Transformator",
+   "Trafo",
+   "Trafostation",
+   "Übersetzungsverhältnis",
+   "Windungszahl",
+   "Klingeltrafo",
+   "Schaltnetzteil",
+   "Ladegerät",
+   "Magnetostriktion",
+   "Netzbrummen",
+   "Wechselspannung",
+   "Elektrotechnik",
+   "Elektroniker Ausbildung",
+   "Elektroinstallateur EFZ",
+   "Gesellenprüfung",
+   "QV Elektro",
+   "Berufsschule Elektro",
+   "Watt?!"
+  ],
+  "tiktok_text": "Mitten in der Nacht bleibt ein Fuchs vor einem grauen Kasten stehen.\n\nDer Kasten brummt, am Tag und in der Nacht.\n\nDabei dreht sich in seinem Inneren gar nichts.\n\nWas brummt da?\n\nIm Kasten steckt ein Transformator, und was er macht, siehst du hier.\n\nMit Klingeltrafo, Ladegerät fürs Handy und einer Aufgabe zum Mitrechnen.\n\nJeden Dienstag und Freitag ein neues Video auf YouTube: Watt?! (Link im Profil)\n\n#elektrotechnik #transformator #elektroniker #azubi #wattkanal",
+  "tiktok_titel": "Warum brummt der graue Kasten an der Straße?!",
+  "story": {
+   "text_tiktok_push": "Neues Video: Transformator.\n\nEin Fuchs bleibt nachts vor einem grauen Kasten stehen, und der Kasten brummt.\n\nWas brummt da?\n\nGanzes Video auf YouTube: Watt?! (Link im Profil)",
+   "instagram": "video21_story_instagram.mp4",
+   "tiktok_ankuendigung": "video21_tiktok_ankuendigung.mp4"
+  }
+ },
+ "shorts": [
+  {
+   "datei": "video21_short21-a_fuchs.mp4",
+   "datei_instagram": "video21_short21-a_fuchs_instagram.mp4",
+   "datei_tiktok": "video21_short21-a_fuchs_tiktok.mp4",
+   "cover": "video21_short21-a_fuchs_cover.jpg",
+   "datum": "2027-01-08 19:00",
+   "titel": "Der graue Kasten an der Straße brummt Tag und Nacht: Was brummt da? #shorts",
+   "beschreibung": "Mitten in der Nacht bleibt ein Fuchs vor einem grauen Kasten stehen.\n\nDer Kasten brummt, dabei dreht sich in seinem Inneren gar nichts.\n\nIm Kasten steckt ein Transformator, und sein Eisenkern schwingt 100 Mal pro Sekunde.\n\nGanze Erklärung: Video \"Transformator\" auf dem Kanal Watt?!\n\n#elektrotechnik #transformator #shorts",
+   "tags": [
+    "Transformator",
+    "Trafostation",
+    "Brummen",
+    "Elektrotechnik",
+    "shorts"
+   ],
+   "reel_text": "Mitten in der Nacht bleibt ein Fuchs vor einem grauen Kasten stehen.\n\nDer Kasten brummt, am Tag und in der Nacht.\n\nDabei dreht sich in seinem Inneren gar nichts.\n\nIm Kasten steckt ein Transformator, und sein Eisenkern schwingt 100 Mal pro Sekunde.\n\nHast du so einen Kasten in deiner Nähe?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #transformator #elektroniker #azubi #wattkanal"
+  },
+  {
+   "datei": "video21_short21-b_pruefungsfrage-windungen.mp4",
+   "datei_instagram": "video21_short21-b_pruefungsfrage-windungen_instagram.mp4",
+   "datei_tiktok": "video21_short21-b_pruefungsfrage-windungen_tiktok.mp4",
+   "cover": "video21_short21-b_pruefungsfrage-windungen_cover.jpg",
+   "datum": "2027-01-08 20:00",
+   "titel": "Prüfungsfrage: 230 V auf 24 V, 920 Windungen primär, wie viele sekundär? #shorts",
+   "beschreibung": "Ein Transformator macht aus 230 V 24 V.\n\nSeine Primärwicklung hat 920 Windungen.\n\nSekundärwicklung: 48, 96 oder 192 Windungen?\n\nDie ganze Erklärung: Video \"Transformator\" auf dem Kanal Watt?!\n\n#elektrotechnik #prüfungsfrage #shorts",
+   "tags": [
+    "Prüfungsfrage",
+    "Transformator",
+    "Windungszahl",
+    "Elektroinstallateur",
+    "shorts"
+   ],
+   "reel_text": "Prüfungsfrage: Ein Transformator macht aus 230 V 24 V.\n\nSeine Primärwicklung hat 920 Windungen.\n\nWie viele Windungen braucht die Sekundärwicklung: 48, 96 oder 192?\n\nSchreib deine Lösung in die Kommentare.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #prüfungsfrage #elektroinstallateur #azubi #wattkanal"
+  }
+ ],
+ "karussell": {
+  "ordner": "video21_karussell",
+  "datum": "2027-01-08 21:00",
+  "text": "Der graue Kasten an der Straße brummt Tag und Nacht, dabei dreht sich in ihm gar nichts.\n\nWas brummt da?\n\nIn 11 Folien: wie ein Transformator aufgebaut ist, warum er Wechselspannung braucht, die Formel für Spannungen und Windungen und was mit dem Strom passiert.\n\nDazu eine Aufgabe zum Selberrechnen, die Lösung steht auf Folie 8.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #transformator #elektroniker #azubi #wattkanal"
+ },
+ "tiktok": true
+}

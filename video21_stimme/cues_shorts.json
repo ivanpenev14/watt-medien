@@ -1,0 +1,157 @@
+{
+ "ShortFuchs": {
+  "dauer": 45.595,
+  "saetze": [
+   [
+    0.25,
+    3.93,
+    "Mitten in der Nacht bleibt ein Fuchs vor einem grauen Kasten stehen."
+   ],
+   [
+    4.39,
+    7.19,
+    "Der Kasten brummt, am Tag und in der Nacht."
+   ],
+   [
+    7.7,
+    10.14,
+    "Dabei dreht sich in seinem Inneren gar nichts."
+   ],
+   [
+    10.5,
+    11.33,
+    "Was brummt da."
+   ],
+   [
+    11.69,
+    14.02,
+    "Im Kasten steckt ein Transformator."
+   ],
+   [
+    14.63,
+    19.26,
+    "Sein Eisenkern ändert im Magnetfeld ein winziges bisschen seine Form."
+   ],
+   [
+    19.58,
+    22.15,
+    "Dieser Effekt heißt Magnetostriktion."
+   ],
+   [
+    22.51,
+    24.34,
+    "Das passiert zweimal pro Schwingung."
+   ],
+   [
+    24.8,
+    28.68,
+    "Bei fünfzig Hertz im Netz sind das hundert Bewegungen pro Sekunde."
+   ],
+   [
+    29.07,
+    32.69,
+    "Der Kern schwingt mit hundert Hertz, und das Gehäuse schwingt mit."
+   ],
+   [
+    33.19,
+    35.08,
+    "Hast du so einen Kasten in deiner Nähe?"
+   ],
+   [
+    35.6,
+    37.0,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    37.3,
+    41.95,
+    "Die ganze Erklärung siehst du im Video über den Transformator auf unserem Kanal."
+   ],
+   [
+    42.45,
+    45.3,
+    "Und abonnier Watt?!, damit dir kein Thema fehlt."
+   ]
+  ]
+ },
+ "ShortGarten": {
+  "dauer": 50.054,
+  "saetze": [
+   [
+    0.25,
+    1.23,
+    "Prüfungsfrage:"
+   ],
+   [
+    1.46,
+    6.23,
+    "Ein Transformator macht aus zweihundertdreißig Volt vierundzwanzig Volt."
+   ],
+   [
+    6.69,
+    9.82,
+    "Seine Primärwicklung hat neunhundertzwanzig Windungen."
+   ],
+   [
+    10.22,
+    12.85,
+    "Wie viele Windungen braucht die Sekundärwicklung."
+   ],
+   [
+    13.25,
+    17.3,
+    "Achtundvierzig, sechsundneunzig oder hundertzweiundneunzig."
+   ],
+   [
+    17.66,
+    19.5,
+    "Halte kurz an und rechne."
+   ],
+   [
+    22.07,
+    23.93,
+    "Es sind sechsundneunzig Windungen."
+   ],
+   [
+    24.17,
+    26.99,
+    "Die Spannungen verhalten sich wie die Windungszahlen."
+   ],
+   [
+    27.39,
+    33.58,
+    "Neunhundertzwanzig mal vierundzwanzig, geteilt durch zweihundertdreißig, das ergibt sechsundneunzig."
+   ],
+   [
+    34.0,
+    34.67,
+    "Zur Probe:"
+   ],
+   [
+    34.86,
+    38.4,
+    "Die kleinere Spannung gehört zur Wicklung mit weniger Windungen."
+   ],
+   [
+    38.68,
+    39.68,
+    "Hattest du es richtig?"
+   ],
+   [
+    40.11,
+    41.48,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    41.71,
+    46.5,
+    "Die ganze Erklärung siehst du im Video über den Transformator auf unserem Kanal."
+   ],
+   [
+    46.9,
+    49.72,
+    "Und abonnier Watt?!, damit dir kein Thema fehlt."
+   ]
+  ]
+ }
+}
