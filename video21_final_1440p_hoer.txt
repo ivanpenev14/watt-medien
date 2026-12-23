@@ -1,0 +1,123 @@
+0:00.30 f0  112 (+0.1)  -14.7 dB (+0.8)  Mitten in der Nacht in einer stillen Straße.
+0:03.12 f0  111 (-0.2)  -15.4 dB (+0.1)  Ein Fuchs trabt vorbei und vor einem grauen Kasten bleibt er stehen und spitzt die Ohren.
+0:08.42 f0   93 (-3.4)  -16.6 dB (-1.1)  Der Kasten brummt.
+0:09.74 f0  115 (+0.6)  -15.5 dB (-0.1)  Er brummt am Tag und in der Nacht, immer im selben tiefen Ton.
+0:13.78 f0  113 (+0.1)  -15.4 dB (+0.0)  Dabei dreht sich in seinem Inneren gar nichts, kein Motor und kein Zahnrad.
+0:18.76 f0  137 (+3.8)  -16.1 dB (-0.7)  Was brummt da?
+0:21.00 f0   87 (-4.7)  -15.3 dB (+0.2)  Willkommen bei Watt?
+0:22.80 f0  122 (+1.8)  -15.3 dB (+0.0)  Heute geht es um den Transformator, kurz Trafo.
+0:26.60 f0  107 (-0.7)  -15.0 dB (+0.4)  Du erfährst, wie er aufgebaut ist, wie er aus einer hohen Spannung eine kleine macht und warum er nur mit Wechselspannung funktioniert.
+0:35.20 f0  113 (+0.6)  -15.9 dB (-0.7)  Und am Ende weißt du, warum der graue Kasten brummt.
+0:39.92 f0  106 (-1.0)  -15.1 dB (+0.1)  Ein Transformator besteht aus drei Teilen:
+0:42.48 f0  111 (+0.1)  -15.5 dB (-0.6)  einem Kern aus Eisen und zwei Spulen aus Kupferdraht.
+0:47.00 f0  120 (+1.6)  -14.9 dB (+0.3)  Die Spule am Eingang heißt Primärwicklung, die am Ausgang Sekundärwicklung.
+0:52.88 f0  108 (-0.8)  -14.9 dB (+0.2)  Zwischen den beiden Spulen gibt es keine leitende Verbindung.
+0:56.60 f0  115 (-0.0)  -14.9 dB (+0.1)  Trotzdem liefert der Ausgang eine Spannung.
+0:59.48 f0  105 (-2.3)  -15.2 dB (-0.4)  Und das geht so:
+1:00.88 f0  119 (+0.0)  -15.0 dB (-0.0)  An der Primärwicklung liegt eine Wechselspannung.
+1:04.18 f0  125 (+1.0)  -14.7 dB (+0.5)  Der Strom in dieser Spule schwingt 50 Mal pro Sekunde hin und her und mit ihm das Magnetfeld im Eisenkern.
+1:12.44 f0  123 (+0.7)  -15.3 dB (+0.1)  Es wird stärker, wieder schwächer und dann dreht es sich um.
+1:16.46 f0  127 (+1.3)  -15.4 dB (-0.2)  Der Kern führt dieses Feld durch die zweite Spule und ein Magnetfeld, das sich ändert, erzeugt in einer Spule eine Spannung.
+1:24.96 f0  117 (-0.5)  -15.4 dB (-0.2)  Das ist die Induktion, die du schon vom Induktionsherd kennst.
+1:29.32 f0  110 (-1.4)  -15.7 dB (-0.5)  Und was passiert mit Gleichspannung?
+1:31.76 f0  117 (+0.5)  -15.2 dB (+0.3)  Beim Einschalten baut sich das Feld einmal auf und dann bleibt es stehen.
+1:36.26 f0  107 (-1.0)  -15.1 dB (+0.3)  Es ändert sich nicht mehr, also entsteht in der zweiten Spule keine Spannung.
+1:41.44 f0  123 (+2.0)  -14.9 dB (+0.4)  Am Ausgang liegen 0 Volt und es kommt noch schlimmer.
+1:45.36 f0  106 (-0.7)  -15.5 dB (-0.3)  Den Gleichstrom bremst nur der kleine Widerstand des Drahtes.
+1:49.76 f0  108 (-0.2)  -15.5 dB (-0.3)  Bei gleicher Spannung würde der Strom viel zu groß und die Wicklung würde heiß.
+1:55.48 f0  112 (+0.6)  -14.9 dB (+0.5)  Ein Transformator braucht deshalb immer Wechselspannung.
+2:00.08 f0  108 (-0.4)  -15.8 dB (-0.5)  Wie groß die Spannung am Ausgang wird, bestimmen die Windungszahlen.
+2:04.58 f0  113 (+0.5)  -15.4 dB (-0.2)  Jede Windung um den Kern bekommt gleich viel Spannung ab, auf der Primärseite genauso wie auf der Sekundärseite.
+2:12.06 f0  108 (-1.1)  -15.1 dB (+0.3)  Hat die Sekundärwicklung also weniger Windungen, dann ist ihre Spannung kleiner.
+2:17.90 f0  120 (+1.4)  -14.5 dB (+0.0)  Als Formel:
+2:18.90 f0  117 (+0.4)  -15.5 dB (-0.3)  U1 durch U2 gleich N1 durch N2.
+2:24.00 f0  118 (+0.9)  -15.5 dB (-0.4)  Ein Beispiel aus dem Sicherungskasten ist der Klingeltrafo.
+2:27.68 f0  106 (-1.6)  -15.0 dB (+0.4)  Er versorgt die Türklingel oder die Türsprechanlage und macht aus 230 Volt nur 12 Volt.
+2:35.34 f0  115 (+1.1)  -15.2 dB (+0.2)  Seine Primärwicklung hat in unserem Beispiel 1.150 Windungen.
+2:40.74 f0   98 (-1.8)  -15.3 dB (-0.0)  Das sind 0,2 Volt pro Windung.
+2:43.78 f0  103 (-0.9)  -15.4 dB (-0.2)  Für 12 Volt braucht die Sekundärwicklung dann 60 Windungen.
+2:48.54 f0  110 (+0.3)  -15.5 dB (-0.3)  Und jetzt zum grauen Kasten an der Straße.
+2:51.32 f0  108 (-0.1)  -15.2 dB (-0.1)  Er ist eine Trafostation.
+2:53.54 f0  108 (-0.2)  -15.0 dB (+0.1)  Über ein Kabel im Boden kommt Mittelspannung an, zum Beispiel 20.000 Volt.
+2:59.04 f0  115 (+0.8)  -14.9 dB (+0.0)  Der Transformator im Kasten macht daraus 400 Volt, also ein Fünfzigstel.
+3:04.16 f0  109 (-0.4)  -14.7 dB (+0.3)  Mit diesen 400 Volt versorgt er die ganze Straße und daraus stammen auch die 230 Volt an deiner Steckdose.
+3:11.86 f0  118 (+0.9)  -14.5 dB (+0.4)  Mit mehr Windungen am Ausgang wird die Spannung übrigens größer.
+3:16.80 f0  123 (+1.2)  -15.0 dB (-0.2)  Und was ist mit dem Strom?
+3:18.84 f0  105 (-2.2)  -15.2 dB (-0.4)  Ein Transformator kann Energie nicht vermehren.
+3:21.96 f0  115 (-0.6)  -15.0 dB (-0.0)  Im Idealfall gibt er genau so viel Leistung ab, wie er aufnimmt.
+3:26.52 f0  134 (+2.0)  -14.4 dB (+0.8)  Leistung ist Spannung mal Strom.
+3:29.12 f0  121 (+0.3)  -15.0 dB (+0.2)  Sinkt die Spannung, muss der Strom also steigen.
+3:32.36 f0  118 (-0.5)  -15.6 dB (-0.4)  Die Ströme verhalten sich genau umgekehrt wie die Windungszahlen.
+3:36.44 f0  121 (+0.1)  -15.8 dB (-0.4)  I1 durch I2 gleich N2 durch N1.
+3:41.12 f0  122 (+0.5)  -15.3 dB (+0.4)  Der Klingeltrafo liefert am Ausgang 12 Volt und 2 Ampere.
+3:45.98 f0  105 (-2.2)  -16.6 dB (-1.0)  Das sind 24 Watt.
+3:48.08 f0  119 (+0.5)  -15.8 dB (-0.3)  Am Eingang sind es dieselben 24 Watt, aber bei 230 Volt.
+3:53.86 f0  115 (-0.2)  -15.6 dB (-0.3)  Dafür reichen rund 0,1 Ampere.
+3:56.98 f0  117 (+0.2)  -15.1 dB (+0.4)  Die Seite mit der kleinen Spannung führt also den großen Strom und die Seite mit der großen Spannung den kleinen.
+4:04.88 f0  116 (-0.4)  -15.3 dB (-0.0)  Genau deshalb wird elektrische Energie über weite Strecken mit hoher Spannung übertragen.
+4:10.22 f0  105 (-1.7)  -15.4 dB (-0.2)  Bei gleicher Leistung fließt dann ein kleiner Strom und in den Leitungen geht weniger Energie als Wärme verloren.
+4:17.84 f0  124 (+1.7)  -15.1 dB (+0.2)  In Wirklichkeit geht auch im Transformator etwas Energie verloren als Wärme im Kupfer und im Eisen.
+4:24.54 f0  119 (+1.2)  -15.0 dB (+0.4)  Große Transformatoren im Stromnetz erreichen trotzdem einen Wirkungsgrad von über 99 Prozent.
+4:32.54 f0   94 (-3.7)  -15.4 dB (-0.2)  Und dein Ladegerät fürs Handy.
+4:35.04 f0  109 (-1.2)  -16.0 dB (-0.7)  Auch darin steckt ein Transformator, aber ein winziger.
+4:38.78 f0  114 (+0.6)  -15.7 dB (-0.4)  Früher saß im Steckernetzteil ein Trafo für 50 Hertz mit einem dicken Eisenkern und viel Kupferdraht.
+4:46.08 f0  119 (+1.3)  -15.0 dB (+0.6)  Deshalb waren diese Netzteile groß und schwer.
+4:49.24 f0  107 (-1.0)  -15.5 dB (+0.0)  Heute steckt im Ladegerät ein Schaltnetzteil und das arbeitet in drei Schritten.
+4:53.94 f0  112 (-0.1)  -15.3 dB (+0.2)  Zuerst macht ein Gleichrichter aus der Netzspannung eine Gleichspannung, dann zerhackt ein elektronischer Schalter diese Gleichspannung, und zwar Zehntausende bis Hunderttausende Male pro Sekunde.
+5:05.18 f0  111 (+0.1)  -15.6 dB (-0.2)  So entsteht wieder eine Spannung, die sich ständig ändert und erst sie geht auf den Transformator.
+5:11.40 f0  115 (+0.7)  -15.5 dB (+0.1)  Der Trick dabei:
+5:12.60 f0  110 (-0.3)  -15.6 dB (-0.1)  Je höher die Frequenz, desto kleiner darf der Kern sein.
+5:16.14 f0  109 (-0.2)  -14.8 dB (+0.7)  In jeder einzelnen Schwingung muss er nämlich nur wenig Energie übertragen.
+5:20.82 f0  125 (+2.6)  -16.3 dB (-0.8)  Dafür kommt er viel öfter an die Reihe.
+5:23.26 f0  106 (-0.3)  -15.4 dB (+0.2)  Deshalb passt ein Ladegerät mit 20 Watt heute in jede Hosentasche.
+5:28.10 f0  101 (-1.2)  -15.4 dB (+0.1)  Weglassen kann man den Transformator aber nicht.
+5:31.38 f0   94 (-2.5)  -15.9 dB (-0.5)  Er trennt dein Handy vom Stromnetz, denn zwischen seinen Wicklungen gibt es keine leitende Verbindung.
+5:37.34 f0  107 (-0.1)  -15.6 dB (-0.2)  Auf der einen Seite liegen 230 Volt und auf der anderen nur die kleine Spannung, die du gefahrlos anfassen kannst.
+5:46.20 f0  145 (+5.1)  -14.8 dB (+0.0)  Jetzt du.
+5:47.64 f0  110 (-0.9)  -15.3 dB (+0.3)  Ein Transformator versorgt die Ventile einer Gartenbewässerung.
+5:51.72 f0  123 (+1.5)  -15.5 dB (-0.1)  Er macht aus 230 Volt 24 Volt.
+5:56.06 f0  116 (-0.1)  -14.8 dB (+0.6)  Seine Primärwicklung hat 920 Windungen.
+5:59.94 f0  114 (-0.2)  -15.6 dB (-0.4)  Wie viele Windungen braucht die Sekundärwicklung?
+6:03.14 f0  111 (-0.7)  -16.3 dB (-1.2)  Halte kurz an und rechne.
+6:07.26 f0  120 (+0.9)  -15.1 dB (+0.2)  Die Spannungen verhalten sich wie die Windungszahlen.
+6:10.58 f0  115 (+0.2)  -14.7 dB (+1.2)  N2 ist also N1 mal U2 durch U1.
+6:16.78 f0  114 (+0.3)  -15.0 dB (+0.8)  920 mal 24 geteilt durch 230.
+6:21.62 f0  114 (-0.1)  -16.3 dB (-1.0)  Das ergibt 96 Windungen.
+6:24.72 f0   95 (-3.2)  -17.4 dB (-2.1)  Hattest du es richtig?
+6:26.60 f0   95 (-3.6)  -15.4 dB (+0.1)  Der typische Fehler bei dieser Aufgabe:
+6:29.26 f0  124 (+1.5)  -15.7 dB (-0.3)  Das Verhältnis wird umgedreht.
+6:31.58 f0  120 (+0.6)  -15.2 dB (+0.2)  Dann kommen über 8.000 Windungen heraus und die Spannung würde nicht sinken, sondern auf über 2.000 Volt steigen.
+6:39.76 f0  120 (+0.6)  -15.3 dB (-0.0)  Prüf dein Ergebnis deshalb.
+6:41.70 f0  113 (-1.1)  -15.2 dB (+0.2)  Die kleinere Spannung gehört zur Wicklung mit weniger Windungen.
+6:45.52 f0  162 (+5.7)  -15.2 dB (+0.2)  Und der zweite Fehler:
+6:46.96 f0  103 (-2.5)  -15.4 dB (-0.2)  Der Strom wird wie die Spannung umgerechnet.
+6:50.10 f0  111 (-1.2)  -16.1 dB (-0.9)  Dabei führt die Wicklung mit der kleineren Spannung den größeren Strom.
+6:55.08 f0  121 (+1.1)  -15.8 dB (+0.0)  Zusammengefasst:
+6:56.60 f0  117 (+1.2)  -15.0 dB (+0.8)  Ein Transformator hat zwei Wicklungen auf einem Eisenkern ohne leitende Verbindung dazwischen.
+7:02.80 f0  121 (+1.1)  -14.6 dB (+1.2)  Die Spannungen verhalten sich wie die Windungszahlen, die Ströme genau umgekehrt.
+7:07.64 f0  106 (-1.7)  -15.8 dB (-0.1)  Und er braucht Wechselspannung, weil nur ein Magnetfeld, das sich ändert, eine Spannung erzeugt.
+7:13.60 f0  107 (-0.7)  -16.3 dB (-0.6)  Und damit zurück zum grauen Kasten.
+7:16.32 f0  118 (+1.6)  -15.7 dB (+0.1)  In ihm bewegt sich tatsächlich etwas, nur siehst du es nicht.
+7:20.10 f0  105 (-0.3)  -15.7 dB (+0.1)  Der Eisenkern ändert im Magnetfeld ein winziges bisschen seine Form.
+7:25.04 f0  107 (-0.2)  -15.8 dB (-0.1)  Wird das Feld stärker, verformt er sich und lässt es nach, federt er zurück.
+7:29.62 f0  110 (+0.5)  -15.9 dB (-0.2)  Dieser Effekt heißt Magnetostriktion.
+7:32.76 f0  102 (-1.1)  -15.6 dB (-0.0)  Dem Eisen ist es dabei egal, in welche Richtung das Feld zeigt.
+7:36.40 f0  110 (+0.6)  -15.4 dB (+0.2)  Es verformt sich also zweimal pro Schwingung, einmal bei jeder Halbwelle.
+7:41.52 f0  103 (-1.0)  -15.1 dB (+0.5)  Bei 50 Hertz im Netz sind das 100 Bewegungen pro Sekunde.
+7:45.78 f0  112 (+1.2)  -15.3 dB (-0.0)  Der Kern schwingt mit 100 Hertz und das Gehäuse schwingt mit.
+7:50.50 f0  105 (-0.4)  -16.6 dB (-1.5)  Das ist der tiefe Ton, den der Fuchs hört.
+7:53.72 f0  111 (+1.0)  -14.4 dB (+0.9)  Und solange der Kasten brummt, steht er unter Spannung.
+7:57.28 f0  105 (-0.5)  -15.0 dB (+0.3)  Abonnier Watt, damit du das nächste Video nicht verpasst.
+8:01.14 f0   99 (-1.0)  -15.4 dB (-0.3)  Bis dann bei Watt.
+
+HINWEIS  0:08  Tonlage -3.4 Halbtöne (93 statt 113 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Der Kasten brummt.»
+HINWEIS  0:18  Tonlage +3.8 Halbtöne (137 statt 110 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Was brummt da?»
+HINWEIS  0:21  Tonlage -4.7 Halbtöne (87 statt 114 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Willkommen bei Watt?»
+HINWEIS  4:32  Tonlage -3.7 Halbtöne (94 statt 116 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Und dein Ladegerät fürs Handy.»
+HINWEIS  5:20  Tonlage +2.6 Halbtöne gegen die Nachbarsätze: «Dafür kommt er viel öfter an die Reihe.»
+HINWEIS  5:46  Tonlage +5.1 Halbtöne (145 statt 108 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Jetzt du.»
+HINWEIS  6:24  Tonlage -3.2 Halbtöne (95 statt 115 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Hattest du es richtig?»
+HINWEIS  6:26  Tonlage -3.6 Halbtöne (95 statt 117 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Der typische Fehler bei dieser Aufgabe:»
+HINWEIS  6:45  Tonlage +5.7 Halbtöne (162 statt 116 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Und der zweite Fehler:»
+HINWEIS  6:46  Tonlage -2.5 Halbtöne gegen die Nachbarsätze: «Der Strom wird wie die Spannung umgerechnet.»
+ERGEBNIS: ok (0 Fehler, 10 Hinweise, 111 Sätze)

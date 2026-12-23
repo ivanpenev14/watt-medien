@@ -6,7 +6,7 @@ Hochformat: alles Wichtige mittig, grosse Schrift (Band wird auf 1080 px Breite 
 Rechnung: U1 : U2 = N1 : N2, also N2 = N1 * U2 / U1 = 920 * 24 V / 230 V = 96 Windungen (0,25 V je Windung).
 """
 from video21_teile import *  # noqa: F401,F403
-from video21_transformator import passt, U1S, U2S, N1S, N2S  # noqa: F401
+from video21_transformator import passt, U1S, U2S, N1S, N2S, Szene08  # noqa: F401
 
 
 class ShortGarten(WattScene):
@@ -96,3 +96,19 @@ class ShortGarten(WattScene):
         self.play(Create(hk), run_time=0.4)
         puls(hk, 0.08, 0.9)
         self.ende()
+
+
+class Szene08Short(Szene08):
+    """Szene 8 des Films ohne die Kapitelmarke «Zusammenfassung» oben links: Bildquelle für Short 21-a.
+    Zeiten wie Szene08 (stimme_shorts/cues_szene08short.json = Kopie der Film-Cues unter diesem Namen).
+    Rendern: WATT_CUES=stimme_shorts/cues_szene08short.json manim -r 2560,1440 --fps 60 --disable_caching video21_shorts.py Szene08Short"""
+
+    def kapitel(self, text, *mit, run_time=0.6):
+        k = T(text, 34, GRAU, BOLD).to_corner(UL, buff=0.5).set_opacity(0)
+        self.hud(k)
+        self.add(k)
+        if mit:
+            self.play(*mit, run_time=run_time)
+        else:
+            self.wait(run_time)
+        return k

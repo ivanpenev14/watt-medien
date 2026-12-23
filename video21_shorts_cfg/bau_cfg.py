@@ -7,7 +7,7 @@ R = S + "/v21/media/videos/video21_transformator/1440p60/"
 RS = S + "/v21/media/videos/video21_shorts/1440p60/"
 W = S + "/kanal/werkzeuge/short_timing.py"
 O = V + "/shorts"
-S1, S8 = R + "Szene01.mp4", R + "Szene08.mp4"
+S1, S8 = R + "Szene01.mp4", RS + "Szene08Short.mp4"   # Szene 8 ohne Kapitelmarke (Szene08Short in video21_shorts.py)
 GANZ = {"z": 1.0, "cx": 960, "cy": 540}
 basis = {
  # 21-a aus Filmteilen: Szene01 (Fuchs, Kasten brummt, Tag und Nacht, innen dreht sich nichts, Frage),

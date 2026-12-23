@@ -1,0 +1,15 @@
+{
+ "alt": "video21/stimme_shorts/short21-b.wav",
+ "align": "video21/stimme_shorts/short21-b.align.json",
+ "ziel": "video21/stimme_shorts/short21-b_folg",
+ "modus": "neutral",
+ "gruppen": [
+  {
+   "von": 14,
+   "bis": 14,
+   "text": "Und folg Watt?!, damit dir kein Thema fehlt.",
+   "take": "video21/stimme_shorts/takes/a_folg",
+   "vorher": "Die ganze Erklärung siehst du im Video über den Transformator auf unserem Kanal."
+  }
+ ]
+}

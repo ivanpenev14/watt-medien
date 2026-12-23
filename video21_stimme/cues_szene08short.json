@@ -1,0 +1,92 @@
+{
+ "Szene08Short": {
+  "dauer": 68.09,
+  "saetze": [
+   [
+    0.2,
+    1.14,
+    "Zusammengefasst."
+   ],
+   [
+    1.71,
+    7.53,
+    "Ein Transformator hat zwei Wicklungen auf einem Eisenkern, ohne leitende Verbindung dazwischen."
+   ],
+   [
+    7.93,
+    12.46,
+    "Die Spannungen verhalten sich wie die Windungszahlen, die Ströme genau umgekehrt."
+   ],
+   [
+    12.74,
+    18.3,
+    "Und er braucht Wechselspannung, weil nur ein Magnetfeld, das sich ändert, eine Spannung erzeugt."
+   ],
+   [
+    18.71,
+    20.95,
+    "Und damit zurück zum grauen Kasten."
+   ],
+   [
+    21.41,
+    24.94,
+    "In ihm bewegt sich tatsächlich etwas, nur siehst du es nicht."
+   ],
+   [
+    25.24,
+    29.63,
+    "Der Eisenkern ändert im Magnetfeld ein winziges bisschen seine Form."
+   ],
+   [
+    30.18,
+    34.33,
+    "Wird das Feld stärker, verformt er sich, und lässt es nach, federt er zurück."
+   ],
+   [
+    34.74,
+    37.39,
+    "Dieser Effekt heißt Magnetostriktion."
+   ],
+   [
+    37.9,
+    41.07,
+    "Dem Eisen ist es dabei egal, in welche Richtung das Feld zeigt."
+   ],
+   [
+    41.53,
+    46.22,
+    "Es verformt sich also zweimal pro Schwingung, einmal bei jeder Halbwelle."
+   ],
+   [
+    46.65,
+    50.55,
+    "Bei fünfzig Hertz im Netz sind das hundert Bewegungen pro Sekunde."
+   ],
+   [
+    50.91,
+    54.92,
+    "Der Kern schwingt mit hundert Hertz, und das Gehäuse schwingt mit."
+   ],
+   [
+    55.61,
+    58.28,
+    "Das ist der tiefe Ton, den der Fuchs hört."
+   ],
+   [
+    58.85,
+    61.88,
+    "Und solange der Kasten brummt, steht er unter Spannung."
+   ],
+   [
+    62.41,
+    65.56,
+    "Abonnier Watt?!, damit du das nächste Video nicht verpasst."
+   ],
+   [
+    66.28,
+    67.22,
+    "Bis dann bei Watt?!"
+   ]
+  ]
+ }
+}
