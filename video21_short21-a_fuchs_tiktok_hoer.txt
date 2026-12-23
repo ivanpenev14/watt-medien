@@ -1,0 +1,17 @@
+0:00.34 f0  101 (-1.5)  -14.4 dB (-0.3)  Mitten in der Nacht bleibt ein Fuchs vor einem grauen Kasten stehen.
+0:04.46 f0  101 (-2.0)  -14.6 dB (-0.8)  Der Kasten brummt am Tag und in der Nacht.
+0:07.78 f0  110 (+0.2)  -13.5 dB (+0.5)  Dabei dreht sich in seinem Inneren gar nichts.
+0:10.58 f0  127 (+3.3)  -14.0 dB (-0.3)  Was brummt da?
+0:11.76 f0  117 (+1.9)  -12.8 dB (+0.9)  Im Kasten steckt ein Transformator.
+0:14.72 f0  108 (+0.4)  -12.9 dB (+0.7)  Sein Eisenkern ändert im Magnetfeld ein winziges bisschen seine Form.
+0:19.66 f0  102 (-1.7)  -14.0 dB (-0.6)  Dieser Effekt heißt Magnetostriktion.
+0:22.58 f0   98 (-1.6)  -13.5 dB (-0.4)  Das passiert zweimal pro Schwingung.
+0:24.86 f0  101 (-1.1)  -13.7 dB (-0.3)  Bei 50 Hertz im Netz sind das 100 Bewegungen pro Sekunde.
+0:29.12 f0  117 (+2.0)  -13.3 dB (+0.3)  Der Kern schwingt mit 100 Hertz und das Gehäuse schwingt mit.
+0:33.24 f0  107 (-0.1)  -12.0 dB (+1.5)  Hast du so einen Kasten in deiner Nähe?
+0:35.68 f0  113 (+1.1)  -13.7 dB (-0.4)  Schreib es in die Kommentare.
+0:37.36 f0  122 (+1.8)  -13.1 dB (+0.4)  Die ganze Erklärung siehst du im Video über den Transformator auf unserem Kanal.
+0:42.54 f0  100 (-2.1)  -15.0 dB (-1.9)  Und folg Watt, damit dir kein Thema fehlt.
+
+HINWEIS  0:10  Tonlage +3.3 Halbtöne (127 statt 105 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Was brummt da?»
+ERGEBNIS: ok (0 Fehler, 1 Hinweise, 14 Sätze)

@@ -1,0 +1,119 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/ShortGarten.mp4",
+   0,
+   50.05,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · PRÜFUNGSRELEVANT",
+ "titel": "Transformator:\\N48, 96 oder 192 Windungen?",
+ "hook": {
+  "text": "230 V auf 24 V",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/ShortGarten.mp4",
+   18.6
+  ],
+  "gross": "Wie viele?",
+  "band": "Prüfungsfrage!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/shorts/short21-b_pruefungsfrage-windungen_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   6.08,
+   "Prüfungsfrage: Ein Transformator\\Nmacht aus 230 V 24 V."
+  ],
+  [
+   6.39,
+   9.67,
+   "Seine Primärwicklung hat\\N920 Windungen."
+  ],
+  [
+   9.92,
+   12.7,
+   "Wie viele Windungen braucht\\Ndie Sekundärwicklung?"
+  ],
+  [
+   12.95,
+   17.16,
+   "48, 96 oder 192?",
+   "Gelb"
+  ],
+  [
+   17.36,
+   19.35,
+   "Halte kurz an und rechne.",
+   "Gelb"
+  ],
+  [
+   21.77,
+   23.79,
+   "Es sind 96 Windungen.",
+   "Gelb"
+  ],
+  [
+   23.87,
+   26.84,
+   "Die Spannungen verhalten sich\\Nwie die Windungszahlen."
+  ],
+  [
+   27.09,
+   33.43,
+   "920 mal 24, geteilt durch 230,\\Ndas ergibt 96."
+  ],
+  [
+   33.7,
+   38.25,
+   "Zur Probe: Die kleinere Spannung gehört\\Nzur Wicklung mit weniger Windungen."
+  ],
+  [
+   38.38,
+   39.53,
+   "Hattest du es richtig?",
+   "Gelb"
+  ],
+  [
+   39.81,
+   41.33,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   41.71,
+   46.8,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Transformator"
+  ],
+  [
+   46.9,
+   52.03,
+   "Stempel",
+   "Abonnieren"
+  ]
+ ],
+ "endkarte": {
+  "ab": 46.9,
+  "video": "Transformator",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/stimme_shorts/short21-b.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/shorts/short21-b_pruefungsfrage-windungen.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/shorts/ass/short21-b_pruefungsfrage-windungen_youtube.ass",
+ "varianten": [
+  "youtube"
+ ],
+ "countdown": 19.35
+}

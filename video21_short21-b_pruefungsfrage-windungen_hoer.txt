@@ -1,0 +1,19 @@
+0:00.34 f0  110 (+0.2)  -15.0 dB (+0.0)  Prüfungsfrage:
+0:01.52 f0  114 (+0.7)  -14.0 dB (-0.4)  Ein Transformator macht aus 230 Volt 24 Volt.
+0:06.76 f0  100 (-2.3)  -13.3 dB (+0.7)  Seine Primärwicklung hat 920 Windungen.
+0:10.28 f0  109 (-1.0)  -13.2 dB (+0.8)  Wie viele Windungen braucht die Sekundärwicklung?
+0:13.30 f0  116 (+0.7)  -14.0 dB (-0.5)  48, 96 oder 192?
+0:17.70 f0  123 (+1.6)  -14.3 dB (-0.8)  Halte kurz an und rechne.
+0:22.12 f0  119 (+0.1)  -13.4 dB (+0.1)  Es sind 96 Windungen.
+0:24.24 f0  107 (-2.0)  -13.6 dB (+0.1)  Die Spannungen verhalten sich wie die Windungszahlen.
+0:27.66 f0  122 (+0.7)  -13.5 dB (+0.2)  920 mal 24 geteilt durch 230, das ergibt 96.
+0:34.06 f0  144 (+3.9)  -11.9 dB (+0.0)  Zur Probe:
+0:34.92 f0  103 (-1.9)  -13.8 dB (-0.2)  Die kleinere Spannung gehört zur Wicklung mit weniger Windungen.
+0:38.72 f0  115 (+0.4)  -14.4 dB (-0.8)  Hattest du es richtig?
+0:40.16 f0  115 (+0.9)  -13.7 dB (+0.1)  Schreib es in die Kommentare.
+0:41.76 f0  110 (+0.1)  -13.2 dB (+0.9)  Die ganze Erklärung siehst du im Video über den Transformator auf unserem Kanal.
+0:46.96 f0   98 (-2.8)  -14.7 dB (-1.0)  Und abonnier Watt, damit dir kein Thema fehlt.
+
+HINWEIS  0:34  Tonlage +3.9 Halbtöne (144 statt 115 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Zur Probe:»
+HINWEIS  0:46  Tonlage -2.8 Halbtöne gegen die Nachbarsätze: «Und abonnier Watt, damit dir kein Thema fehlt.»
+ERGEBNIS: ok (0 Fehler, 2 Hinweise, 15 Sätze)

@@ -1,0 +1,241 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   4.0,
+   8.35,
+   0
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   8.35,
+   9.35,
+   0
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   10.02,
+   11.72,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   13.08,
+   15.83,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   18.0,
+   19.8,
+   0,
+   0.35
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/Szene08Short.mp4",
+   21.84,
+   29.94,
+   0,
+   0.35
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/Szene08Short.mp4",
+   35.01,
+   37.71,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/Szene08Short.mp4",
+   42.1,
+   44.2,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/Szene08Short.mp4",
+   46.4,
+   57.4,
+   0,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   4.0,
+   13.6,
+   0,
+   0.4
+  ],
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_shorts/1440p60/Szene08Short.mp4",
+   54.0,
+   56.5,
+   0,
+   0.4
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  },
+  {
+   "z": 1.0,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · ALLTAGSRÄTSEL",
+ "titel": "Der graue Kasten brummt:\\Nwas brummt da?",
+ "hook": {
+  "text": "Brummt?!",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v21/media/videos/video21_transformator/1440p60/Szene01.mp4",
+   9.2
+  ],
+  "gross": "Brummt?!",
+  "band": "Der graue Kasten an der Straße",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/shorts/short21-a_fuchs_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   3.78,
+   "Mitten in der Nacht bleibt ein Fuchs\\Nvor einem grauen Kasten stehen."
+  ],
+  [
+   4.09,
+   7.04,
+   "Der Kasten brummt,\\Nam Tag und in der Nacht."
+  ],
+  [
+   7.4,
+   9.99,
+   "Dabei dreht sich in seinem Inneren\\Ngar nichts."
+  ],
+  [
+   10.2,
+   11.18,
+   "Was brummt da?",
+   "Gelb"
+  ],
+  [
+   11.39,
+   13.87,
+   "Im Kasten steckt ein Transformator."
+  ],
+  [
+   14.33,
+   19.11,
+   "Sein Eisenkern ändert im Magnetfeld\\Nein winziges bisschen seine Form."
+  ],
+  [
+   19.28,
+   22.0,
+   "Dieser Effekt heißt Magnetostriktion."
+  ],
+  [
+   22.21,
+   24.19,
+   "Das passiert zweimal pro Schwingung."
+  ],
+  [
+   24.5,
+   28.53,
+   "Bei 50 Hz im Netz sind das\\N100 Bewegungen pro Sekunde."
+  ],
+  [
+   28.77,
+   32.54,
+   "Der Kern schwingt mit 100 Hz,\\Nund das Gehäuse schwingt mit.",
+   "Gelb"
+  ],
+  [
+   32.89,
+   34.93,
+   "Hast du so einen Kasten\\Nin deiner Nähe?",
+   "Gelb"
+  ],
+  [
+   35.3,
+   36.85,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   37.3,
+   42.35,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Transformator"
+  ],
+  [
+   42.45,
+   47.58,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 42.45,
+  "video": "Transformator",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/stimme_shorts/short21-a_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/shorts/short21-a_fuchs.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video21/shorts/ass/short21-a_fuchs_instagram.ass",
+ "varianten": [
+  "instagram"
+ ]
+}
