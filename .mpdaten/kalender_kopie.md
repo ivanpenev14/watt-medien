@@ -44,7 +44,7 @@ Zeiten Europe/Zurich. Metricool brand 7487409.
 | 18 | Di 29.12. (18C Mi 30.12.) (Vorschlag 16.12.) | Induktion | Wasser kocht, Herdplatte bleibt kalt |
 | 19 | Di 5.1. (Vorschlag 16.12.) | Schutzleiter / Erdung | Wozu ist der Schutzleiter da? (DACH-neutral) |
 | 20 | nach «Video 20 ok», spätestens Mi 23.12. (Fr 18.12. ohne Freigabe verstrichen) | Weihnachtsspecial | Was kostet die Weihnachtsbeleuchtung wirklich? |
-| 21 | Di 29.12. | Transformator | 230 V → 5 V im Ladegerät, warum brummt er? |
+| 21 | offen (Platzhalter Fr 8.1., geliefert d932b35 am 23.12.) | Transformator | 230 V → 5 V im Ladegerät, warum brummt er? |
 | – | Fr 25.12. | Weihnachten | Weihnachts-Short 19:00 (Ivan 2.12.; Thema offen: Lichterkette/Adapter oder Kerze; einplanen erst nach Lieferung + Freigabe) |
 | 22 | Di 5.1.2027 | Magnetfeld und Spule (Start Wechselstrom-Block 2027) | Haken noch offen; Jahresrückblick mit Prüfungsfragen von Ivan 25.10. 00:55 gestrichen |
 | KI | bei 10k TikTok-Followern | Warum braucht KI so viel Strom? | zusätzlich |
