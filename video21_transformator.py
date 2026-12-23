@@ -1389,8 +1389,8 @@ class Szene08(WattScene):
         schweben(md, 0.06, 0.4)
         self.add(wellen, fu.mob)
         fu.gang.set_value(1.0)
-        self.play(fu.x.animate.set_value(1.1), run_time=max(0.6, self.t_satz(5) - self.jetzt() - 0.55), rate_func=linear)
-        self.play(fu.gang.animate.set_value(0.0), fu.x.animate.set_value(1.25), fu.ohr.animate.set_value(1.0), fu.nick.animate.set_value(0.1), run_time=0.35)
+        self.play(fu.x.animate.set_value(0.65), run_time=max(0.6, self.t_satz(5) - self.jetzt() - 0.55), rate_func=linear)
+        self.play(fu.gang.animate.set_value(0.0), fu.x.animate.set_value(0.8), fu.ohr.animate.set_value(1.0), fu.nick.animate.set_value(0.1), run_time=0.35)   # 0.8: Schnauze mit Abstand zum Kasten (vorher 1.25: berührte die Kante)
         # Blick in den Kasten: der Eisenkern
         fq = 0.35
         tref = self.t_wort(7, "stärker")
@@ -1479,7 +1479,7 @@ class Szene08(WattScene):
         self.play(fu.nick.animate(rate_func=there_and_back).set_value(0.3), run_time=0.5)
         t_ab = self.t_satz(14) - 1.3
         fu.gang.set_value(1.0)
-        self.play(fu.x.animate.set_value(1.25 + 2.5 * max(0.3, t_ab - self.jetzt())), run_time=max(0.3, t_ab - self.jetzt()), rate_func=linear)
+        self.play(fu.x.animate.set_value(0.8 + 2.5 * max(0.3, t_ab - self.jetzt())), run_time=max(0.3, t_ab - self.jetzt()), rate_func=linear)
 
         # Abspann: solange er brummt, steht er unter Spannung
         kap._hud_w = None

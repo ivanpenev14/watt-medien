@@ -12,7 +12,7 @@
 0:38.72 f0  115 (+0.4)  -14.4 dB (-0.8)  Hattest du es richtig?
 0:40.16 f0  115 (+0.9)  -13.7 dB (+0.1)  Schreib es in die Kommentare.
 0:41.76 f0  110 (+0.1)  -13.2 dB (+0.9)  Die ganze Erklärung siehst du im Video über den Transformator auf unserem Kanal.
-0:46.96 f0  101 (-2.3)  -15.0 dB (-1.4)  Und folg wat, damit dir kein Thema fehlt.
+0:46.96 f0  101 (-2.3)  -15.0 dB (-1.4)  Und folg Watt, damit dir kein Thema fehlt.
 
 HINWEIS  0:34  Tonlage +3.9 Halbtöne (144 statt 115 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Zur Probe:»
 ERGEBNIS: ok (0 Fehler, 1 Hinweise, 15 Sätze)
