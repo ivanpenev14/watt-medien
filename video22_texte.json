@@ -1,0 +1,80 @@
+{
+ "lang": {
+  "datei": "video22_final_1440p.mp4",
+  "thumbnail": "video22_thumbnail.png",
+  "thumbnail_b": "video22_thumbnail_b.png",
+  "datum": "2027-01-12 08:00",
+  "titel": "Wie hält Strom ein ganzes Auto fest? Magnetfeld und Spule erklärt | Watt?!",
+  "beschreibung": "Ein Schrottplatz spät am Abend.\n\nEin Waschbär trägt eine leere Konservendose davon, und über ihm hängt die runde Scheibe eines Krans.\n\nDie Scheibe hat keinen Haken und keinen Greifer, trotzdem hebt sie ein ganzes Auto hoch.\n\nWas hält da das Auto fest?\n\nIn diesem Video lernst du, warum jeder Strom ein Magnetfeld hat, wie eine Spule dieses Feld bündelt und warum ein Eisenkern es viel stärker macht.\n\nDu siehst die Schraubenregel am geraden Leiter, die Durchflutung Θ = N · I, die Feldstärke H = Θ / l und die Flussdichte B in Tesla.\n\nDazu drei Beispiele von heute: das Schütz in der Wallbox, das Magnetventil in der Waschmaschine und der elektrische Türöffner.\n\nEine Aufgabe zum Mitrechnen: Eine Spule hat 600 Windungen, der Strom beträgt 0,5 A, die mittlere Feldlinienlänge 20 cm.\n\nAm Ende weißt du, warum der Kran das Auto auch wieder loslässt.\n\nWichtig: Unter einer hängenden Last hält sich niemand auf.\n\nPasst zu: Elektroniker/in Lernfeld 1 und 3 (DE) · Elektroinstallateur/in EFZ (CH) · Elektrotechnik (AT) · Magnetfeld, Spule, Durchflutung, Feldstärke.\n\nKapitel:\n0:00 Der Waschbär und der Kran\n0:30 Worum es geht\n0:52 Gerader Leiter und Schraubenregel\n2:00 Spule und Durchflutung\n2:59 Eisenkern, Feldstärke und Flussdichte\n4:30 Schütz, Magnetventil, Türöffner\n5:29 Aufgabe zum Mitrechnen\n6:14 Typische Fehler\n6:34 Zusammenfassung und Auflösung\n\nWatt?! erklärt Elektrotechnik animiert, zweimal pro Woche, für Lehre, Berufsschule und alle, die es wissen wollen.",
+  "tags": [
+   "Magnetfeld",
+   "Spule",
+   "Elektromagnet",
+   "Durchflutung",
+   "magnetische Feldstärke",
+   "Flussdichte",
+   "Tesla",
+   "Schraubenregel",
+   "Eisenkern",
+   "Schütz",
+   "Magnetventil",
+   "Lasthebemagnet",
+   "Elektrotechnik",
+   "Elektroniker Ausbildung",
+   "Elektroinstallateur EFZ",
+   "Gesellenprüfung",
+   "QV Elektro",
+   "Berufsschule Elektro",
+   "Watt?!"
+  ],
+  "tiktok_text": "Ein Schrottplatz spät am Abend.\n\nDie runde Scheibe eines Krans senkt sich auf ein altes Auto und hebt es einfach hoch.\n\nKein Seil, keine Klammer, kein Kleber.\n\nWas hält da das Auto fest?\n\nIn der Scheibe steckt eine Spule in einem Topf aus Eisen, und was sie macht, siehst du hier.\n\nMit Wallbox, Waschmaschine, Türöffner und einer Aufgabe zum Mitrechnen.\n\nJeden Dienstag und Freitag ein neues Video auf YouTube: Watt?! (Link im Profil)\n\n#elektrotechnik #magnetfeld #elektroniker #azubi #wattkanal",
+  "tiktok_titel": "Wie hält Strom ein ganzes Auto fest?!",
+  "story": {
+   "text_tiktok_push": "Neues Video: Magnetfeld und Spule.\n\nEin Kran hebt ein ganzes Auto hoch, ohne Haken und ohne Greifer.\n\nWas hält es fest?\n\nGanzes Video auf YouTube: Watt?! (Link im Profil)",
+   "instagram": "video22_story_instagram.mp4",
+   "tiktok_ankuendigung": "video22_tiktok_ankuendigung.mp4"
+  }
+ },
+ "shorts": [
+  {
+   "datei": "video22_short22-a_kran.mp4",
+   "datei_instagram": "video22_short22-a_kran_instagram.mp4",
+   "datei_tiktok": "video22_short22-a_kran_tiktok.mp4",
+   "cover": "video22_short22-a_kran_cover.jpg",
+   "datum": "2027-01-12 19:00",
+   "titel": "Dieser Kran hebt ein Auto ohne Haken: Was hält es fest? #shorts",
+   "beschreibung": "Auf dem Schrottplatz hebt ein Kran ein ganzes Auto hoch.\n\nSeine Scheibe hat keinen Haken und keinen Greifer.\n\nIn der Scheibe steckt eine Spule in einem Topf aus Eisen: ein Elektromagnet.\n\nSchaltet der Kran den Strom ab, fällt das Auto.\n\nGanze Erklärung: Video \"Magnetfeld und Spule\" auf dem Kanal Watt?!\n\n#elektrotechnik #elektromagnet #shorts",
+   "tags": [
+    "Elektromagnet",
+    "Magnetfeld",
+    "Spule",
+    "Elektrotechnik",
+    "shorts"
+   ],
+   "reel_text": "Auf dem Schrottplatz hebt ein Kran ein ganzes Auto hoch.\n\nSeine Scheibe hat keinen Haken und keinen Greifer.\n\nIn der Scheibe steckt eine Spule in einem Topf aus Eisen: ein Elektromagnet.\n\nSchaltet der Kran den Strom ab, fällt das Auto.\n\nWo hast du schon einmal einen Elektromagneten gesehen?\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #elektromagnet #elektroniker #azubi #wattkanal"
+  },
+  {
+   "datei": "video22_short22-b_pruefungsfrage-durchflutung.mp4",
+   "datei_instagram": "video22_short22-b_pruefungsfrage-durchflutung_instagram.mp4",
+   "datei_tiktok": "video22_short22-b_pruefungsfrage-durchflutung_tiktok.mp4",
+   "cover": "video22_short22-b_pruefungsfrage-durchflutung_cover.jpg",
+   "datum": "2027-01-12 20:00",
+   "titel": "Prüfungsfrage: 600 Windungen, 0,5 A. Wie groß ist die Durchflutung? #shorts",
+   "beschreibung": "Eine Spule hat 600 Windungen, der Strom beträgt 0,5 A.\n\nWie groß ist die Durchflutung: 120, 300 oder 1200 A?\n\nDie ganze Erklärung: Video \"Magnetfeld und Spule\" auf dem Kanal Watt?!\n\n#elektrotechnik #prüfungsfrage #shorts",
+   "tags": [
+    "Prüfungsfrage",
+    "Durchflutung",
+    "Spule",
+    "Elektroinstallateur",
+    "shorts"
+   ],
+   "reel_text": "Prüfungsfrage: Eine Spule hat 600 Windungen, der Strom beträgt 0,5 A.\n\nWie groß ist die Durchflutung: 120, 300 oder 1200 A?\n\nSchreib deine Lösung in die Kommentare.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #prüfungsfrage #elektroinstallateur #azubi #wattkanal"
+  }
+ ],
+ "karussell": {
+  "ordner": "video22_karussell",
+  "datum": "2027-01-12 21:00",
+  "text": "Ein Kran hebt ein ganzes Auto hoch, ohne Haken und ohne Greifer.\n\nWas hält es fest?\n\nIn 11 Folien: warum jeder Strom ein Magnetfeld hat, die Schraubenregel, was eine Spule daraus macht, die Durchflutung und warum Eisen das Feld viel stärker macht.\n\nDazu eine Aufgabe zum Selberrechnen, die Lösung steht auf Folie 8.\n\nGanzes Video: Link im Profil.\n\n#elektrotechnik #magnetfeld #elektroniker #azubi #wattkanal"
+ },
+ "tiktok": true
+}

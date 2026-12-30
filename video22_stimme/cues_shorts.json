@@ -1,0 +1,157 @@
+{
+ "ShortKran": {
+  "dauer": 51.355,
+  "saetze": [
+   [
+    0.25,
+    4.45,
+    "Ein Waschbär trägt nachts eine leere Dose über den Schrottplatz."
+   ],
+   [
+    4.97,
+    9.41,
+    "Über ihm hängt die Scheibe eines Krans, ohne Haken und ohne Greifer."
+   ],
+   [
+    9.87,
+    13.64,
+    "Der Kran schaltet ein, und die Dose klebt an der Scheibe."
+   ],
+   [
+    14.01,
+    16.38,
+    "Dann hebt die Scheibe ein ganzes Auto hoch."
+   ],
+   [
+    16.99,
+    18.48,
+    "Was hält da das Auto fest."
+   ],
+   [
+    18.9,
+    22.18,
+    "In der Scheibe steckt eine Spule in einem Topf aus Eisen."
+   ],
+   [
+    22.59,
+    25.86,
+    "Fließt Strom durch die Spule, wird der Topf zum Magneten."
+   ],
+   [
+    26.27,
+    30.92,
+    "Das Autoblech schließt den Weg der Feldlinien, und der Magnet hält es fest."
+   ],
+   [
+    31.49,
+    34.86,
+    "Ohne Strom bricht das Feld zusammen, und das Auto fällt."
+   ],
+   [
+    35.14,
+    38.56,
+    "Ein Elektromagnet hält also nur, solange Strom fließt."
+   ],
+   [
+    38.97,
+    40.99,
+    "Hast du so einen Kran schon einmal gesehen?"
+   ],
+   [
+    41.27,
+    42.62,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    42.92,
+    47.79,
+    "Die ganze Erklärung siehst du im Video über Magnetfeld und Spule auf unserem Kanal."
+   ],
+   [
+    48.2,
+    50.74,
+    "Und abonnier Watt?!, damit dir kein Thema fehlt."
+   ]
+  ]
+ },
+ "ShortDurchflutung": {
+  "dauer": 48.058,
+  "saetze": [
+   [
+    0.25,
+    1.27,
+    "Prüfungsfrage:"
+   ],
+   [
+    1.61,
+    3.93,
+    "Eine Spule hat sechshundert Windungen."
+   ],
+   [
+    4.34,
+    7.05,
+    "Der Strom beträgt nullkommafünf Ampär."
+   ],
+   [
+    7.58,
+    9.24,
+    "Wie groß ist die Durchflutung."
+   ],
+   [
+    9.68,
+    13.64,
+    "Hundertzwanzig, dreihundert oder tausendzweihundert Ampär."
+   ],
+   [
+    14.18,
+    15.67,
+    "Halte kurz an und rechne."
+   ],
+   [
+    17.92,
+    19.62,
+    "Es sind dreihundert Ampär."
+   ],
+   [
+    20.08,
+    22.84,
+    "Die Durchflutung ist Windungszahl mal Strom."
+   ],
+   [
+    23.44,
+    25.1,
+    "Theta ist Enn mal Ih."
+   ],
+   [
+    25.5,
+    29.98,
+    "Sechshundert mal nullkommafünf Ampär, das ergibt dreihundert Ampär."
+   ],
+   [
+    30.6,
+    35.17,
+    "Wer teilt statt multipliziert, landet bei tausendzweihundert Ampär."
+   ],
+   [
+    35.89,
+    37.01,
+    "Hattest du es richtig?"
+   ],
+   [
+    37.47,
+    38.84,
+    "Schreib es in die Kommentare."
+   ],
+   [
+    39.17,
+    44.06,
+    "Die ganze Erklärung siehst du im Video über Magnetfeld und Spule auf unserem Kanal."
+   ],
+   [
+    44.45,
+    47.45,
+    "Und abonnier Watt?!, damit dir kein Thema fehlt."
+   ]
+  ]
+ }
+}

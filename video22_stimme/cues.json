@@ -1,0 +1,587 @@
+{
+ "Szene01": {
+  "dauer": 29.55,
+  "saetze": [
+   [
+    0.2,
+    2.34,
+    "Ein Schrottplatz, spät am Abend."
+   ],
+   [
+    2.62,
+    7.51,
+    "Ein Waschbär hat eine leere Konservendose gefunden und trägt sie stolz davon."
+   ],
+   [
+    7.98,
+    10.96,
+    "Über ihm hängt die große runde Scheibe eines Krans."
+   ],
+   [
+    11.4,
+    13.75,
+    "Sie hat keinen Haken und keinen Greifer."
+   ],
+   [
+    14.15,
+    18.94,
+    "Der Kran schaltet ein, und mit einem Klack klebt die Dose oben an der Scheibe."
+   ],
+   [
+    19.2,
+    23.4,
+    "Dann senkt sich die Scheibe auf ein altes Auto und hebt es einfach hoch."
+   ],
+   [
+    23.84,
+    26.55,
+    "Kein Seil, keine Klammer, kein Kleber."
+   ],
+   [
+    27.1,
+    28.59,
+    "Was hält da das Auto fest."
+   ]
+  ]
+ },
+ "Szene02": {
+  "dauer": 22.58,
+  "saetze": [
+   [
+    0.2,
+    1.43,
+    "Willkommen bei Watt?!"
+   ],
+   [
+    2.22,
+    4.87,
+    "Heute geht es um das Magnetfeld und die Spule."
+   ],
+   [
+    5.17,
+    12.71,
+    "Du erfährst, warum jeder Strom ein Magnetfeld hat, wie eine Spule dieses Feld bündelt, und warum Eisen es viel stärker macht."
+   ],
+   [
+    13.02,
+    17.17,
+    "Du lernst, wovon die Stärke des Feldes abhängt und wie du sie berechnest."
+   ],
+   [
+    17.44,
+    21.4,
+    "Und am Ende weißt du, warum der Kran das Auto auch wieder loslässt."
+   ]
+  ]
+ },
+ "Szene03": {
+  "dauer": 67.58,
+  "saetze": [
+   [
+    0.2,
+    3.27,
+    "Fangen wir ganz einfach an, mit einem geraden Draht."
+   ],
+   [
+    3.76,
+    8.16,
+    "Er hängt an einer Gleichspannungsquelle, und neben ihm liegt ein Kompass."
+   ],
+   [
+    8.71,
+    11.86,
+    "Solange kein Strom fließt, zeigt die Nadel nach Norden."
+   ],
+   [
+    12.29,
+    15.58,
+    "Jetzt schließt der Schalter, und die Nadel dreht sich weg."
+   ],
+   [
+    16.11,
+    21.04,
+    "Das hat der Däne Hans Christian Örsted im Jahr achtzehnhundertzwanzig entdeckt."
+   ],
+   [
+    21.55,
+    25.35,
+    "Um jeden Leiter, in dem Strom fließt, entsteht ein Magnetfeld."
+   ],
+   [
+    25.87,
+    29.52,
+    "Seine Feldlinien sind geschlossene Kreise rund um den Draht."
+   ],
+   [
+    29.85,
+    33.47,
+    "Die Kompassnadel zeigt dir, wie diese Feldlinien verlaufen."
+   ],
+   [
+    33.97,
+    37.07,
+    "Je größer der Strom, desto stärker ist das Feld."
+   ],
+   [
+    37.38,
+    41.2,
+    "Und je weiter du vom Draht weggehst, desto schwächer wird es."
+   ],
+   [
+    41.8,
+    46.32,
+    "Für die Richtung gibt es die Schraubenregel, auch Korkenzieherregel genannt."
+   ],
+   [
+    46.83,
+    53.32,
+    "Stell dir eine normale Schraube vor, die du in Stromrichtung hineindrehst, also von Plus nach Minus."
+   ],
+   [
+    53.99,
+    57.81,
+    "Die Richtung, in der du dabei drehst, ist die Richtung der Feldlinien."
+   ],
+   [
+    58.25,
+    61.52,
+    "Polst du die Quelle um, fließt der Strom andersherum."
+   ],
+   [
+    61.99,
+    66.39,
+    "Dann dreht auch das Feld seine Richtung, und die Nadel zeigt auf die andere Seite."
+   ]
+  ]
+ },
+ "Szene04": {
+  "dauer": 59.27,
+  "saetze": [
+   [
+    0.2,
+    2.75,
+    "Ein einzelner Draht macht nur ein schwaches Feld."
+   ],
+   [
+    3.02,
+    5.81,
+    "Darum wickelst du den Draht zu einer Spule auf."
+   ],
+   [
+    6.31,
+    12.32,
+    "Jede Windung hat ihr eigenes kleines Feld, und im Inneren der Spule zeigen alle in dieselbe Richtung."
+   ],
+   [
+    12.98,
+    14.64,
+    "Die Felder addieren sich."
+   ],
+   [
+    15.08,
+    18.01,
+    "So entsteht im Inneren ein starkes, gerades Feld."
+   ],
+   [
+    18.58,
+    23.79,
+    "Außen schließen sich die Feldlinien in großen Bögen, genau wie bei einem Stabmagneten."
+   ],
+   [
+    24.35,
+    27.56,
+    "Die Spule hat jetzt einen Nordpol und einen Südpol."
+   ],
+   [
+    28.03,
+    31.76,
+    "Der Nordpol ist dort, wo die Feldlinien aus der Spule austreten."
+   ],
+   [
+    32.12,
+    35.79,
+    "Wie kräftig eine Spule ihr Feld antreibt, sagt die Durchflutung."
+   ],
+   [
+    36.23,
+    39.29,
+    "Ihr Formelzeichen ist der griechische Buchstabe Theta."
+   ],
+   [
+    39.81,
+    43.08,
+    "Du rechnest sie als Windungszahl Enn mal Strom Ih."
+   ],
+   [
+    43.54,
+    49.4,
+    "Fünfhundert Windungen und zwei Ampär ergeben zum Beispiel eine Durchflutung von tausend Ampär."
+   ],
+   [
+    49.87,
+    54.55,
+    "Dieselben tausend Ampär bekommst du mit tausend Windungen und nur einem Ampär."
+   ],
+   [
+    54.97,
+    57.93,
+    "Viele Windungen ersetzen also einen großen Strom."
+   ]
+  ]
+ },
+ "Szene05": {
+  "dauer": 90.66,
+  "saetze": [
+   [
+    0.2,
+    4.34,
+    "Jetzt kommt der Schritt, der aus der Spule einen richtigen Magneten macht."
+   ],
+   [
+    4.57,
+    6.78,
+    "Du schiebst einen Kern aus Eisen hinein."
+   ],
+   [
+    7.26,
+    13.35,
+    "Die Spule bleibt dieselbe, der Strom bleibt derselbe, und trotzdem wird das Feld viel stärker."
+   ],
+   [
+    13.76,
+    20.31,
+    "Im Eisen gibt es winzige magnetische Bereiche, die sich nach dem Feld der Spule ausrichten und es verstärken."
+   ],
+   [
+    20.97,
+    25.28,
+    "Wie stark ein Stoff das Feld verstärkt, sagt die Permeabilitätszahl."
+   ],
+   [
+    25.64,
+    27.66,
+    "Für Luft ist sie praktisch eins."
+   ],
+   [
+    28.26,
+    33.35,
+    "Für Eisen liegt sie je nach Sorte zwischen etwa dreihundert und zehntausend."
+   ],
+   [
+    33.86,
+    36.55,
+    "Zwei Größen musst du dabei auseinanderhalten."
+   ],
+   [
+    37.02,
+    40.39,
+    "Die Feldstärke Hah ist das, was die Spule vorgibt."
+   ],
+   [
+    40.79,
+    46.7,
+    "Du rechnest sie aus der Durchflutung Theta, geteilt durch die mittlere Länge der Feldlinien."
+   ],
+   [
+    47.11,
+    49.28,
+    "Ihre Einheit ist Ampär pro Meter."
+   ],
+   [
+    49.68,
+    54.22,
+    "Die Flussdichte Beh ist das, was am Ende wirklich als Magnetfeld da ist."
+   ],
+   [
+    54.77,
+    58.54,
+    "Sie hängt vom Stoff ab, und ihre Einheit ist das Tesla."
+   ],
+   [
+    58.98,
+    60.83,
+    "Dazu ein paar Werte zum Vergleich."
+   ],
+   [
+    61.47,
+    66.39,
+    "Das Magnetfeld der Erde hat in Mitteleuropa knapp fünfzig Mikro Tesla."
+   ],
+   [
+    66.93,
+    70.65,
+    "Ein starker Neodym-Magnet kommt auf gut ein Tesla."
+   ],
+   [
+    71.15,
+    77.49,
+    "Und ein Magnetresonanztomograf in der Medizin arbeitet meist mit eineinhalb bis drei Tesla."
+   ],
+   [
+    77.99,
+    80.0,
+    "Eisen macht aber nicht endlos mit."
+   ],
+   [
+    80.33,
+    84.4,
+    "Bei rund zwei Tesla sind alle magnetischen Bereiche ausgerichtet."
+   ],
+   [
+    84.87,
+    89.37,
+    "Dann ist das Eisen gesättigt, und mehr Strom bringt kaum noch mehr Feld."
+   ]
+  ]
+ },
+ "Szene06": {
+  "dauer": 59.59,
+  "saetze": [
+   [
+    0.2,
+    2.59,
+    "Wo steckt so eine Spule mit Eisen heute drin."
+   ],
+   [
+    3.0,
+    6.23,
+    "In der Wallbox für das Elektroauto sitzt ein Schütz."
+   ],
+   [
+    6.83,
+    9.36,
+    "Das ist ein Schalter, den eine Spule betätigt."
+   ],
+   [
+    9.94,
+    13.41,
+    "Meldet das Auto, dass es laden will, bekommt die Spule Strom."
+   ],
+   [
+    13.83,
+    19.09,
+    "Sie zieht einen Anker aus Eisen an, die Kontakte schließen, und der Ladestrom fließt."
+   ],
+   [
+    19.76,
+    24.13,
+    "Fällt der Strom in der Spule weg, drückt eine Feder die Kontakte wieder auseinander."
+   ],
+   [
+    24.59,
+    28.19,
+    "In der Waschmaschine lässt ein Magnetventil das Wasser ein."
+   ],
+   [
+    28.52,
+    33.77,
+    "Ohne Strom drückt eine Feder den Kolben auf den Ventilsitz, und das Ventil ist zu."
+   ],
+   [
+    34.44,
+    38.39,
+    "Mit Strom zieht die Spule den Kolben hoch, und das Wasser läuft."
+   ],
+   [
+    38.75,
+    42.35,
+    "Und im Rahmen der Haustür sitzt ein elektrischer Türöffner."
+   ],
+   [
+    42.89,
+    47.91,
+    "Drückt in der Wohnung jemand den Knopf, bekommt seine Spule Strom und gibt die Falle frei."
+   ],
+   [
+    48.37,
+    51.15,
+    "Solange es summt, lässt sich die Tür aufdrücken."
+   ],
+   [
+    51.42,
+    53.33,
+    "In allen drei Fällen passiert dasselbe."
+   ],
+   [
+    53.61,
+    58.4,
+    "Eine kleine Spule bewegt ein Stück Eisen, und das Eisen erledigt die Arbeit."
+   ]
+  ]
+ },
+ "Szene07": {
+  "dauer": 65.17,
+  "saetze": [
+   [
+    0.2,
+    0.79,
+    "Jetzt du."
+   ],
+   [
+    1.19,
+    3.6,
+    "Eine Spule hat sechshundert Windungen."
+   ],
+   [
+    3.9,
+    6.83,
+    "Der Strom beträgt nullkommafünf Ampär."
+   ],
+   [
+    7.33,
+    11.25,
+    "Die mittlere Feldlinienlänge beträgt zwanzig Zentimeter."
+   ],
+   [
+    11.8,
+    15.11,
+    "Wie groß sind die Durchflutung Theta und die Feldstärke Hah."
+   ],
+   [
+    15.57,
+    17.24,
+    "Halte kurz an und rechne."
+   ],
+   [
+    19.94,
+    21.34,
+    "Zuerst die Durchflutung:"
+   ],
+   [
+    21.84,
+    23.75,
+    "Theta ist Enn mal Ih."
+   ],
+   [
+    24.34,
+    28.39,
+    "Sechshundert mal nullkommafünf Ampär ergibt dreihundert Ampär."
+   ],
+   [
+    28.96,
+    30.25,
+    "Dann die Feldstärke:"
+   ],
+   [
+    30.61,
+    33.03,
+    "Hah ist Theta geteilt durch die Länge Ell."
+   ],
+   [
+    33.55,
+    36.55,
+    "Zwanzig Zentimeter sind nullkommazwei Meter."
+   ],
+   [
+    36.88,
+    42.75,
+    "Dreihundert Ampär geteilt durch nullkommazwei Meter ergibt tausendfünfhundert Ampär pro Meter."
+   ],
+   [
+    43.05,
+    44.1,
+    "Hattest du es richtig?"
+   ],
+   [
+    44.56,
+    47.2,
+    "Zwei Fehler passieren bei dieser Aufgabe oft."
+   ],
+   [
+    47.48,
+    51.84,
+    "Beim ersten rechnest du mit zwanzig Zentimetern, ohne sie in Meter umzurechnen."
+   ],
+   [
+    52.14,
+    55.93,
+    "Dann kommt fünfzehn heraus, und das ist hundertmal zu wenig."
+   ],
+   [
+    56.47,
+    61.22,
+    "Beim zweiten vergisst du die Windungszahl und teilst nur den Strom durch die Länge."
+   ],
+   [
+    61.65,
+    64.07,
+    "Dann fehlt dir der Faktor sechshundert."
+   ]
+  ]
+ },
+ "Szene08": {
+  "dauer": 58.2,
+  "saetze": [
+   [
+    0.2,
+    1.09,
+    "Fassen wir zusammen."
+   ],
+   [
+    1.5,
+    6.25,
+    "Jeder Strom hat ein Magnetfeld, und seine Richtung findest du mit der Schraubenregel."
+   ],
+   [
+    6.66,
+    12.73,
+    "Eine Spule bündelt die Felder ihrer Windungen, und ihre Durchflutung ist Windungszahl mal Strom."
+   ],
+   [
+    13.3,
+    18.55,
+    "Ein Eisenkern macht daraus ein viel stärkeres Feld, bis das Eisen gesättigt ist."
+   ],
+   [
+    18.83,
+    20.95,
+    "Und damit zurück zum Schrottplatz."
+   ],
+   [
+    21.59,
+    25.72,
+    "In der runden Scheibe steckt eine große Spule in einem Topf aus Eisen."
+   ],
+   [
+    26.09,
+    29.65,
+    "Fließt Strom durch die Spule, wird der ganze Topf zum Magneten."
+   ],
+   [
+    30.1,
+    34.76,
+    "Das Blech des Autos schließt den Weg der Feldlinien, und der Magnet hält es fest."
+   ],
+   [
+    35.27,
+    38.46,
+    "Schaltet der Kran den Strom ab, bricht das Feld zusammen."
+   ],
+   [
+    38.83,
+    43.17,
+    "Das Auto fällt auf den Stapel, und die Dose landet wieder vor dem Waschbären."
+   ],
+   [
+    43.51,
+    46.99,
+    "Ein Elektromagnet hält also nur, solange Strom fließt."
+   ],
+   [
+    47.35,
+    51.85,
+    "Darum darf so ein Kran nur dort arbeiten, wo niemand darunter steht."
+   ],
+   [
+    52.64,
+    55.91,
+    "Abonnier Watt?!, damit du das nächste Video nicht verpasst."
+   ],
+   [
+    56.19,
+    57.12,
+    "Bis dann bei Watt?!"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+0:00.32 f0  107 (-0.4)  -13.5 dB (-0.3)  Ein Waschbär trägt nachts eine leere Dose über den Schrottplatz.
+0:05.06 f0  110 (-0.3)  -13.2 dB (+0.4)  Über ihm hängt die Scheibe eines Krans, ohne Haken und ohne Greifer.
+0:09.94 f0  117 (+1.2)  -12.9 dB (+0.6)  Der Kran schaltet ein und die Dose klebt an der Scheibe.
+0:14.06 f0  105 (-1.8)  -13.6 dB (-0.2)  Dann hebt die Scheibe ein ganzes Auto hoch.
+0:17.06 f0  116 (+0.1)  -14.9 dB (-1.5)  Was hält da das Auto fest?
+0:18.96 f0  118 (+0.2)  -13.5 dB (+0.1)  In der Scheibe steckt eine Spule in einem Topf aus Eisen.
+0:22.66 f0  116 (+0.1)  -13.3 dB (+0.2)  Fließt Strom durch die Spule, wird der Topf zum Magneten.
+0:26.32 f0  115 (-0.1)  -14.2 dB (-0.7)  Das Autoblech schließt den Weg der Feldlinien und der Magnet hält es fest.
+0:31.56 f0  125 (+1.4)  -13.5 dB (-0.3)  Ohne Strom bricht das Feld zusammen und das Auto fällt.
+0:35.18 f0  113 (-0.5)  -12.6 dB (+0.6)  Ein Elektromagnet hält also nur, solange Strom fließt.
+0:39.02 f0  114 (-0.8)  -12.9 dB (+0.5)  Hast du so einen Kran schon einmal gesehen?
+0:41.32 f0  123 (+1.0)  -13.1 dB (-0.3)  Schreib es in die Kommentare.
+0:42.96 f0  116 (-0.4)  -12.7 dB (+0.3)  Die ganze Erklärung siehst du im Video über Magnetfeld und Spule auf unserem Kanal.
+0:48.26 f0  124 (+1.2)  -14.0 dB (-1.1)  Und abonnier Watt, damit dir kein Thema fehlt.
+
+ERGEBNIS: ok (0 Fehler, 0 Hinweise, 14 Sätze)

@@ -1,0 +1,112 @@
+{
+ "folien": [
+  {
+   "art": "titel",
+   "oben": "Magnetfeld und Spule",
+   "zahl": "Hält?!",
+   "titel": "Ein Kran hebt ein ganzes Auto, ohne Haken. Was hält es fest?"
+  },
+  {
+   "art": "text",
+   "kopf": "Jeder Strom hat ein Magnetfeld",
+   "zeilen": [
+    "Um jeden Leiter mit Strom entsteht ein Magnetfeld",
+    "Die Feldlinien sind geschlossene Kreise um den Draht",
+    "Mehr Strom: stärkeres Feld",
+    "Weiter weg vom Draht: schwächeres Feld"
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Die Schraubenregel",
+   "zeilen": [
+    "Stell dir eine normale Schraube vor",
+    "Dreh sie in Stromrichtung hinein, von Plus nach Minus",
+    "Deine Drehrichtung ist die Richtung der Feldlinien",
+    "Strom andersherum: Feld andersherum"
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Die Spule bündelt das Feld",
+   "zeilen": [
+    "Jede Windung hat ihr eigenes kleines Feld",
+    "Im Inneren zeigen alle in dieselbe Richtung",
+    "Die Felder addieren sich",
+    "Nordpol: Dort treten die Feldlinien aus"
+   ]
+  },
+  {
+   "art": "formel",
+   "kopf": "Durchflutung",
+   "formel": "Θ = N · I",
+   "legende": [
+    [
+     "Θ",
+     "Durchflutung in A"
+    ],
+    [
+     "N",
+     "Windungszahl"
+    ],
+    [
+     "I",
+     "Strom in A"
+    ]
+   ]
+  },
+  {
+   "art": "text",
+   "kopf": "Eisen macht das Feld viel stärker",
+   "zeilen": [
+    "Winzige magnetische Bereiche richten sich aus",
+    "Permeabilitätszahl µ<sub>r</sub>: Luft etwa 1",
+    "Eisen je nach Sorte etwa 300 bis 10 000",
+    "Bei rund 2 T ist das Eisen gesättigt"
+   ]
+  },
+  {
+   "art": "frage",
+   "kopf": "Jetzt du",
+   "frage": "Wie groß sind die Durchflutung Θ und die Feldstärke H?",
+   "werte": [
+    "N = 600 Windungen",
+    "I = 0,5 A",
+    "l = 20 cm"
+   ]
+  },
+  {
+   "art": "loesung",
+   "kopf": "Lösung",
+   "schritte": [
+    "Θ = N · I",
+    "Θ = 600 · 0,5 A = 300 A",
+    "l = 20 cm = 0,2 m",
+    "H = 300 A / 0,2 m"
+   ],
+   "ergebnis": "H = 1500 A/m"
+  },
+  {
+   "art": "fehler",
+   "kopf": "Typischer Fehler",
+   "falsch": "Mit 20 cm rechnen, ohne in Meter umzurechnen: 300 A / 20 cm ergibt 15. Das ist 100-mal zu wenig.",
+   "richtig": "Erst umrechnen: 20 cm = 0,2 m. Dann H = 300 A / 0,2 m = 1500 A/m."
+  },
+  {
+   "art": "text",
+   "kopf": "Und der Kran?",
+   "zeilen": [
+    "In der Scheibe steckt eine Spule in einem Topf aus Eisen",
+    "Mit Strom wird der ganze Topf zum Magneten",
+    "Das Autoblech schließt den Weg der Feldlinien",
+    "Strom aus: Das Feld bricht zusammen, das Auto fällt"
+   ]
+  },
+  {
+   "art": "cta",
+   "titel": "Ganzes Video auf YouTube",
+   "unter": "Link im Profil",
+   "bild": "video22_thumbnail.png"
+  }
+ ]
+}

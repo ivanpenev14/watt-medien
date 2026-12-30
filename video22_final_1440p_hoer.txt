@@ -1,0 +1,114 @@
+0:00.30 f0   99 (-0.3)  -16.0 dB (-0.3)  Ein Schrottplatz spät am Abend.
+0:02.68 f0  101 (-0.1)  -15.3 dB (+0.3)  Ein Waschbär hat eine leere Konservendose gefunden und trägt sie stolz davon.
+0:08.06 f0  104 (+0.5)  -15.6 dB (-0.3)  Über ihm hängt die große runde Scheibe eines Krans.
+0:11.50 f0   98 (-0.8)  -15.7 dB (-0.2)  Sie hat keinen Haken und keinen Greifer.
+0:14.22 f0  117 (+2.2)  -14.9 dB (+0.7)  Der Kran schaltet ein und mit einem Klack klebt die Dose oben an der Scheibe.
+0:19.28 f0  123 (+3.0)  -14.9 dB (+0.7)  Dann senkt sich die Scheibe auf ein altes Auto und hebt es einfach hoch.
+0:23.90 f0  103 (-0.9)  -16.2 dB (-0.6)  Kein Seil, keine Klammer, kein Kleber.
+0:27.18 f0  107 (-1.0)  -16.0 dB (-0.6)  Was hält da das Auto fest?
+0:29.80 f0  104 (-1.3)  -15.6 dB (+0.2)  Willkommen bei Watt.
+0:31.80 f0  110 (-0.1)  -15.6 dB (+0.1)  Heute geht es um das Magnetfeld und die Spule.
+0:34.74 f0  116 (+0.8)  -15.3 dB (+0.3)  Du erfährst, warum jeder Strom ein Magnetfeld hat, wie eine Spule dieses Feld bündelt und warum Eisen es viel stärker macht.
+0:42.60 f0  114 (+0.5)  -16.0 dB (-0.5)  Du lernst, wovon die Stärke des Feldes abhängt und wie du sie berechnest.
+0:47.04 f0  117 (+0.9)  -15.5 dB (-0.2)  Und am Ende weißt du, warum der Kran das Auto auch wieder loslässt.
+0:52.42 f0  112 (+0.2)  -15.4 dB (-0.3)  Fangen wir ganz einfach an mit einem geraden Draht.
+0:55.96 f0  104 (-1.0)  -14.8 dB (+0.5)  Er hängt an einer Gleichspannungsquelle und neben ihm liegt ein Kompass.
+1:00.90 f0  107 (-0.4)  -14.8 dB (+0.2)  Solange kein Strom fließt, zeigt die Nadel nach Norden.
+1:04.46 f0  103 (-1.0)  -14.8 dB (+0.1)  Jetzt schließt der Schalter und die Nadel dreht sich weg.
+1:08.28 f0  107 (-0.3)  -15.2 dB (-0.5)  Das hat der Däne Hans Christian Ørsted im Jahr 1820 entdeckt.
+1:13.70 f0  111 (+0.6)  -14.7 dB (+0.4)  Um jeden Leiter, in dem Strom fließt, entsteht ein Magnetfeld.
+1:18.02 f0  117 (+1.8)  -15.1 dB (+0.4)  Seine Feldlinien sind geschlossene Kreise rund um den Draht.
+1:22.02 f0  113 (+0.5)  -15.6 dB (-0.2)  Die Kompassnadel zeigt dir, wie diese Feldlinien verlaufen.
+1:26.14 f0   99 (-2.2)  -15.7 dB (-0.2)  Je größer der Strom, desto stärker ist das Feld und je weiter du vom Draht weggehst, desto schwächer wird es.
+1:33.96 f0  102 (-1.7)  -15.9 dB (-0.2)  Für die Richtung gibt es die Schraubenregel, auch Korkenzieherregel genannt.
+1:38.98 f0  112 (+1.2)  -15.5 dB (+0.3)  Stell dir eine normale Schraube vor, die du in Stromrichtung hineindrehst, also von Plus nach Minus.
+1:46.16 f0  113 (+1.5)  -15.8 dB (-0.0)  Die Richtung, in der du dabei drehst, ist die Richtung der Feldlinien.
+1:50.40 f0   96 (-2.3)  -16.5 dB (-0.9)  Polst du die Quelle um, fließt der Strom andersherum.
+1:54.16 f0  107 (-0.9)  -15.8 dB (-0.3)  Dann dreht auch das Feld seine Richtung und die Nadel zeigt auf die andere Seite.
+1:59.96 f0  124 (+2.6)  -15.1 dB (+0.5)  Ein einzelner Draht macht nur ein schwaches Feld.
+2:02.78 f0  107 (+0.1)  -15.4 dB (-0.2)  Darum wickelst du den Draht zu einer Spule auf.
+2:06.08 f0  115 (+1.3)  -14.8 dB (+0.5)  Jede Windung hat ihr eigenes kleines Feld und im Inneren der Spule zeigen alle in dieselbe Richtung.
+2:12.74 f0  102 (-1.6)  -15.3 dB (-0.2)  Die Felder addieren sich.
+2:14.86 f0  105 (-1.1)  -15.1 dB (-0.1)  So entsteht im Inneren ein starkes, gerades Feld.
+2:18.38 f0  108 (-0.3)  -15.1 dB (-0.0)  Außen schließen sich die Feldlinien in großen Bögen, genau wie bei einem Stabmagneten.
+2:24.10 f0  117 (+1.6)  -14.1 dB (+1.1)  Die Spule hat jetzt einen Nordpol und einen Südpol.
+2:27.78 f0  117 (+1.3)  -15.0 dB (+0.1)  Der Nordpol ist dort, wo die Feldlinien aus der Spule austreten.
+2:31.88 f0   98 (-3.0)  -16.2 dB (-1.1)  Wie kräftig eine Spule ihr Feld antreibt, sagt die Durchflutung.
+2:35.98 f0  123 (+1.0)  -15.6 dB (-0.7)  Ihr Formelzeichen ist der griechische Buchstabe Theta.
+2:39.56 f0  108 (-1.3)  -14.7 dB (+0.5)  Du rechnest sie als Windungszahl N mal Strom I.
+2:43.30 f0  117 (+1.1)  -15.4 dB (-0.0)  500 Windungen und zwei Ampere ergeben zum Beispiel eine Durchflutung von 1.000 Ampere.
+2:49.60 f0  116 (+0.9)  -14.9 dB (+0.6)  Dieselben 1.000 Ampere bekommst du mit 1.000 Windungen und nur einem Ampere.
+2:54.76 f0  112 (+0.8)  -15.1 dB (+0.1)  Viele Windungen ersetzen also einen großen Strom.
+2:59.24 f0  106 (-0.7)  -15.6 dB (-0.4)  Jetzt kommt der Schritt, der aus der Spule einen richtigen Magneten macht.
+3:03.58 f0  100 (-1.3)  -15.8 dB (-0.6)  Du schiebst einen Kern aus Eisen hinein.
+3:06.26 f0  105 (-0.6)  -15.0 dB (+0.7)  Die Spule bleibt dieselbe, der Strom bleibt derselbe und trotzdem wird das Feld viel stärker.
+3:12.76 f0  108 (+0.2)  -15.6 dB (+0.0)  Im Eisen gibt es winzige magnetische Bereiche, die sich nach dem Feld der Spule ausrichten und es verstärken.
+3:19.96 f0  108 (-0.0)  -15.4 dB (+0.1)  Wie stark ein Stoff das Feld verstärkt, sagt die Permeabilitätszahl.
+3:24.62 f0  114 (+1.0)  -16.1 dB (-0.6)  Für Luft ist sie praktisch eins.
+3:27.26 f0  121 (+2.0)  -15.5 dB (+0.2)  Für Eisen liegt sie je nach Sorte zwischen etwa 300 und 10.000.
+3:32.86 f0  108 (-0.5)  -15.5 dB (+0.2)  Zwei Größen musst du dabei auseinanderhalten.
+3:36.02 f0  106 (-0.9)  -15.9 dB (-0.0)  Die Feldstärke H ist das, was die Spule vorgibt.
+3:39.78 f0  109 (-0.7)  -16.3 dB (-0.8)  Du rechnest sie aus der Durchflutung Theta, geteilt durch die mittlere Länge der Feldlinien.
+3:46.12 f0  123 (+2.4)  -15.4 dB (+0.7)  Ihre Einheit ist Ampere pro Meter.
+3:48.68 f0   98 (-2.0)  -16.6 dB (-1.0)  Die Flussdichte B ist das, was am Ende wirklich als Magnetfeld da ist.
+3:53.80 f0  119 (+1.4)  -15.2 dB (+0.6)  Sie hängt vom Stoff ab und ihre Einheit ist das Tesla.
+3:57.98 f0   94 (-3.4)  -17.2 dB (-1.8)  Dazu ein paar Werte zum Vergleich.
+4:00.48 f0  111 (+0.8)  -15.4 dB (+0.1)  Das Magnetfeld der Erde hat in Mitteleuropa knapp 50 Mikrotesla.
+4:05.94 f0  110 (-0.3)  -15.3 dB (-0.0)  Ein starker Neodym-Magnet kommt auf gut ein Tesla und ein Magnetresonanztomograph in der Medizin arbeitet meist mit eineinhalb bis drei Tesla.
+4:17.04 f0  129 (+3.1)  -14.8 dB (+0.5)  Eisen macht aber nicht endlos mit.
+4:19.34 f0  103 (-1.3)  -15.6 dB (-0.5)  Bei rund zwei Tesla sind alle magnetischen Bereiche ausgerichtet.
+4:23.88 f0  111 (+0.7)  -15.2 dB (-0.0)  Dann ist das Eisen gesättigt und mehr Strom bringt kaum noch mehr Feld.
+4:29.86 f0  107 (-0.3)  -15.0 dB (+0.4)  Wo steckt so eine Spule mit Eisen heute drin?
+4:32.66 f0  108 (+0.1)  -15.0 dB (+0.5)  In der Wallbox für das Elektroauto sitzt ein Schütz.
+4:36.50 f0   98 (-1.7)  -16.1 dB (-0.8)  Das ist ein Schalter, den eine Spule betätigt.
+4:39.60 f0  108 (+0.2)  -15.5 dB (+0.0)  Meldet das Auto, dass es laden will, bekommt die Spule Strom.
+4:43.50 f0  109 (+0.1)  -16.0 dB (-0.4)  Sie zieht einen Anker aus Eisen an, die Kontakte schließen und der Ladestrom fließt.
+4:49.40 f0  106 (-0.8)  -16.1 dB (-0.5)  Fällt der Strom in der Spule weg, drückt eine Feder die Kontakte wieder auseinander.
+4:54.26 f0  115 (+0.7)  -15.0 dB (+0.5)  In der Waschmaschine lässt ein Magnetventil das Wasser ein.
+4:58.18 f0  112 (-0.7)  -15.7 dB (-0.5)  Ohne Strom drückt eine Feder den Kolben auf den Ventilsitz und das Ventil ist zu.
+5:04.08 f0  121 (+0.6)  -15.0 dB (+0.5)  Mit Strom zieht die Spule den Kolben hoch und das Wasser läuft.
+5:08.38 f0  124 (+0.6)  -14.9 dB (+0.4)  Und im Rahmen der Haustür sitzt ein elektrischer Türöffner.
+5:12.54 f0  119 (-0.9)  -15.3 dB (-0.0)  Drückt in der Wohnung jemand den Knopf, bekommt seine Spule Strom und gibt die Falle frei.
+5:18.02 f0  128 (+0.5)  -15.6 dB (-0.5)  Solange es summt, lässt sich die Tür aufdrücken.
+5:21.08 f0  125 (+0.1)  -15.4 dB (-0.3)  In allen drei Fällen passiert dasselbe.
+5:23.26 f0  125 (+0.5)  -15.1 dB (+0.2)  Eine kleine Spule bewegt ein Stück Eisen und das Eisen erledigt die Arbeit.
+5:29.48 f0  134 (+2.0)  -15.1 dB (+0.0)  Jetzt du.
+5:30.46 f0  113 (-0.8)  -14.8 dB (+0.5)  Eine Spule hat 600 Windungen.
+5:33.16 f0  112 (-0.8)  -15.3 dB (-0.0)  Der Strom beträgt 0,5 Ampere.
+5:36.60 f0  102 (-2.4)  -15.4 dB (-0.2)  Die mittlere Feldlinienlänge beträgt 20 Zentimeter.
+5:41.04 f0  112 (-0.2)  -15.4 dB (-0.3)  Wie groß sind die Durchflutung Theta und die Feldstärke H?
+5:44.82 f0  121 (+1.4)  -16.4 dB (-1.2)  Halte kurz an und rechne.
+5:49.18 f0  127 (+2.1)  -14.9 dB (+0.5)  Zuerst die Durchflutung.
+5:51.10 f0  113 (-0.5)  -14.4 dB (+0.9)  Theta ist N mal I.
+5:53.84 f0  105 (-1.8)  -14.9 dB (+0.3)  600 mal 0,5 Ampere ergibt 300 Ampere.
+5:58.42 f0  118 (+0.4)  -16.2 dB (-1.2)  Dann die Feldstärke.
+5:59.86 f0  116 (+0.4)  -15.3 dB (-0.2)  H ist Theta geteilt durch die Länge L.
+6:02.80 f0  112 (-0.6)  -15.1 dB (+0.3)  20 Zentimeter sind 0,2 Meter.
+6:06.14 f0  116 (+0.2)  -15.0 dB (+0.8)  300 Ampere geteilt durch 0,2 Meter ergibt 1.500 Ampere pro Meter.
+6:12.30 f0  113 (-0.1)  -16.2 dB (-0.8)  Hattest du es richtig?
+6:13.82 f0  117 (+0.7)  -15.6 dB (+0.3)  Zwei Fehler passieren bei dieser Aufgabe oft.
+6:16.72 f0  106 (-1.0)  -16.0 dB (-0.1)  Beim ersten rechnest du mit 20 Zentimetern, ohne sie in Meter umzurechnen.
+6:21.40 f0  105 (-0.8)  -16.0 dB (-0.1)  Dann kommt 15 heraus und das ist 100 Mal zu wenig.
+6:25.72 f0  113 (+1.0)  -15.8 dB (+0.0)  Beim zweiten vergisst du die Windungszahl und teilst nur den Strom durch die Länge.
+6:30.90 f0  107 (-0.5)  -16.1 dB (-0.3)  Dann fehlt dir der Faktor 600.
+6:34.62 f0   96 (-2.4)  -15.7 dB (-0.0)  Fassen wir zusammen.
+6:35.92 f0  121 (+1.7)  -14.9 dB (+0.8)  Jeder Strom hat ein Magnetfeld und seine Richtung findest du mit der Schraubenregel.
+6:41.06 f0  117 (+0.5)  -14.7 dB (+0.8)  Eine Spule bündelt die Felder ihrer Windungen und ihre Durchflutung ist Windungszahl mal Strom.
+6:47.74 f0  107 (-1.9)  -15.5 dB (-0.2)  Ein Eisenkern macht daraus ein viel stärkeres Feld, bis das Eisen gesättigt ist.
+6:53.26 f0  124 (+1.1)  -15.6 dB (-0.3)  Und damit zurück zum Schrottplatz.
+6:56.00 f0  123 (+1.3)  -15.3 dB (+0.1)  In der runden Scheibe steckt eine große Spule in einem Topf aus Eisen.
+7:00.48 f0  111 (-1.2)  -15.3 dB (+0.1)  Fließt Strom durch die Spule, wird der ganze Topf zum Magneten.
+7:04.52 f0  115 (-0.4)  -15.4 dB (-0.0)  Das Blech des Autos schließt den Weg der Feldlinien und der Magnet hält es fest.
+7:09.68 f0  113 (-0.1)  -15.6 dB (-0.3)  Schaltet der Kran den Strom ab, bricht das Feld zusammen.
+7:13.24 f0  123 (+1.7)  -14.9 dB (+0.5)  Das Auto fällt auf den Stapel und die Dose landet wieder vor dem Waschbären.
+7:17.90 f0  111 (+0.2)  -15.4 dB (+0.1)  Ein Elektromagnet hält also nur, solange Strom fließt.
+7:21.76 f0  107 (-0.7)  -15.0 dB (+0.6)  Darum darf so ein Kran nur dort arbeiten, wo niemand darunter steht.
+7:27.04 f0   99 (-1.6)  -15.8 dB (-0.6)  Abonnier Watt, damit du das nächste Video nicht verpasst.
+7:30.62 f0  105 (-0.2)  -15.9 dB (-0.5)  Bis dann bei Watt.
+
+HINWEIS  0:19  Tonlage +3.0 Halbtöne gegen die Nachbarsätze: «Dann senkt sich die Scheibe auf ein altes Auto und hebt es einfach hoc»
+HINWEIS  1:59  Tonlage +2.6 Halbtöne gegen die Nachbarsätze: «Ein einzelner Draht macht nur ein schwaches Feld.»
+HINWEIS  2:31  Tonlage -3.0 Halbtöne (98 statt 117 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Wie kräftig eine Spule ihr Feld antreibt, sagt die Durchflutung.»
+HINWEIS  3:57  Tonlage -3.4 Halbtöne (94 statt 115 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Dazu ein paar Werte zum Vergleich.»
+HINWEIS  4:17  Tonlage +3.1 Halbtöne (129 statt 108 Hz), bei kurzen Sätzen natürlich; Wortlaut und Anschluss lesen: «Eisen macht aber nicht endlos mit.»
+ERGEBNIS: ok (0 Fehler, 5 Hinweise, 107 Sätze)

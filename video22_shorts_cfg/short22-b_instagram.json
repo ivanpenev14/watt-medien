@@ -1,0 +1,124 @@
+{
+ "segments": [
+  [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v22/media_shorts/videos/video22_shorts/1440p60/ShortDurchflutung.mp4",
+   0,
+   48.05,
+   0
+  ]
+ ],
+ "rahmen": [
+  {
+   "z": 0.92,
+   "cx": 960,
+   "cy": 540
+  }
+ ],
+ "tag": "WATT?! · PRÜFUNGSRELEVANT",
+ "titel": "Durchflutung:\\N120, 300 oder 1200 A?",
+ "hook": {
+  "text": "600 · 0,5 A",
+  "bis": 1.1
+ },
+ "cover": {
+  "bild": [
+   "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/v22/media_shorts/videos/video22_shorts/1440p60/ShortDurchflutung.mp4",
+   13.9
+  ],
+  "gross": "Wie groß?",
+  "band": "Prüfungsfrage!",
+  "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video22/shorts/video22_short22-b_pruefungsfrage-durchflutung_cover.jpg"
+ },
+ "captions": [
+  [
+   0,
+   3.78,
+   "Prüfungsfrage: Eine Spule\\Nhat 600 Windungen."
+  ],
+  [
+   4.04,
+   6.9,
+   "Der Strom beträgt 0,5 A."
+  ],
+  [
+   7.4,
+   9.24,
+   "Wie groß ist die Durchflutung?"
+  ],
+  [
+   9.38,
+   13.49,
+   "120, 300 oder 1200 A?",
+   "Gelb"
+  ],
+  [
+   13.88,
+   15.52,
+   "Halte kurz an und rechne.",
+   "Gelb"
+  ],
+  [
+   17.62,
+   19.47,
+   "Es sind 300 A.",
+   "Gelb"
+  ],
+  [
+   19.78,
+   22.69,
+   "Die Durchflutung ist\\NWindungszahl mal Strom."
+  ],
+  [
+   23.14,
+   24.95,
+   "Theta ist N mal I."
+  ],
+  [
+   25.2,
+   29.83,
+   "600 mal 0,5 A,\\Ndas ergibt 300 A."
+  ],
+  [
+   30.3,
+   35.02,
+   "Wer teilt statt multipliziert,\\Nlandet bei 1200 A."
+  ],
+  [
+   35.59,
+   36.86,
+   "Hattest du es richtig?",
+   "Gelb"
+  ],
+  [
+   37.17,
+   38.69,
+   "Schreib es in die Kommentare."
+  ]
+ ],
+ "extras": [
+  [
+   39.17,
+   44.35,
+   "CTA",
+   "Die ganze Erklärung auf YouTube:\\N▶ Magnetfeld und Spule"
+  ],
+  [
+   44.45,
+   49.76,
+   "Stempel",
+   "Folgen"
+  ]
+ ],
+ "endkarte": {
+  "ab": 44.45,
+  "video": "Magnetfeld und Spule",
+  "zeile": "Ganzes Video auf YouTube"
+ },
+ "audio": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video22/stimme_shorts/short22-b_folg.wav",
+ "out": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video22/shorts/video22_short22-b_pruefungsfrage-durchflutung.mp4",
+ "ass": "/tmp/claude-0/-home-user-watt-medien/afb97dcc-89c7-5106-910d-2d2893b62b8d/scratchpad/kanal/video22/shorts/ass/video22_short22-b_pruefungsfrage-durchflutung_instagram.ass",
+ "varianten": [
+  "instagram"
+ ],
+ "countdown": 15.52
+}
