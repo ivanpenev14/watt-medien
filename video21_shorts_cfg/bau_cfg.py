@@ -21,7 +21,7 @@ basis = {
             [S8, 21.84, 29.94, 0, 0.35], [S8, 35.01, 37.71, 0, 0.3], [S8, 42.1, 44.2, 0, 0.3], [S8, 46.4, 57.4, 0, 0.3],
             [S1, 4.0, 13.6, 0, 0.4], [S8, 54.0, 56.5, 0, 0.4]],
   rahmen=[GANZ] * 11,
-  tag="WATT?! · ALLTAGSRÄTSEL", titel="Der graue Kasten brummt:\\Nwas brummt da?",
+  tag="WATT?! · ALLTAGSRÄTSEL", titel="Der graue Kasten brummt:\\NWas brummt da?",
   hook={"text": "Brummt?!", "bis": 1.1},
   cover={"bild": [S1, 9.2], "gross": "Brummt?!", "band": "Der graue Kasten an der Straße", "out": O + "/short21-a_fuchs_cover.jpg"},
   captions=[[0, 0, "Mitten in der Nacht bleibt ein Fuchs\\Nvor einem grauen Kasten stehen."], [0, 0, "Der Kasten brummt,\\Nam Tag und in der Nacht."],
