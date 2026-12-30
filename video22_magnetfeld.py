@@ -471,10 +471,10 @@ class Szene03(WattScene):
         self.bis_wort(13, "um")
         self.play(Rotate(VGroup(src[1], src[2]), PI, about_point=np.array([XQ, -0.5, 0])), ReplacementTransform(src.pm[0], src2.pm[0]), ReplacementTransform(src.pm[1], src2.pm[1]),
                   run_time=0.6)
-        self.play(Indicate(src2.pm, color=WEISS, scale_factor=1.35), strom.animate.set_value(-1.0), fcw.animate.set_value(0.0), run_time=self.rt(1.0, 14))
+        self.play(Indicate(src2.pm, color=WEISS, scale_factor=1.35), strom.animate.set_value(-1.0), fcw.animate.set_value(0.0), FadeOut(tu), run_time=self.rt(1.0, 14))
         self.bis(14)
         tu2 = passt(T("gegen den Uhrzeigersinn", 24, WEISS, BOLD), 2.9).move_to([5.08, -1.42, 0])
-        self.play(fccw.animate.set_value(1.0), FadeOut(tu), FadeIn(tu2), run_time=0.7)
+        self.play(fccw.animate.set_value(1.0), FadeIn(tu2), run_time=0.7)
         self.bis_wort(14, "Nadel")
         self.play(nw.animate.increment_value(-PI - 0.4), run_time=0.5, rate_func=smooth)
         self.play(nw.animate.increment_value(0.58), run_time=0.3, rate_func=smooth)

@@ -89,7 +89,7 @@
   {
    "art": "fehler",
    "kopf": "Typischer Fehler",
-   "falsch": "Mit 20 cm rechnen, ohne in Meter umzurechnen: 300 A / 20 cm ergibt 15. Das ist 100-mal zu wenig.",
+   "falsch": "Mit 20 cm rechnen, ohne in Meter umzurechnen: Dann kommt 15 heraus statt 1500 A/m. Das ist 100-mal zu wenig.",
    "richtig": "Erst umrechnen: 20 cm = 0,2 m. Dann H = 300 A / 0,2 m = 1500 A/m."
   },
   {
