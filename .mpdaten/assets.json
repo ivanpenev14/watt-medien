@@ -3,61 +3,6 @@
   "stand": "1793170882-1824291",
   "url": "/_blob/210ab45a416df409f419940725efe469"
  },
- "video10/teile/video10_teil0.mp4": {
-  "stand": "fest-9.11.-pause",
-  "url": "/_blob/0079027503246c2378fb4ed0128fba0f",
-  "fest": true
- },
- "video10/teile/video10_teil1.mp4": {
-  "stand": "fest-9.11.-pause",
-  "url": "/_blob/288cb3e62578bef3e04475219df7bba0",
-  "fest": true
- },
- "video10/teile/video10_teil2.mp4": {
-  "stand": "fest-9.11.-pause",
-  "url": "/_blob/88c92f34edbceea1519eadfeec0d0e23",
-  "fest": true
- },
- "video10/teile/video10_teil3.mp4": {
-  "stand": "fest-9.11.-pause",
-  "url": "/_blob/91a54a7b79da5dcfbd37b084c5eadaff",
-  "fest": true
- },
- "video10/teile/video10_teil4.mp4": {
-  "stand": "fest-9.11.-pause",
-  "url": "/_blob/3c6914d33c876f165862e211564eb41c",
-  "fest": true
- },
- "video10/shorts_neu2/short10-a_tankanzeige.mp4": {
-  "stand": "remote",
-  "url": "/_blob/310fa01a5cc3cdfb0d0ff052ad97c954",
-  "fest": true
- },
- "video10/shorts_neu2/short10-a_tankanzeige_instagram.mp4": {
-  "stand": "remote",
-  "url": "/_blob/82819d3c50f3b3240ef86a8465978ca3",
-  "fest": true
- },
- "video10/shorts_neu2/short10-a_tankanzeige_tiktok.mp4": {
-  "stand": "remote",
-  "url": "/_blob/0a1431322cbfa95a403ccc478ceb2919",
-  "fest": true
- },
- "video10/shorts_neu2/short10-b_pruefungsfrage-spannungsteiler.mp4": {
-  "stand": "remote",
-  "url": "/_blob/670d25b29e5846c3e89cbba20b23ef19",
-  "fest": true
- },
- "video10/shorts_neu2/short10-b_pruefungsfrage-spannungsteiler_instagram.mp4": {
-  "stand": "remote",
-  "url": "/_blob/1c088f9614ba1ee4ad0e5ff0ea5bfe15",
-  "fest": true
- },
- "video10/shorts_neu2/short10-b_pruefungsfrage-spannungsteiler_tiktok.mp4": {
-  "stand": "remote",
-  "url": "/_blob/a1006175dc7851cb115aab24d252cd54",
-  "fest": true
- },
  "video10/shorts_neu2/short10-a_tankanzeige_cover.jpg": {
   "stand": "remote",
   "url": "/_blob/e60e74bfcfb85a09f5fce90ee5ab0253",
@@ -268,26 +213,6 @@
   "url": "/_blob/4a5319d8fa1f3c2fdd216588ed671682",
   "fest": true
  },
- "video12/shorts_neu2/short12-a_sicherung_instagram.mp4": {
-  "stand": "remote",
-  "url": "/_blob/32eebd922e3ff0ade8c4cfedf7dfa016",
-  "fest": true
- },
- "video12/shorts_neu2/short12-a_sicherung_tiktok.mp4": {
-  "stand": "remote",
-  "url": "/_blob/7609bff490abedc1016f92f7e057fe72",
-  "fest": true
- },
- "video12/shorts_neu2/short12-b_pruefungsfrage-stromdichte_instagram.mp4": {
-  "stand": "fest",
-  "url": "/_blob/faf043c537c066c03e254deb0bc17028",
-  "fest": true
- },
- "video12/shorts_neu2/short12-b_pruefungsfrage-stromdichte_tiktok.mp4": {
-  "stand": "fest",
-  "url": "/_blob/b16be95bd2c88c4c51a2f15fcbfeda7f",
-  "fest": true
- },
  "video12/shorts_neu2/short12-a_sicherung_cover.jpg": {
   "stand": "remote",
   "url": "/_blob/95865ccbf192c47c984bae68655cc0d5",
@@ -393,51 +318,6 @@
   "url": "/_blob/502877c5d76504fb85dfe1ef6ba12308",
   "fest": true
  },
- "video11/teile/video11_teil0.mp4": {
-  "stand": "fest",
-  "url": "/_blob/22cc27a629a3550df28b732c3c700556",
-  "fest": true
- },
- "video11/teile/video11_teil1.mp4": {
-  "stand": "fest",
-  "url": "/_blob/7ba7c5f0b265b179d701ee25b22f43ed",
-  "fest": true
- },
- "video11/teile/video11_teil2.mp4": {
-  "stand": "fest",
-  "url": "/_blob/d36b791c444316d08532d4b692489952",
-  "fest": true
- },
- "video11/teile/video11_teil3.mp4": {
-  "stand": "fest",
-  "url": "/_blob/3d75c9cfdbfb81dffd75c861779438e2",
-  "fest": true
- },
- "video11/teile/video11_teil4.mp4": {
-  "stand": "fest",
-  "url": "/_blob/2a61d168f6cb3b5e38f79ad89c87c263",
-  "fest": true
- },
- "video11/teile/video11_teil5.mp4": {
-  "stand": "fest",
-  "url": "/_blob/c3975054adc96807f95662dfc163449d",
-  "fest": true
- },
- "video11/teile/video11_teil6.mp4": {
-  "stand": "fest",
-  "url": "/_blob/0bd7c77d216a60a08e501383c1f2b495",
-  "fest": true
- },
- "video11/teile/video11_teil7.mp4": {
-  "stand": "fest",
-  "url": "/_blob/a4f8f73da3b3ba44ddfe6e6132f43991",
-  "fest": true
- },
- "video11/teile/video11_teil8.mp4": {
-  "stand": "fest",
-  "url": "/_blob/ea8a7a0aa2819bbc9f88bfda0a04e09f",
-  "fest": true
- },
  "video11/video11_tiktok_anfang.mp4": {
   "stand": "fest",
   "url": "/_blob/58e102cc62e3c825e32a1ba769adf5fe",
@@ -455,11 +335,6 @@
  "video13/shorts_neu2/short13-b_pruefungsfrage-innenwiderstand.mp4": {
   "stand": "fest",
   "url": "/_blob/38d9300159f6da4e9fa6645736ea7db2",
-  "fest": true
- },
- "video10/teile/video10_teil5.mp4": {
-  "stand": "fest-9.11.-pause",
-  "url": "/_blob/c22d6904b24c7da3019f88fc55cd8bc1",
   "fest": true
  },
  "video14/teile/video14_teil00.mp4": {
